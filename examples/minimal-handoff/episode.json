@@ -1,0 +1,11 @@
+{
+  "episode_id": "example-opening-001",
+  "theme": "放风筝：开场片段",
+  "target_duration_s": 9,
+  "character_version": "draft-v1",
+  "story_path": "story.md",
+  "shots_path": "shots.json",
+  "audio_path": "audio.json",
+  "output_path": null,
+  "status": "draft"
+}

@@ -6,7 +6,7 @@ description: "按无对白动画分镜生成镜头图像提示词和实际关键
 # 动画关键帧生成
 
 ## 输入与输出
-读取shots.json、已确认characters.json及真实参考图。输出image-prompts.md与images/S001等镜号对应图片，更新shots.json的image_path及图像审核状态。
+读取shots.json、已确认characters.json及真实参考图。输出image-prompts.md与images/S001等镜号对应图片，更新shots.json的image_path与image_status；不改写video_status，不因图片通过就将镜头status设为approved。
 ## 工作流程
 1. 提示词按“固定画风与材质＋当镜出场角色＋场景光照＋构图＋起始姿态＋道具/空间关系”组织。单人镜头只写该角色，不强迫两个主角都出现。
 2. 草原、沙漠、峡谷、水下、洞穴、黄昏作为优先场景库；按故事使用，不按占比凑场景。不要把草原阳光写进水下或洞穴。

@@ -32,6 +32,8 @@ Skill instructions are currently in Chinese; you can request outputs in another 
 | [`video-editor`](video-editor/SKILL.md) | 单集剪辑、混音与验收 | Episode editing and QA |
 | [`ops-compiler`](ops-compiler/SKILL.md) | 合集、高光、封面与文案 | Compilations and highlights |
 
+A [minimal handoff example](examples/minimal-handoff/episode.json) demonstrates a 9-second opening excerpt with draft characters and pending media. It is not a generated episode. Text planning may continue without images; media production still requires approved character references.
+
 ## What you need
 
 Text planning requires Codex and file access. Images, video and audio require separately available tools and accounts. Editing requires an actual editor or tools such as FFmpeg. Read the relevant tool instructions before execution; model availability and pricing are checked at runtime. The source project's `image2.5` preference is not a claim of model availability; specify your own preferred tools as needed.

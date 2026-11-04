@@ -6,7 +6,7 @@ description: "根据已审核关键帧和分镜编写动作提示词并调用可
 # 动画镜头生成
 
 ## 输入与输出
-读取shots.json、characters.json和已审核关键帧。输出animation-prompts.md、clips/镜号对应视频，并记录实际model、task_id、generated_duration_s、取用区间和审核状态。
+读取shots.json、characters.json和已审核关键帧。输出animation-prompts.md、clips/镜号对应视频，并记录实际model、task_id、generated_duration_s、取用区间和video_status。保留image_status；两种媒体状态均approved且文件及取用区间有效，才将镜头status设为approved。
 ## 提示与生成
 - 每镜写出起始状态、主要动作、结果、表情变化、运镜和无对白约束。用“短腿快速倒腾、身体上下颠动”替代泛泛“跑”；动作只使用角色已有肢体。
 - 默认全景稳定、中景适度跟随、特写轻推；以导演的明确运镜为准，追逐允许跟拍。嘴部可表达惊呼，不能生成语言对白或说话式口型。

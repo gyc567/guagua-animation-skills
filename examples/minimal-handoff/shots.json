@@ -1,0 +1,117 @@
+{
+  "episode_id": "example-opening-001",
+  "fps": 30,
+  "target_duration_s": 9,
+  "shots": [
+    {
+      "shot_id": "S001",
+      "start_s": 0,
+      "duration_s": 3,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "草地同一棵树旁",
+      "shot_type": "双人中近景",
+      "composition": "L1",
+      "camera": "固定机位，保持左向右轴线",
+      "action": "两人瞪大眼，线突然绷紧，身体向右倾",
+      "start_state": {
+        "positions": "A左B右，树在画面右侧",
+        "gaze": "两人看向右侧风筝线",
+        "props": "A双手握线，B尾部缠住线轴",
+        "motion": "原地，线开始绷紧"
+      },
+      "end_state": {
+        "positions": "A左B右，树在画面右侧",
+        "gaze": "两人看向右侧风筝线",
+        "props": "A双手握线，B尾部缠住线轴",
+        "motion": "身体右倾，被拉向右侧"
+      },
+      "gag": "开场冲突铺垫，非完整笑点兑现",
+      "sound_cues": [
+        "cue-01"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending"
+    },
+    {
+      "shot_id": "S002",
+      "start_s": 3,
+      "duration_s": 3,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "草地同一棵树旁",
+      "shot_type": "全景",
+      "composition": "L8",
+      "camera": "固定机位，保持左向右轴线",
+      "action": "两人被拖向右侧树根，努力稳住，最终停下",
+      "start_state": {
+        "positions": "A左B右，树在画面右侧",
+        "gaze": "两人看向右侧风筝线",
+        "props": "A双手握线，B尾部缠住线轴",
+        "motion": "身体右倾，被拉向右侧"
+      },
+      "end_state": {
+        "positions": "A左B右，靠近右侧树根",
+        "gaze": "两人抬头看右上树枝",
+        "props": "A双手握线，B尾部缠住线轴",
+        "motion": "停止滑动，风筝卡在树枝"
+      },
+      "gag": "开场冲突铺垫，非完整笑点兑现",
+      "sound_cues": [],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending"
+    },
+    {
+      "shot_id": "S003",
+      "start_s": 6,
+      "duration_s": 3,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "草地同一棵树旁",
+      "shot_type": "中景",
+      "composition": "L1",
+      "camera": "固定机位，保持左向右轴线",
+      "action": "B昂头示意自己能取风筝，A担心地看它",
+      "start_state": {
+        "positions": "A左B右，靠近右侧树根",
+        "gaze": "两人抬头看右上树枝",
+        "props": "A双手握线，B尾部缠住线轴",
+        "motion": "停止滑动，风筝卡在树枝"
+      },
+      "end_state": {
+        "positions": "A左B右，靠近右侧树根",
+        "gaze": "B昂头看风筝，A看B",
+        "props": "A双手握线，B尾部缠住线轴",
+        "motion": "B昂头逞强，A担心，准备后续取风筝"
+      },
+      "gag": "开场冲突铺垫，非完整笑点兑现",
+      "sound_cues": [],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending"
+    }
+  ]
+}

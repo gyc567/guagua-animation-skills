@@ -1,0 +1,73 @@
+{
+  "version": "draft-v1",
+  "status": "draft",
+  "style": "圆润鲜亮的温暖3D卡通，草地日光",
+  "pair": {
+    "height_ratio": "直立时A:B约1:1，待图像审核",
+    "relationship": "谨慎与逞强的伙伴反差"
+  },
+  "characters": [
+    {
+      "id": "A",
+      "name": "圆圆",
+      "species": "青蛙",
+      "colors": "绿色身体、浅色肚皮",
+      "body_ratio": "圆润卡通比例，待参考图定稿",
+      "limbs": {
+        "arms": 2,
+        "legs": 2
+      },
+      "locomotion": "双腿跳跃",
+      "prop_handling": "双手握风筝线",
+      "signature_features": [
+        "圆肚子",
+        "大眼睛",
+        "短腿"
+      ],
+      "personality": [
+        "谨慎",
+        "好奇"
+      ],
+      "reference_images": [],
+      "expressions": {
+        "害怕": "待角色图阶段定稿",
+        "开心": "待角色图阶段定稿",
+        "生气": "待角色图阶段定稿",
+        "惊讶": "待角色图阶段定稿",
+        "得意": "待角色图阶段定稿",
+        "倒霉": "待角色图阶段定稿"
+      }
+    },
+    {
+      "id": "B",
+      "name": "卷卷",
+      "species": "蛇",
+      "colors": "红棕身体、浅色腹部",
+      "body_ratio": "圆润卡通比例，待参考图定稿",
+      "limbs": {
+        "arms": 0,
+        "legs": 0
+      },
+      "locomotion": "腹部滑行",
+      "prop_handling": "尾部缠绕线轴",
+      "signature_features": [
+        "短粗身体",
+        "大脑袋",
+        "卷尾"
+      ],
+      "personality": [
+        "逞强",
+        "护短"
+      ],
+      "reference_images": [],
+      "expressions": {
+        "害怕": "待角色图阶段定稿",
+        "开心": "待角色图阶段定稿",
+        "生气": "待角色图阶段定稿",
+        "惊讶": "待角色图阶段定稿",
+        "得意": "待角色图阶段定稿",
+        "倒霉": "待角色图阶段定稿"
+      }
+    }
+  ]
+}

@@ -15,7 +15,7 @@ characters.json包含version、status、style，以及characters数组；每个�
 4. 调用当前可用图像工具前读取对应生成技能。遵循用户image2.5偏好；无法选择或验证时明确说明，不声称使用过。不通过隐式换模型掩盖缺口。
 5. 实际查看参考图，核对颜色、肢体、轮廓和双主体型；不合格图不进入锁定资产。用户确认后status=approved，后续更改另建版本并列出受影响镜头。
 ## 交接
-向story-writer交付characters.json；向scene-generator交付相同版本和真实参考图路径。未生成图片时明确只完成文字设定，不称为完整角色资产包。
+纯文字策划可向story-writer交付draft状态的characters.json，reference_images为空数组；不把文字确认当作完整角色资产approved。媒体制作仍需完成参考图审核与确认。向story-writer交付characters.json；向scene-generator交付相同版本和真实参考图路径。未生成图片时明确只完成文字设定，不称为完整角色资产包。
 
 ## 项目约定
 本技能服务双主角反差、无对白视觉喜剧系列；默认约70秒、9:16竖屏，结尾留钩子。用户的新要求优先。保持已确认角色与画风，不把示例角色强加给其他项目。

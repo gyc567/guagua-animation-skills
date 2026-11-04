@@ -7,7 +7,7 @@ description: "把无对白动画故事拆成可生成、可剪辑的连续镜头
 
 ## 输入与交付
 读取story.md和characters.json；输出shots.json，其顶层为episode_id、fps、target_duration_s、shots。
-每镜记录shot_id、start_s、duration_s、cast、scene、shot_type、composition、camera、action、start_state、end_state、gag、sound_cues、image_path、video_path、source_in_s、source_out_s、freeze_s、status。暂未生成的路径和取用区间为null。
+每镜记录shot_id、start_s、duration_s、cast、scene、shot_type、composition、camera、action、start_state、end_state、gag、sound_cues、image_path、video_path、source_in_s、source_out_s、freeze_s、status、image_status、video_status。暂未生成的路径和取用区间为null；初建时三个状态均为pending。image_status和video_status分别由关键帧与视频环节维护，取值为pending、generating、needs_review、approved、retry_needed。文字分镜通过不代表媒体通过；两种媒体状态均approved且文件与取用区间有效，才将status设为approved。
 ## 导演规则
 普通镜头约3—5秒，动作约2—3秒；70秒通常15—20镜，但以动作可读和总时长为准。优先从以下选择，不必每集用满：L1双人中近景、L2表情特写、L3前景小角色与背景威胁、L4第三方反应、L5草地一排探头、L6仰拍、L7包围、L8追逐全景。
 保留系列双人惊讶开场，同时在3秒内展示异常。主要爆点可安排约10/30/55秒；适当预留0.5秒期待停顿及0.2—0.3秒反应定格，不机械给每个动作插停顿。末帧约0.5秒定格纳入总时长。

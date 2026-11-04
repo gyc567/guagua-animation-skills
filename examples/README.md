@@ -41,3 +41,17 @@ $ops-compiler 使用项目内已审核的第1至6集和记录的高光时间码�
 ```
 
 Expected outputs depend on real assets and tool availability. Text-only planning is not evidence of successful media generation.
+
+## 最小交接文件 / Minimal handoff files
+
+[minimal-handoff](minimal-handoff/episode.json) 是一个**9秒、3镜的开场片段**，仅演示文件交接，不是完整70秒故事或实际生成案例；默认创作方向未改变。
+
+- [characters.json](minimal-handoff/characters.json)：draft角色文字方案，参考图为空。
+- [story.md](minimal-handoff/story.md)：片段动作与时间划分。
+- [shots.json](minimal-handoff/shots.json)：连续镜号、起止状态与独立媒体审核状态。
+- [audio.json](minimal-handoff/audio.json)：暂定音效入点，实际音频路径为null。
+- [episode.json](minimal-handoff/episode.json)：串联上述文件，output_path为null。
+
+将minimal-handoff作为项目根目录读取；本例只可继续文字策划，不能进入剪辑。角色图审核通过后才可开始媒体制作；实际片段生成后重校音效入点。示例不含任何付费任务或已通过媒体。
+
+This 9-second, three-shot opening excerpt demonstrates handoff only. It is not a complete episode or generated-media test. All media paths are null and media states are pending; do not send it straight to an editor.
