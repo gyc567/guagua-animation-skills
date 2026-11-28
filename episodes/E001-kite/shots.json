@@ -1,0 +1,808 @@
+{
+  "episode_id": "E001-kite-draft",
+  "fps": 30,
+  "target_duration_s": 70,
+  "shots": [
+    {
+      "shot_id": "S001",
+      "start_s": 0,
+      "duration_s": 3,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "草地同一棵树旁",
+      "shot_type": "双人中近景",
+      "composition": "L1",
+      "camera": "固定机位，轴线自左向右，树在画面右侧",
+      "action": "风筝线猛地绷直，心太软前爪按住线轮、双耳后压，刚子脚抓线尾、冠羽竖起，两人同时僵住",
+      "start_state": {
+        "positions": "A左B右，树在画面右侧",
+        "gaze": "都看向右上方的风筝",
+        "props": "A前爪按轮，B双脚踩住线尾",
+        "motion": "线松弛"
+      },
+      "end_state": {
+        "positions": "A左B右，同时后倾",
+        "gaze": "紧盯绷直的线",
+        "props": "线轮与线尾同时被拉紧",
+        "motion": "线绷直，两人被拽动"
+      },
+      "gag": "开场冲突，不在此镜兑现笑点",
+      "sound_cues": [
+        "线绷紧的吱声（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S001.webp",
+      "video_path": "episodes/E001-kite/clips/S001.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 3.0,
+      "freeze_s": 0.3,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "VideoGen (image-to-video)",
+          "task_id": "2026-11-28T03-57-06",
+          "generated_duration_s": 4.458333,
+          "resolution": "768x1152",
+          "fps": 24,
+          "has_audio": true,
+          "note": "模型最短4秒，取用0-3秒；动作细微但可读，视觉审核通过"
+        }
+      ]
+    },
+    {
+      "shot_id": "S002",
+      "start_s": 3,
+      "duration_s": 3,
+      "cast": [
+        "A"
+      ],
+      "scene": "草地同一棵树旁",
+      "shot_type": "表情特写",
+      "composition": "L2",
+      "camera": "固定机位，轻推近至心太软的圆脸与大眼",
+      "action": "心太软前爪小心按住线轮，后腿后退半步，耳朵向后压",
+      "start_state": {
+        "positions": "A在画面左侧站稳",
+        "gaze": "看向右上方",
+        "props": "双前爪按住线轮",
+        "motion": "被线轻拉前倾"
+      },
+      "end_state": {
+        "positions": "A后退半步，脚跟陷进草里",
+        "gaze": "眯眼不敢用力",
+        "props": "线轮仍被按住",
+        "motion": "前爪微微发抖"
+      },
+      "gag": "心软铺垫：怕用力过猛伤到同伴",
+      "sound_cues": [
+        "爪垫摩擦草地的轻响（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S002.webp",
+      "video_path": "episodes/E001-kite/clips/S002.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 3.0,
+      "freeze_s": 0,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "VideoGen (image-to-video)",
+          "task_id": "2026-11-28T04-01-24",
+          "generated_duration_s": 4.458333,
+          "resolution": "768x1152",
+          "fps": 24,
+          "has_audio": true,
+          "note": "模型最短4秒，取用0-3秒；视觉审核通过"
+        }
+      ]
+    },
+    {
+      "shot_id": "S003",
+      "start_s": 6,
+      "duration_s": 3,
+      "cast": [
+        "B"
+      ],
+      "scene": "草地同一棵树旁",
+      "shot_type": "前景小角色与背景威胁",
+      "composition": "L3",
+      "camera": "固定机位，刚子在前景、风筝在画面右上方远景",
+      "action": "刚子昂头冠羽竖起，一只脚悄悄钩住线轮，喙叼住线尾",
+      "start_state": {
+        "positions": "B在画面右侧前景",
+        "gaze": "抬头看风筝",
+        "props": "双脚踩地，线尾在脚边",
+        "motion": "原地站立"
+      },
+      "end_state": {
+        "positions": "B位置不变，头昂得更高",
+        "gaze": "盯住风筝",
+        "props": "一脚钩住线轮、喙叼线尾",
+        "motion": "脚趾扣紧"
+      },
+      "gag": "逞强铺垫：她认为脚比爪更快",
+      "sound_cues": [
+        "脚趾扣住线轮的咔声（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S003.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    },
+    {
+      "shot_id": "S004",
+      "start_s": 9,
+      "duration_s": 3,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "草地同一棵树旁",
+      "shot_type": "双人中近景",
+      "composition": "L1",
+      "camera": "固定机位，轴线不变",
+      "action": "心太软耳朵转向刚子想阻止，刚子脚趾一扣把线轮从猫爪下钩走",
+      "start_state": {
+        "positions": "A左B右，相距一个身位",
+        "gaze": "都看线轮",
+        "props": "A按轮、B钩轮",
+        "motion": "A蹲低护轮"
+      },
+      "end_state": {
+        "positions": "A左B右，A扑空半步",
+        "gaze": "A大眼瞪圆，B昂头得意",
+        "props": "线轮转到B脚趾上",
+        "motion": "B脚一抬带走线轮"
+      },
+      "gag": "笑点1铺垫：观众期待脚钩能更快起飞",
+      "sound_cues": [
+        "线轮被钩走的滑响（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S004.webp",
+      "video_path": "episodes/E001-kite/clips/S004.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 3.0,
+      "freeze_s": 0,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "VideoGen (image-to-video)",
+          "task_id": "2026-11-28T04-05-51",
+          "generated_duration_s": 4.458333,
+          "resolution": "768x1152",
+          "fps": 24,
+          "has_audio": true,
+          "note": "模型最短4秒，取用0-3秒；视觉审核通过"
+        }
+      ]
+    },
+    {
+      "shot_id": "S005",
+      "start_s": 12,
+      "duration_s": 3,
+      "cast": [
+        "B"
+      ],
+      "scene": "草地同一棵树旁",
+      "shot_type": "表情特写",
+      "composition": "L2",
+      "camera": "固定机位，对准刚子脚趾与线轮，冠羽在画面上方",
+      "action": "刚子另一只脚蹬地想扑飞，线轮却卡在脚趾间跟着转，冠羽倒伏",
+      "start_state": {
+        "positions": "B在右侧，昂头",
+        "gaze": "得意看向前方",
+        "props": "线轮卡在脚趾间",
+        "motion": "脚蹬地"
+      },
+      "end_state": {
+        "positions": "B原地打转半圈",
+        "gaze": "冠羽倒伏、眼睛瞪圆",
+        "props": "线轮仍卡脚、线开始绕脚",
+        "motion": "扑飞失败原地蹦"
+      },
+      "gag": "笑点1转折：抢来的线轮变成脚镣",
+      "sound_cues": [
+        "脚趾打滑的急促声（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S005.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    },
+    {
+      "shot_id": "S006",
+      "start_s": 15,
+      "duration_s": 3,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "草地同一棵树旁",
+      "shot_type": "追逐全景",
+      "composition": "L8",
+      "camera": "固定全景，保留右侧树与左向空地，轴线不跨",
+      "action": "刚子原地乱蹦线绕脚，心太软上前想帮忙，也被线牵住退半步",
+      "start_state": {
+        "positions": "A左B右，线轮在B脚上",
+        "gaze": "都盯着绕脚的线",
+        "props": "线在两人之间绷紧",
+        "motion": "B乱蹦"
+      },
+      "end_state": {
+        "positions": "A前伸一步停住，B仍在原地",
+        "gaze": "A耳朵前竖、B冠羽乱",
+        "props": "线圈更乱",
+        "motion": "两人同时僵住"
+      },
+      "gag": "笑点1结果：想快反而被困住",
+      "sound_cues": [
+        "绕线的呼呼声（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S006.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    },
+    {
+      "shot_id": "S007",
+      "start_s": 18,
+      "duration_s": 3,
+      "cast": [
+        "A"
+      ],
+      "scene": "草地同一棵树旁",
+      "shot_type": "双人中近景",
+      "composition": "L1",
+      "camera": "固定机位，心太软前爪伸向线轮时轻推近",
+      "action": "心太软前爪去够线轮，爪尖打滑，只碰到线轮边缘",
+      "start_state": {
+        "positions": "A在左，B在右稍后",
+        "gaze": "A看B脚上的线轮",
+        "props": "线轮卡在B脚趾",
+        "motion": "A蹲低伸爪"
+      },
+      "end_state": {
+        "positions": "A前爪悬在半空",
+        "gaze": "A低头看打滑的爪尖",
+        "props": "线轮没动",
+        "motion": "A爪尖一滑收回"
+      },
+      "gag": "小反应：前爪按得住、取不走",
+      "sound_cues": [
+        "爪尖打滑的吱声（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S007.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    },
+    {
+      "shot_id": "S008",
+      "start_s": 21,
+      "duration_s": 3,
+      "cast": [
+        "B"
+      ],
+      "scene": "草地同一棵树旁",
+      "shot_type": "表情特写",
+      "composition": "L2",
+      "camera": "固定机位，对准刚子侧脸与卡脚的线轮",
+      "action": "刚子斜眼看心太软，昂头挺胸、翅膀半张，不肯松开卡着线轮的脚",
+      "start_state": {
+        "positions": "B在右，线轮卡脚",
+        "gaze": "斜看向左边的A",
+        "props": "线轮卡脚",
+        "motion": "原地站定"
+      },
+      "end_state": {
+        "positions": "B胸挺得更高",
+        "gaze": "转回看风筝",
+        "props": "脚趾扣得更紧",
+        "motion": "翅膀半张"
+      },
+      "gag": "嘴硬动机：越被担心越不肯示弱",
+      "sound_cues": [
+        "不服气的短促鸟鸣（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S008.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    },
+    {
+      "shot_id": "S009",
+      "start_s": 24,
+      "duration_s": 3,
+      "cast": [
+        "A"
+      ],
+      "scene": "草地同一棵树旁",
+      "shot_type": "表情特写",
+      "composition": "L2",
+      "camera": "固定机位，对准心太软低头叼线的侧脸",
+      "action": "心太软心疼地低头，用嘴轻咬线想帮刚子解开",
+      "start_state": {
+        "positions": "A在左，侧身向右",
+        "gaze": "盯住B脚上的线",
+        "props": "线尾垂在A面前",
+        "motion": "前爪收在胸前"
+      },
+      "end_state": {
+        "positions": "A头低下，胡须贴近线",
+        "gaze": "眼神专注",
+        "props": "线尾绕到胡须边",
+        "motion": "嘴轻轻咬住线"
+      },
+      "gag": "笑点2铺垫：心软选择帮忙本身埋下新麻烦",
+      "sound_cues": [
+        "牙齿轻咬线的细响（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S009.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    },
+    {
+      "shot_id": "S010",
+      "start_s": 27,
+      "duration_s": 3,
+      "cast": [
+        "B"
+      ],
+      "scene": "草地同一棵树旁",
+      "shot_type": "前景小角色与背景威胁",
+      "composition": "L3",
+      "camera": "固定机位，刚子在前景扑飞，散落线团在地面",
+      "action": "刚子扑飞去抢线头，翅膀乱扇，蓝色长尾羽扫进地上的线团",
+      "start_state": {
+        "positions": "B在右侧腾起半个身位",
+        "gaze": "盯住线头",
+        "props": "线轮仍卡脚",
+        "motion": "翅膀扑开"
+      },
+      "end_state": {
+        "positions": "B落回地面，尾羽压在线团上",
+        "gaze": "发现尾羽被缠住",
+        "props": "蓝尾羽卷进线团",
+        "motion": "扑飞变踉跄"
+      },
+      "gag": "笑点2转折：帮忙的翅膀把尾羽送进线团",
+      "sound_cues": [
+        "翅膀扑腾声（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S010.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    },
+    {
+      "shot_id": "S011",
+      "start_s": 30,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "草地树根旁",
+      "shot_type": "追逐全景",
+      "composition": "L8",
+      "camera": "固定全景，右侧树根为目标点，轴线不变",
+      "action": "线团滚动缠住心太软的胡须与前爪，两人连成一团滚向右侧树根",
+      "start_state": {
+        "positions": "A在左、B在右，线团居中",
+        "gaze": "都看着滚来的线团",
+        "props": "B尾羽缠线、A胡须沾线",
+        "motion": "线团开始滚"
+      },
+      "end_state": {
+        "positions": "两团停在右侧树根前",
+        "gaze": "晕乎乎对视",
+        "props": "两人被线连着，尾羽与胡须都缠线",
+        "motion": "撞树根停住"
+      },
+      "gag": "笑点2结果：越帮越乱，两个一起翻车",
+      "sound_cues": [
+        "撞树根的闷响（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S011.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    },
+    {
+      "shot_id": "S012",
+      "start_s": 34,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "草地树根旁",
+      "shot_type": "仰拍",
+      "composition": "L6",
+      "camera": "低机位仰拍，树在画面右侧，风筝在上方",
+      "action": "两人从树根抬头，风筝脱线后升到树杈高度",
+      "start_state": {
+        "positions": "两人在树根前",
+        "gaze": "低头看线团",
+        "props": "线轮仍卡在B脚上",
+        "motion": "刚撞停"
+      },
+      "end_state": {
+        "positions": "两人同时仰头",
+        "gaze": "盯住树杈上的风筝",
+        "props": "风筝线垂到树根附近",
+        "motion": "风筝悬在树杈"
+      },
+      "gag": "新目标建立：风筝卡住了，两人以为机会来了",
+      "sound_cues": [
+        "风筝布抖动声（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S012.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    },
+    {
+      "shot_id": "S013",
+      "start_s": 38,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "草地树根旁",
+      "shot_type": "双人中近景",
+      "composition": "L1",
+      "camera": "固定机位，保留树根与垂线位置",
+      "action": "两人在树根下站定，互相看了一眼，开始分工",
+      "start_state": {
+        "positions": "两人在树根前并排",
+        "gaze": "都看树杈",
+        "props": "线垂在两人面前",
+        "motion": "刚停下"
+      },
+      "end_state": {
+        "positions": "A靠树根左侧，B靠树根右侧",
+        "gaze": "A看上方、B盯线尾",
+        "props": "线尾在B喙可及处",
+        "motion": "A蹲下蓄力、B脚踩稳"
+      },
+      "gag": "合作铺垫：观众期待这次能成功",
+      "sound_cues": [
+        "紧张前的短暂静音（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S013.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.5,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    },
+    {
+      "shot_id": "S014",
+      "start_s": 42,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "树杈上方",
+      "shot_type": "仰拍",
+      "composition": "L6",
+      "camera": "低机位仰拍树杈，两人位于画面下方两侧",
+      "action": "心太软跳起来用前爪够风筝尾线，刚子双脚抓稳树根、喙拉线",
+      "start_state": {
+        "positions": "A左B右，风筝在右上树杈",
+        "gaze": "都盯风筝",
+        "props": "线垂下、线轮在B脚",
+        "motion": "准备动作"
+      },
+      "end_state": {
+        "positions": "A跳到最高点，B稳在树根",
+        "gaze": "A够线、B盯喙中线",
+        "props": "线被拉直",
+        "motion": "风筝晃了一下"
+      },
+      "gag": "期待铺垫：风筝看起来快要掉了",
+      "sound_cues": [
+        "树叶摩擦声（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S014.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    },
+    {
+      "shot_id": "S015",
+      "start_s": 46,
+      "duration_s": 4,
+      "cast": [
+        "A"
+      ],
+      "scene": "树杈上方",
+      "shot_type": "仰拍",
+      "composition": "L6",
+      "camera": "低机位，心太软在左下、风筝在右上，镜头轻推",
+      "action": "心太软第三次短跳，爪尖擦过风筝尾线，风筝向下晃一截",
+      "start_state": {
+        "positions": "A在左下地面",
+        "gaze": "盯住尾线",
+        "props": "尾线晃到A头顶",
+        "motion": "蹲下再跳"
+      },
+      "end_state": {
+        "positions": "A在空中最高点",
+        "gaze": "眼睛亮起",
+        "props": "尾线擦过爪尖未抓住",
+        "motion": "风筝下晃"
+      },
+      "gag": "期待顶点：观众以为下一秒就能抓住",
+      "sound_cues": [
+        "风筝下坠的呼呼声（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S015.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    },
+    {
+      "shot_id": "S016",
+      "start_s": 50,
+      "duration_s": 4,
+      "cast": [
+        "B"
+      ],
+      "scene": "树根旁",
+      "shot_type": "表情特写",
+      "composition": "L2",
+      "camera": "固定机位，对准刚子的喙、脚与长蓝尾羽",
+      "action": "刚子用喙拉线，线却绕过自己的长蓝尾羽，扑飞时把自己绑在树枝上",
+      "start_state": {
+        "positions": "B在树根右侧",
+        "gaze": "以为喙里是风筝线",
+        "props": "蓝尾羽贴近线",
+        "motion": "脚抓树根、喙向后拉"
+      },
+      "end_state": {
+        "positions": "B绕树枝半圈",
+        "gaze": "发现缠错后冠羽倒伏",
+        "props": "尾羽与线打结",
+        "motion": "翅膀半张被绷住"
+      },
+      "gag": "笑点3转折：拉的不是风筝，是自己的尾羽",
+      "sound_cues": [
+        "羽毛被绷紧的窸窣声（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S016.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    },
+    {
+      "shot_id": "S017",
+      "start_s": 54,
+      "duration_s": 5,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "树杈上方",
+      "shot_type": "前景小角色与背景威胁",
+      "composition": "L3",
+      "camera": "低机位仰拍，前景两人，背景树杈上的风筝",
+      "action": "线轮从刚子脚上弹起，飞到树杈处正好套住风筝",
+      "start_state": {
+        "positions": "A在左下落地，B缠在右侧树枝",
+        "gaze": "都看向上方",
+        "props": "线轮仍在B脚边",
+        "motion": "线猛地回弹"
+      },
+      "end_state": {
+        "positions": "A抬头，B缠树不动",
+        "gaze": "两人僵住",
+        "props": "线轮套住风筝",
+        "motion": "风筝开始上升"
+      },
+      "gag": "笑点3关键道具翻转：线轮成了风筝的新配件",
+      "sound_cues": [
+        "线轮弹跳声（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S017.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    },
+    {
+      "shot_id": "S018",
+      "start_s": 59,
+      "duration_s": 6,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "树杈上方",
+      "shot_type": "追逐全景",
+      "composition": "L8",
+      "camera": "固定全景后轻拉远，保留树与两人被拉起的方向",
+      "action": "风筝带线轮升空，把心太软的前爪和刚子的尾羽一起拽离地面",
+      "start_state": {
+        "positions": "A在左下地面，B在右侧树枝",
+        "gaze": "都仰头看风筝",
+        "props": "风筝与线轮相连",
+        "motion": "风筝刚开始上升"
+      },
+      "end_state": {
+        "positions": "两人都悬在半空，A左B右",
+        "gaze": "大眼对视",
+        "props": "胡须与尾羽都连着线",
+        "motion": "整体向右上方移动"
+      },
+      "gag": "笑点3结果：以为在收风筝，实际被风筝收走",
+      "sound_cues": [
+        "升空的风声（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S018.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.5,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    },
+    {
+      "shot_id": "S019",
+      "start_s": 65,
+      "duration_s": 3,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "树梢天空",
+      "shot_type": "表情特写",
+      "composition": "L2",
+      "camera": "固定机位，两人悬空并列，天空为背景",
+      "action": "心太软胡须缠线、前爪护着刚子，刚子冠羽倒伏、尾羽还绑着线，两人对视",
+      "start_state": {
+        "positions": "A左B右悬空",
+        "gaze": "互相看着",
+        "props": "线连着两人上方",
+        "motion": "被带着飘"
+      },
+      "end_state": {
+        "positions": "位置不变，身体同时一僵",
+        "gaze": "一起看向画面右上",
+        "props": "线突然换方向",
+        "motion": "飘移停顿"
+      },
+      "gag": "钩子前的静默反应",
+      "sound_cues": [
+        "由远及近的鸟鸣（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S019.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    },
+    {
+      "shot_id": "S020",
+      "start_s": 68,
+      "duration_s": 2,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "树梢天空",
+      "shot_type": "第三方反应",
+      "composition": "L4",
+      "camera": "固定机位，反打到树梢上方，鸟群在画面右上",
+      "action": "一群鸟掠过，一只大鸟叼住风筝线朝鸟群方向飞走，把两人拖出画面",
+      "start_state": {
+        "positions": "两人在左下悬空，鸟群在右上远处",
+        "gaze": "两人盯住鸟群",
+        "props": "线绷直",
+        "motion": "鸟群接近"
+      },
+      "end_state": {
+        "positions": "两人被拖向画面右外，大鸟在前",
+        "gaze": "瞪大眼",
+        "props": "线被大鸟叼走",
+        "motion": "整体向右上飞出"
+      },
+      "gag": "结尾钩子：新危险改变方向，留待下一集",
+      "sound_cues": [
+        "群鸟振翅声（待音效阶段）"
+      ],
+      "image_path": "episodes/E001-kite/keyframes/S020.webp",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.5,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": []
+    }
+  ]
+}

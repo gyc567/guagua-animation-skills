@@ -34,6 +34,24 @@ Skill instructions are currently in Chinese; you can request outputs in another 
 
 A [minimal handoff example](examples/minimal-handoff/episode.json) demonstrates a 9-second opening excerpt with draft characters and pending media. It is not a generated episode. Text planning may continue without images; media production still requires approved character references.
 
+## Real production record
+
+[episodes/E001-kite](episodes/E001-kite/) is a real production run of this workflow: "Flying a Kite", a dialogue-free contrast comedy between a fluffy calico cat and a colourful parrot, roughly 70 seconds in 9:16 vertical.
+
+| Stage | Status |
+|---|---|
+| Characters / story / storyboard | 20 shots, timeline continuous from 0 to 70 seconds |
+| Keyframes | **20 / 20 passed visual review** |
+| Animated clips | 3 / 20 passed (S001, S002, S004) |
+| Sound | 16 assets plus a 70-second upbeat BGM, 33 cues covering every shot |
+| Editing | Reproducible scripts, output 1080×1920 / 30fps / 70.000 s |
+
+It also records real failures and retries: the image model repeatedly drew the cat upright instead of quadrupedal during airborne shots, and image-to-video redrew the parrot's wing as a hand gripping the spool. Those rejected assets are kept locally under `rejected/` for comparison (not committed); the affected shots were redone and the reasons recorded.
+
+See [episodes/E001-kite/README.md](episodes/E001-kite/README.md) for full prompts, per-shot review notes, tool constraints and the audio timeline. The exported film is still a work-in-progress preview (animated shots plus static keyframes), **not a final cut**.
+
+`examples/minimal-handoff` shows file-handoff structure with all media states pending; `episodes/E001-kite` is a genuinely generated, per-shot reviewed run. They serve different purposes.
+
 ## What you need
 
 Text planning requires Codex and file access. Images, video and audio require separately available tools and accounts. Editing requires an actual editor or tools such as FFmpeg. Read the relevant tool instructions before execution; model availability and pricing are checked at runtime. The source project's `image2.5` preference is not a claim of model availability; specify your own preferred tools as needed.

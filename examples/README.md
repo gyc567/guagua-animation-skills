@@ -42,6 +42,12 @@ $ops-compiler 使用项目内已审核的第1至6集和记录的高光时间码�
 
 Expected outputs depend on real assets and tool availability. Text-only planning is not evidence of successful media generation.
 
+## 真实产出记录 / Real production record
+
+[episodes/E001-kite](../episodes/E001-kite/) 是一次真实媒体的端到端产出：20 镜全部关键帧通过审核，3 镜动画通过，附可复现的音效与剪辑脚本。
+
+A real end-to-end run with reviewed keyframes, animated clips, a full audio timeline and reproducible editing scripts.
+
 ## 最小交接文件 / Minimal handoff files
 
 [minimal-handoff](minimal-handoff/episode.json) 是一个**9秒、3镜的开场片段**，仅演示文件交接，不是完整70秒故事或实际生成案例；默认创作方向未改变。
