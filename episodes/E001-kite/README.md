@@ -18,7 +18,7 @@ episodes/E001-kite/
 ├── keyframes/               # 20 张已审核关键帧，按镜号命名 S001.webp … S020.webp
 ├── clips/                   # 3 段已审核动画片段 S001.mp4 / S002.mp4 / S004.mp4
 ├── reference-images/        # 角色参考图（猫、鹦鹉，WebP）
-├── rejected/                # 未通过审核的素材，本地保留作对照（不入库）
+├── rejected/                # 未通过审核的素材，保留作对照（含重做前后的差异）
 ├── audio/
 │   ├── mix-preview.mp3      # 70.000 秒混音成品
 │   ├── bgm-xiaokuan.mp3     # 轻快木琴式 BGM
@@ -54,6 +54,18 @@ python3 scripts/build_final.py --preview  # -> final-preview.mp4
 成片参数：1080×1920 / 30fps / MP4 H.264 (crf 20) + AAC 192k / 44.1kHz。
 关键帧为 1024×1536 (2:3)，按 `scale=increase` 等比填满后左右各裁 7.8%，角色居中不受影响。
 图片统一存为 WebP（q92，无可见画质损失，体积约为 PNG 的 1/8）；音频为 MP3 192k。
+
+## rejected/ 说明
+
+审核未通过、被重做替代的中间素材，全部保留以便对照重做前后的差异：
+
+- `cat-reference-rejected-bipedal.png` → `cat-reference-rejected-bipedal.webp`：draft-v2 猫参考图直立人形姿态
+- `S001-v2-superseded` / `S002-v2-superseded`：draft-v2 版关键帧
+- `S00x-rejected-upright-cat`：猫被生成成直立人形，违反四足设定
+- `S014-accepted-circular-crop`：动作合格但被生成成圆形裁切，未采用
+- `S014-rejected-wing-hand-v2`：鹦鹉翅膀被重绘成"手"
+- `S020-rejected-upright-cat-and-extra-parrot`：画面多出一只同款绿鹦鹉充当"大鸟"
+- `S003-rejected-*` / `S005-rejected-hand-spool`：图生视频把鹦鹉翅膀或脚重绘成"手"握线轮
 
 ## 待办
 

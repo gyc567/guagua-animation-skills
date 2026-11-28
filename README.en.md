@@ -46,7 +46,9 @@ A [minimal handoff example](examples/minimal-handoff/episode.json) demonstrates 
 | Sound | 16 assets plus a 70-second upbeat BGM, 33 cues covering every shot |
 | Editing | Reproducible scripts, output 1080×1920 / 30fps / 70.000 s |
 
-It also records real failures and retries: the image model repeatedly drew the cat upright instead of quadrupedal during airborne shots, and image-to-video redrew the parrot's wing as a hand gripping the spool. Those rejected assets are kept locally under `rejected/` for comparison (not committed); the affected shots were redone and the reasons recorded.
+It also records real failures and retries: the image model repeatedly drew the cat upright instead of quadrupedal during airborne shots, and image-to-video redrew the parrot's wing as a hand gripping the spool. Those rejected assets and superseded versions are **all kept under `episodes/E001-kite/rejected/`**, so the before/after difference can be compared frame by frame; the affected shots were redone and the reasons recorded.
+
+Every artefact of this episode is committed: character sheet, story, storyboard, 20 reviewed keyframes, 3 reviewed animated clips, 16 sound assets, the BGM, the mixed audio, the exported preview, reproducible scripts, plus the production log ([docs/production-log](docs/production-log/)) and the security audit report ([docs](docs/)).
 
 See [episodes/E001-kite/README.md](episodes/E001-kite/README.md) for full prompts, per-shot review notes, tool constraints and the audio timeline. The exported film is still a work-in-progress preview (animated shots plus static keyframes), **not a final cut**.
 

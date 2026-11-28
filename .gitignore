@@ -5,6 +5,3 @@
 __pycache__/
 *.pyc
 outputs/
-
-# 审核未通过的中间素材，仅本地保留作对照，不入库
-episodes/*/rejected/

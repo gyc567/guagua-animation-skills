@@ -4,7 +4,7 @@
 - 画风锚点：暖色 3D 卡通、心太软=毛茸茸三花猫穿红毛衣（四足、不直立）、刚子=彩色鹦鹉（双脚与喙、翅膀不持物）
 - 无对白：嘴部只做惊呼/紧张表情，不生成说话口型；视频音轨按 sound-designer 阶段决定保留或静音
 - 首帧：各镜已审核关键帧，作为 image-to-video 的第一帧
-- 状态：S001 已试跑通过（视频路径 `clips/Subtle_2_5D_animation_from_the_2026-11-28T03-57-06.mp4`，模型 4.46 秒、取用 0–3 秒）；当前按用户选择 1 扩展 S002–S005
+- 状态：S001 已试跑通过（视频路径 `clips/S001.mp4`，模型 4.46 秒、取用 0–3 秒）；当前按用户选择 1 扩展 S002–S005
 - 工具能力：VideoGen 要求 `seconds` 为 4–15；S001–S010 等 3 秒镜头按“生成 4 秒再截取 0–3 秒”处理。实测输出 768×1152、24fps、带 AAC 音轨，aspect_ratio=9:16 生效
 - 审核：已抽帧查看首/中/末帧，角色一致、线轮与线连续、有细微后仰/瞪眼动作、无变形闪烁；属“绷线僵住”镜头，小幅动作合适
 
@@ -71,11 +71,11 @@
 
 | 镜号 | 结果 | 视频文件 | 说明 |
 |---|---|---|---|
-| S001 | 通过 | `clips/Subtle_2_5D_animation_from_the_2026-11-28T03-57-06.mp4` | 细微后仰/瞪眼，绷线僵住镜头合适；取 0–3 秒 |
-| S002 | 通过 | `clips/Subtle_2_5D_animation_from_the_2026-11-28T04-01-24.mp4` | 猫四足按轮、担忧表情、轻推近；取 0–3 秒 |
-| S003 | 未通过（作废 2 次） | `clips/S003-rejected-wing-hand.mp4`、`clips/S003-rejected-hand-v2.mp4` | 图生视频把鹦鹉翅膀重绘成"手"握线轮，两次均违反"翅膀不持物" |
-| S004 | 通过 | `clips/Subtle_2_5D_animation_from_the_2026-11-28T04-05-51.mp4` | 猫扑空、鹦鹉脚钩轮、轴线正确；取 0–3 秒 |
-| S005 | 未通过（作废 1 次） | `clips/S005-rejected-hand-spool.mp4` | 线轮被生成的"手"握住而非卡在脚趾间，且有运动模糊 |
+| S001 | 通过 | `clips/S001.mp4` | 细微后仰/瞪眼，绷线僵住镜头合适；取 0–3 秒 |
+| S002 | 通过 | `clips/S002.mp4` | 猫四足按轮、担忧表情、轻推近；取 0–3 秒 |
+| S003 | 未通过（作废 2 次） | `rejected/S003-rejected-wing-hand.mp4`、`rejected/S003-rejected-hand-v2.mp4` | 图生视频把鹦鹉翅膀重绘成"手"握线轮，两次均违反"翅膀不持物" |
+| S004 | 通过 | `clips/S004.mp4` | 猫扑空、鹦鹉脚钩轮、轴线正确；取 0–3 秒 |
+| S005 | 未通过（作废 1 次） | `rejected/S005-rejected-hand-spool.mp4` | 线轮被生成的"手"握住而非卡在脚趾间，且有运动模糊 |
 
 - 工具实测：VideoGen 输出 768×1152 / 24fps / 4.46 秒 / 带 AAC 音轨；`seconds` 下限 4，故 3 秒镜头取 0–3 秒。
 - **阻塞**：生成 S003 重做版时 VideoGen 返回 HTTP 429（code 14018）“额度已用尽”，需购买加量包后继续。所有视频生成调用已停止，不再重试。
@@ -200,11 +200,11 @@
 **音效素材（真实文件，16 个 + BGM）**
 - 本地 FFmpeg 合成：`line-taut`（线绷紧）、`line-winding`（绕线呼呼）、`paw-grass`（爪垫摩擦）、`thud-root`（撞树根）、`wing-flutter`（翅膀扑腾）、`kite-flap`（风筝布抖）、`rising-wind`（升空风声）、`flock-wings`（群鸟振翅）、`meow-cat`（猫叫）、`gasp`（吸气）、`ambience-field`（草地底噪 70s）
 - macOS 系统音效（/System/Library/Sounds）：`Tink.aiff`→惊讶叮声、`Glass.aiff`→咔哒、`Ping.aiff`→线轮弹跳、`Frog.aiff`→变调上扬作鹦鹉尖叫
-- BGM：`audio/bgm-xiaokuan.wav`，70.06 秒，四音木琴式正弦 + 回声，轻快风格，结尾 4 秒渐出
+- BGM：`audio/bgm-xiaokuan.mp3`，70.06 秒，四音木琴式正弦 + 回声，轻快风格，结尾 4 秒渐出
 
 **音频时间轴**：`audio.json`，33 条 cue（31 音效 + BGM/环境底噪），覆盖全部 20 镜；已用 silencedetect 验证落位与设计时间一致（如 1.36 / 5.42 / 7.43 / 10.13 / 33.21 / 68.2 秒），无超界。
 
-**混音**：`python3 build_mix.py` → `audio/mix-preview.wav`，70.000 秒，均值 -35.8dB、峰值 -7.5dB、Flat factor 0（无削波）。视频自带模型环境音统一静音（`mix_policy.source_audio=mute`），避免与音效叠加掩盖。
+**混音**：`python3 build_mix.py` → `audio/mix-preview.mp3`，70.000 秒，均值 -35.8dB、峰值 -7.5dB、Flat factor 0（无削波）。视频自带模型环境音统一静音（`mix_policy.source_audio=mute`），避免与音效叠加掩盖。
 
 **剪辑**：`python3 build_final.py [--preview]` → `final.mp4` / `final-preview.mp4`
 - 参数：1080×1920 / 30fps / MP4 H.264 (crf 20) + AAC 192k / 44.1kHz

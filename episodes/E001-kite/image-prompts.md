@@ -11,20 +11,20 @@
 
 | 角色 | 参考图路径 | 审核结果 |
 |---|---|---|
-| 心太软（A，draft-v3） | `reference-images/Animation_character_reference__2026-11-28T03-21-49.png` | 按用户提供的照片重做：橘色/灰黑三花斑纹、祖母绿大眼、粉鼻、白色口鼻与长胡须、红色针织毛衣；毛茸茸质感明显，三视图一致、六表情齐全、四足站立 |
-| 刚子（B，沿用） | `reference-images/Character_reference_sheet_for__2026-11-28T03-16-53.png` | 设计未变：绿身红橙腹、蓝长尾、黄喙、冠羽、双脚对趾，六表情齐全 |
+| 心太软（A，draft-v3） | `reference-images/cat-xintairuan-ref.webp` | 按用户提供的照片重做：橘色/灰黑三花斑纹、祖母绿大眼、粉鼻、白色口鼻与长胡须、红色针织毛衣；毛茸茸质感明显，三视图一致、六表情齐全、四足站立 |
+| 刚子（B，沿用） | `reference-images/parrot-gangzi-ref.webp` | 设计未变：绿身红橙腹、蓝长尾、黄喙、冠羽、双脚对趾，六表情齐全 |
 
 历史/作废留存（均未采用为当前版本）：
-- `reference-images/cat-reference-rejected-bipedal.png`：draft-v2 第一版猫参考图，直立人形姿态，作废。
-- `reference-images/Animation_character_reference__2026-11-28T03-17-23.png`：draft-v2 黄色猫参考图，被 draft-v3 取代。
-- `images/S001-rejected-wing-hand.png`：S001 第一版鹦鹉翅膀出现"手"，作废。
-- `images/S001-v2-superseded.png`、`images/S002-v2-superseded.png`：draft-v2 关键帧，被 draft-v3 取代。
-- `images/S011-rejected-upright-cat.png`：S011 第一版猫呈直立坐姿、前爪抬起像手，违反四足设定，作废。
-- `images/S014-rejected-upright-cat.png`、`images/S014-rejected-wing-hand-v2.png`：S014 首版猫直立且鹦鹉翅膀出手、二版猫仍偏直立，均作废。
-- `images/S015-rejected-upright-cat.png`：S015 首版猫直立跳跃、前爪像手，作废。
-- `images/S018-rejected-upright-cat.png`、`images/S019-rejected-upright-cat.png`：S018/S019 首版猫在空中直立、前爪像手，作废。
-- `images/S020-rejected-upright-cat-and-extra-parrot.png`：S020 首版猫直立且画面多出一只同款绿鹦鹉充当"大鸟"，作废。
-- `images/S014-accepted-circular-crop.png`：S014 动作合格但被生成成圆形裁切，未采用为最终版。
+- `rejected/cat-reference-rejected-bipedal.webp`：draft-v2 第一版猫参考图，直立人形姿态，作废。
+- `rejected/cat-ref-v2-superseded.webp`：draft-v2 黄色猫参考图，被 draft-v3 取代。
+- `rejected/S001-rejected-wing-hand.webp`：S001 第一版鹦鹉翅膀出现"手"，作废。
+- `rejected/S001-v2-superseded.webp`、`rejected/S002-v2-superseded.webp`：draft-v2 关键帧，被 draft-v3 取代。
+- `rejected/S011-rejected-upright-cat.webp`：S011 第一版猫呈直立坐姿、前爪抬起像手，违反四足设定，作废。
+- `rejected/S014-rejected-upright-cat.webp`、`rejected/S014-rejected-wing-hand-v2.webp`：S014 首版猫直立且鹦鹉翅膀出手、二版猫仍偏直立，均作废。
+- `rejected/S015-rejected-upright-cat.webp`：S015 首版猫直立跳跃、前爪像手，作废。
+- `rejected/S018-rejected-upright-cat.webp`、`rejected/S019-rejected-upright-cat.webp`：S018/S019 首版猫在空中直立、前爪像手，作废。
+- `rejected/S020-rejected-upright-cat-and-extra-parrot.webp`：S020 首版猫直立且画面多出一只同款绿鹦鹉充当"大鸟"，作废。
+- `rejected/S014-accepted-circular-crop.webp`：S014 动作合格但被生成成圆形裁切，未采用为最终版。
 
 ## 角色版本与道具约定（draft-v3）
 
