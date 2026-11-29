@@ -1,0 +1,39 @@
+# E002《森林大逃亡》音效精选清单
+# 格式：分类<TAB>音效标题（Mixkit 页面上的原标题）
+# 来源：https://mixkit.co/free-sound-effects/ —— Mixkit Sound Effects Free License，可商用、无需署名
+
+# 环境底噪
+forest	Little birds singing in the trees
+forest	Forest birds ambience
+forest	Wind in the forest
+forest	Footsteps in the forest ground
+forest	Running through the forest
+forest	Wolves at scary forest
+nature	Dry leaves rustling
+nature	Night forest with insects
+nature	Wind blowing ambience
+nature	Birds chirping near the river
+nature	River water flow and surroundings
+water	Water splash
+water	Jump into the water
+water	Water flowing ambience loop
+insects	Bee buzz
+insects	Big bee hard flying sound
+insects	Cartoon angry insect buzz
+insects	Cartoon insect long buzz
+animals	Wolf howling
+animals	Aggressive beast roar
+animals	Sweet kitty meow
+animals	Cartoon kitty begging meow
+animals	Little birds singing in the trees
+glass	Glass break with hammer thud
+glass	Dropping ice into a glass
+footsteps	Walking through dry forest leaves
+footsteps	Footsteps on tall grass
+footsteps	Heavy grass step
+footsteps	Footsteps in woods loop
+footsteps	Monster footstep
+whoosh	Cinematic whoosh fast transition
+whoosh	Flickering insect whoosh
+birds	Bird movement while flying
+forest	Forest birds singing

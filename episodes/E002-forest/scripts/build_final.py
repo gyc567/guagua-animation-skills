@@ -66,6 +66,7 @@ def main():
          "-c", "copy", silent])
 
     run(["ffmpeg", "-v", "error", "-y", "-i", silent, "-i", MIX,
+         "-filter:a", "alimiter=limit=0.794:attack=5:release=50,volume=-4.5dB",
          "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", OUT])
 
     meta = run_probe(OUT)

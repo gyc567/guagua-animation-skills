@@ -17,8 +17,9 @@ episodes/E002-forest/
 ├── keyframes/             # 20 张关键帧 S001.png … S020.png
 ├── clips/                 # 16 段镜头动画 S001.mp4 … S020.mp4（缺 4 镜）
 ├── audio/
-│   ├── sfx/               # 复用 E001 音效 + 5 个本集合成音效
-│   └── mix-preview.mp3    # 70.000 秒混音
+│   ├── sfx/               # 复用 E001 音效 + 5 个本集合成音效（兜底用）
+│   ├── sfx_mixkit/        # 33 条 Mixkit 免费真实录音 + catalog.json + SOURCES.md
+│   └── mix-preview.mp3    # 70.000 秒混音（65 条 cue，逐镜 RMS 覆盖表）
 ├── scripts/
 │   ├── prompts.py         # 20 镜关键帧提示词库
 │   ├── gen_keyframes.py   # 关键帧批量生成（断点续跑）
@@ -44,8 +45,11 @@ export XYQ_VIDEO_RES=""                        # 该模型不传分辨率
 python3 scripts/gen_videos.py
 
 # 3. 混音 + 成片（本地，不消耗积分）
-python3 scripts/build_mix.py
-python3 scripts/build_final.py
+python3 scripts/build_mix.py      # 输出逐镜 RMS 覆盖表，任一镜头偏弱即视为缺音效
+python3 scripts/build_final.py    # 拼接 + 限幅封装
+
+# 音效素材（首次或补素材时；Mixkit 免费音效，可商用无需署名）
+python3 ../../tools/fetch_sfx.py --out audio/sfx_mixkit --select ../../tools/sfx_manifest_e002.txt
 ```
 
 ## 生成记录
@@ -56,7 +60,7 @@ python3 scripts/build_final.py
 | 灰狼参考图 | 1 张 | 智能图片V2.5 Pro，1:1，含四视图与三表情，附体型对比 |
 | 关键帧 | 20/20 | 1K 9:16，模型 智能图片V2.5 Pro，effort medium，每张约 3 积分 |
 | 镜头动画 | 16/20 | Seedance 2.5 720p（S001）、480p（S002）、Seedance 2.0 Mini（S003 等 13 镜）、Wan 3.0（S004） |
-| 音效 | 31 cue | 复用 E001 音效 11 个 + 本集合成 5 个（狼吼/落水/蜂鸣/刹车/冰击）+ 复用 BGM |
+| 音效 | **65 cue** | 33 条 Mixkit 真实录音（狼嚎/水花/蜂群/猫叫/脚步/环境底噪）+ 复用 BGM（带闪避）；逐镜 RMS 覆盖表验证 20/20 有声 |
 | 成片 | 70.000 秒 | 1080×1920 / 30fps / crf 20 / AAC 192k，无黑帧，混音均值 -35.8dB |
 
 ## 已知问题
@@ -64,4 +68,5 @@ python3 scripts/build_final.py
 - **S009 / S010 / S014 / S019 为静态关键帧**：积分额度耗尽（余额不足），成片用静态帧兜底，四个镜头无动作。补足积分后重跑 `gen_videos.py` 再 `build_final.py` 即可升级为全动画版。
 - **画质档位不统一**：S002 为 480p，其余为 720p，成片统一缩放到 1080×1920 后无可见差异，但源文件本身有别。
 - **画面带 "AI生成" 水印**：小云雀账号级 AIGC 标注默认开启，与 E001 素材一致，未做改动。
-- **合成音效为示意音效**：狼吼、落水、蜂鸣、刹车、冰击由 FFmpeg 振荡器/噪声滤波合成，不是实录素材。
+- **音效为 Mixkit 免费素材**：33 条真实录音来自 Mixkit（Mixkit Sound Effects Free License，可商用、无需署名），来源逐条记录在 `audio/sfx_mixkit/SOURCES.md`；另有 5 个 FFmpeg 合成音效作为兜底，仍在库中但主音轨未使用。
+- **响度**：成片实测 mean -30.4 dB / peak -2.4 dB（留足 AAC 编码余量，无削波）。
