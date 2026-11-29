@@ -1,0 +1,955 @@
+{
+  "episode_id": "E002-forest-draft",
+  "fps": 30,
+  "target_duration_s": 70,
+  "shots": [
+    {
+      "shot_id": "S001",
+      "start_s": 0,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "森林深处落叶地",
+      "shot_type": "全景",
+      "composition": "L1",
+      "camera": "固定机位俯角，落叶堆在画面中央，四周高树围合",
+      "action": "风筝线断，胖橘与翠翠从半空摔进厚落叶堆，叶子炸开，两人晕乎乎从叶堆里探出头",
+      "start_state": {
+        "positions": "两人从画面上方坠落，落叶堆居中",
+        "gaze": "紧闭眼",
+        "props": "断掉的风筝线飘落",
+        "motion": "下坠"
+      },
+      "end_state": {
+        "positions": "两人头从叶堆探出，并排",
+        "gaze": "晕乎乎转圈对焦",
+        "props": "断线挂在上方树枝（E001彩蛋）",
+        "motion": "落叶缓缓飘落"
+      },
+      "gag": "开场承接 E001 钩子，摔落本身是小笑点，不在此镜兑现主笑点",
+      "sound_cues": [
+        "落叶沙沙",
+        "闷响（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S001.png",
+      "video_path": "episodes/E002-forest/clips/S001.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 4,
+      "freeze_s": 0.3,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "Seedance_2.5",
+          "task_id": "skill_a1be8ea3-de85-426b-897a-a114c84f1dca",
+          "thread_id": "skill_42e75335-0890-40c4-8a69-23ab2881a877",
+          "generated_duration_s": 4,
+          "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_42e75335-0890-40c4-8a69-23ab2881a877&agent_name=pippit_video_part_agent"
+        }
+      ]
+    },
+    {
+      "shot_id": "S002",
+      "start_s": 4,
+      "duration_s": 3,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "森林深处",
+      "shot_type": "双人中景",
+      "composition": "L1",
+      "camera": "固定机位，两人居中，背景高树无参照物",
+      "action": "胖橘原地转圈辨别方向，看左看右全是树；翠翠在旁歪头，头顶短羽困惑地抖动",
+      "start_state": {
+        "positions": "A左B右站立",
+        "gaze": "各自张望",
+        "props": "无",
+        "motion": "胖橘缓慢转圈"
+      },
+      "end_state": {
+        "positions": "胖橘转完一圈回到原位，和翠翠面面相觑",
+        "gaze": "对视",
+        "props": "无",
+        "motion": "停住"
+      },
+      "gag": "迷路窘境，铺垫危险前的平静",
+      "sound_cues": [
+        "森林环境底噪",
+        "远处鸟叫（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S002.png",
+      "video_path": "episodes/E002-forest/clips/S002.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 3,
+      "freeze_s": 0.3,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "Seedance_2.5",
+          "task_id": "skill_f683a3eb-834c-423f-8f0a-e6e7d4c2f780",
+          "thread_id": "skill_b4f449b9-8e45-4b77-a409-3803642b018e",
+          "generated_duration_s": 4,
+          "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_b4f449b9-8e45-4b77-a409-3803642b018e&agent_name=pippit_video_part_agent"
+        }
+      ]
+    },
+    {
+      "shot_id": "S003",
+      "start_s": 7,
+      "duration_s": 3,
+      "cast": [
+        "B"
+      ],
+      "scene": "森林低空",
+      "shot_type": "跟拍中景",
+      "composition": "L2",
+      "camera": "固定机位，树冠层横在画面上方",
+      "action": "翠翠起飞想侦察，刚拉升就撞进横枝，扑腾两下弹回来摔在落叶上，头顶短羽乱成一团",
+      "start_state": {
+        "positions": "翠翠从地面起跳拉升",
+        "gaze": "向上",
+        "props": "无",
+        "motion": "短距拉升"
+      },
+      "end_state": {
+        "positions": "翠翠摔回地面落叶上，仰面",
+        "gaze": "晕眩",
+        "props": "被撞的树枝还在晃动",
+        "motion": "树枝回弹"
+      },
+      "gag": "翠翠逞强吃亏的小笑点，同时交代密林飞不出去",
+      "sound_cues": [
+        "翅膀扑腾",
+        "撞枝闷响（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S003.png",
+      "video_path": "episodes/E002-forest/clips/S003.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 3,
+      "freeze_s": 0.3,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "Seedance_2.0_mini_lite",
+          "task_id": "skill_8d35ca2d-16cf-4b1f-94c0-f6bd14471bc5",
+          "thread_id": "skill_8c3b2159-b760-4f50-998d-c2947d077691",
+          "generated_duration_s": 4,
+          "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_8c3b2159-b760-4f50-998d-c2947d077691&agent_name=pippit_video_part_agent"
+        }
+      ]
+    },
+    {
+      "shot_id": "S004",
+      "start_s": 10,
+      "duration_s": 3,
+      "cast": [
+        "C"
+      ],
+      "scene": "森林草丛",
+      "shot_type": "反派出场特写",
+      "composition": "L3",
+      "camera": "低机位固定，草丛在前景，狼从暗处走出",
+      "action": "草丛窸窣，一双黄眼睛在暗处亮起，灰狼慢慢走出，舔嘴、低吼，凶相毕露",
+      "start_state": {
+        "positions": "狼在草丛后暗处，只露眼睛",
+        "gaze": "锁定画外两人方向",
+        "props": "无",
+        "motion": "草丛晃动"
+      },
+      "end_state": {
+        "positions": "狼全身走出草丛站定",
+        "gaze": "锁定",
+        "props": "无",
+        "motion": "低吼、舔嘴"
+      },
+      "gag": "反派登场，恐怖感为下一秒反转蓄力",
+      "sound_cues": [
+        "草丛窸窣",
+        "低吼（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S004.png",
+      "video_path": "episodes/E002-forest/clips/S004.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 3,
+      "freeze_s": 0.3,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "wan3.0",
+          "task_id": "skill_168bfa0a-951c-4f3b-a482-df7b7a84fba3",
+          "thread_id": "skill_f86554b7-19f1-408f-bb43-d82a781d8d50",
+          "generated_duration_s": 4,
+          "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_f86554b7-19f1-408f-bb43-d82a781d8d50&agent_name=pippit_video_part_agent"
+        }
+      ]
+    },
+    {
+      "shot_id": "S005",
+      "start_s": 13,
+      "duration_s": 2,
+      "cast": [
+        "A",
+        "B",
+        "C"
+      ],
+      "scene": "森林深处",
+      "shot_type": "双人对峙中近景",
+      "composition": "L4",
+      "camera": "固定机位，前景两人背影，狼在纵深处，轴线自左向右",
+      "action": "两人与狼对视一秒，同时炸毛——胖橘弓背炸尾、翠翠头顶短羽炸开，转身开跑",
+      "start_state": {
+        "positions": "A左B右背影在前景，狼在纵深处",
+        "gaze": "双方对视",
+        "props": "无",
+        "motion": "静止一瞬"
+      },
+      "end_state": {
+        "positions": "两人转身向画面右侧跑出",
+        "gaze": "向前",
+        "props": "无",
+        "motion": "起步狂奔"
+      },
+      "gag": "静态对峙到爆发狂奔的节奏切换",
+      "sound_cues": [
+        "炸毛嗖声",
+        "起跑蹬地（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S005.png",
+      "video_path": "episodes/E002-forest/clips/S005.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 2,
+      "freeze_s": 0.2,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "Seedance_2.0_mini_lite",
+          "task_id": "skill_8adbb292-8d9e-4063-a156-2d240a4b9ccb",
+          "thread_id": "skill_f3889aa1-ae81-497d-bbc0-31ac3070ca0a",
+          "generated_duration_s": 4,
+          "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_f3889aa1-ae81-497d-bbc0-31ac3070ca0a&agent_name=pippit_video_part_agent"
+        }
+      ]
+    },
+    {
+      "shot_id": "S006",
+      "start_s": 15,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B",
+        "C"
+      ],
+      "scene": "森林倒木区",
+      "shot_type": "追逐全景",
+      "composition": "L1",
+      "camera": "固定全景，倒木横在画面中景，轴线自左向右",
+      "action": "两人狂奔，胖橘贴地钻过倒木下的窄缝，翠翠低飞掠过倒木；狼体型大卡了一下、硬挤过去撞得倒木晃动",
+      "start_state": {
+        "positions": "A左前B中，狼在左后追近",
+        "gaze": "都向前",
+        "props": "倒木横陈",
+        "motion": "全速奔跑"
+      },
+      "end_state": {
+        "positions": "两人已过倒木在右侧，狼刚挤过倒木",
+        "gaze": "狼紧盯前方",
+        "props": "倒木被撞得移位",
+        "motion": "持续追逐"
+      },
+      "gag": "体型差喜剧：窄缝对小而快有利，狼硬挤显笨重",
+      "sound_cues": [
+        "奔跑脚步",
+        "木头挤压吱呀（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S006.png",
+      "video_path": "episodes/E002-forest/clips/S006.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 4,
+      "freeze_s": 0.2,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "Seedance_2.0_mini_lite",
+          "task_id": "skill_95a5bb71-b8ad-44ea-bea9-73822245ba90",
+          "thread_id": "skill_95e502b8-f226-47ee-ac2a-1023e2f93c15",
+          "generated_duration_s": 4,
+          "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_95e502b8-f226-47ee-ac2a-1023e2f93c15&agent_name=pippit_video_part_agent"
+        }
+      ]
+    },
+    {
+      "shot_id": "S007",
+      "start_s": 19,
+      "duration_s": 3,
+      "cast": [
+        "A",
+        "B",
+        "C"
+      ],
+      "scene": "老树下（挂冰凌）",
+      "shot_type": "追逐中近景",
+      "composition": "L2",
+      "camera": "固定机位，老树在画面右侧，冰凌挂在枝头",
+      "action": "笑点1铺垫+触发：狼逼近到只差一个身位、爪子快够到翠翠尾羽；胖橘急转弯贴树而过，大尾巴扫到树干，枝头冰凌震落",
+      "start_state": {
+        "positions": "A贴树过弯，B低飞在前，狼紧咬在后",
+        "gaze": "狼盯着翠翠尾羽",
+        "props": "冰凌挂枝头",
+        "motion": "急转弯"
+      },
+      "end_state": {
+        "positions": "两人冲出画面右侧，狼正从树下经过",
+        "gaze": "狼抬头一瞬",
+        "props": "冰凌断裂下坠中",
+        "motion": "冰凌坠落"
+      },
+      "gag": "笑点1铺垫+触发：尾巴扫树震落冰凌",
+      "sound_cues": [
+        "急转弯摩擦",
+        "冰凌断裂脆响（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S007.png",
+      "video_path": "episodes/E002-forest/clips/S007.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 3,
+      "freeze_s": 0.2,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "Seedance_2.0_mini_lite",
+          "task_id": "skill_78eb7ef0-c01f-48d0-8b5d-b24fcafb14ce",
+          "thread_id": "skill_4c0d929c-2666-4c7b-bb0e-7406b8db2319",
+          "generated_duration_s": 4,
+          "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_4c0d929c-2666-4c7b-bb0e-7406b8db2319&agent_name=pippit_video_part_agent"
+        }
+      ]
+    },
+    {
+      "shot_id": "S008",
+      "start_s": 22,
+      "duration_s": 3,
+      "cast": [
+        "A",
+        "C"
+      ],
+      "scene": "老树下",
+      "shot_type": "反派反应特写",
+      "composition": "L3",
+      "camera": "固定机位对准狼，胖橘在画面左缘回头",
+      "action": "笑点1结果：冰坨正中狼头，狼眼睛瞪圆冒金星、原地转圈；胖橘跑出去两步又回头愣住看了一眼，才继续跑",
+      "start_state": {
+        "positions": "狼在画面中央，冰坨落至头顶",
+        "gaze": "狼眼瞪圆",
+        "props": "冰坨砸在狼头上",
+        "motion": "下坠命中"
+      },
+      "end_state": {
+        "positions": "狼原地转圈，胖橘从左缘出画",
+        "gaze": "狼晕眩无神，胖橘错愕",
+        "props": "冰坨碎在脚边",
+        "motion": "狼转圈减速"
+      },
+      "gag": "笑点1兑现：天降冰坨砸狼头",
+      "sound_cues": [
+        "冰坨砸头咚声",
+        "晕眩音效（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S008.png",
+      "video_path": "episodes/E002-forest/clips/S008.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 3,
+      "freeze_s": 0.3,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "Seedance_2.0_mini_lite",
+          "task_id": "skill_64d3de41-9b15-49e6-ab24-95d6243b4e04",
+          "thread_id": "skill_d82b5abc-dc43-4e99-8a94-d2f2c3b64131",
+          "generated_duration_s": 4,
+          "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_d82b5abc-dc43-4e99-8a94-d2f2c3b64131&agent_name=pippit_video_part_agent"
+        }
+      ]
+    },
+    {
+      "shot_id": "S009",
+      "start_s": 25,
+      "duration_s": 3,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "溪流前方林地",
+      "shot_type": "双人中近景",
+      "composition": "L1",
+      "camera": "固定机位，溪流在画面纵深处发亮",
+      "action": "两人跑出树林看见前方溪流；翠翠一个短拉升飞到高处看清河面，急鸣示意，胖橘点头会意",
+      "start_state": {
+        "positions": "A在地面奔跑，B从低空拉升",
+        "gaze": "B看河面，A看B",
+        "props": "溪流在前方",
+        "motion": "奔跑+拉升"
+      },
+      "end_state": {
+        "positions": "B悬停在半空，A抬头",
+        "gaze": "对视确认",
+        "props": "无",
+        "motion": "悬停"
+      },
+      "gag": "笑点2铺垫：翠翠侦察到河，急刹计划成立的前提",
+      "sound_cues": [
+        "急促鸟鸣",
+        "流水声渐近（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S009.png",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.2,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": [
+        {
+          "model": null,
+          "task_id": null,
+          "note": "积分额度耗尽未生成，成片用静态关键帧兜底"
+        }
+      ]
+    },
+    {
+      "shot_id": "S010",
+      "start_s": 28,
+      "duration_s": 3,
+      "cast": [
+        "A",
+        "C"
+      ],
+      "scene": "溪岸落叶坡",
+      "shot_type": "追逐全景",
+      "composition": "L2",
+      "camera": "固定全景，溪岸线在画面右侧，地面铺满落叶",
+      "action": "笑点2铺垫：胖橘全速冲向溪边，狼在身后三步远、咧嘴以为自己要得手；岸边的落叶被踩得飞起",
+      "start_state": {
+        "positions": "A在左，狼在右后三步",
+        "gaze": "狼盯着胖橘",
+        "props": "岸边落叶厚积",
+        "motion": "全速冲刺"
+      },
+      "end_state": {
+        "positions": "A逼近溪岸边缘，狼距离缩短到一步",
+        "gaze": "狼得意眯眼",
+        "props": "落叶飞溅",
+        "motion": "速度拉满"
+      },
+      "gag": "笑点2铺垫：把速度拉满，为急刹反差蓄力",
+      "sound_cues": [
+        "密集脚步",
+        "狼喘气（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S010.png",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.2,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": [
+        {
+          "model": null,
+          "task_id": null,
+          "note": "积分额度耗尽未生成，成片用静态关键帧兜底"
+        }
+      ]
+    },
+    {
+      "shot_id": "S011",
+      "start_s": 31,
+      "duration_s": 3,
+      "cast": [
+        "A"
+      ],
+      "scene": "溪岸边缘",
+      "shot_type": "主角特写",
+      "composition": "L3",
+      "camera": "低机位固定，贴地对准胖橘四爪",
+      "action": "笑点2触发：胖橘四爪猛地抠地、屁股下沉急刹，爪垫在落叶上犁出两道痕，贴着岸边缘稳稳停住，胡须被惯性吹得前倾",
+      "start_state": {
+        "positions": "胖橘从画面左冲入",
+        "gaze": "盯住岸边",
+        "props": "落叶地面",
+        "motion": "急刹减速"
+      },
+      "end_state": {
+        "positions": "胖橘停在岸边缘，前爪悬在岸边半寸",
+        "gaze": "松一口气",
+        "props": "两道爪痕",
+        "motion": "静止"
+      },
+      "gag": "笑点2核心动作：低重心急刹，猫的身体优势",
+      "sound_cues": [
+        "急刹摩擦声",
+        "落叶犁地（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S011.png",
+      "video_path": "episodes/E002-forest/clips/S011.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 3,
+      "freeze_s": 0.3,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "Seedance_2.0_mini_lite",
+          "task_id": "skill_53566fd7-c891-44a6-b55e-095538930a25",
+          "thread_id": "skill_8581d763-f3a7-49cd-8f93-ea308fa7e984",
+          "generated_duration_s": 4,
+          "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_8581d763-f3a7-49cd-8f93-ea308fa7e984&agent_name=pippit_video_part_agent"
+        }
+      ]
+    },
+    {
+      "shot_id": "S012",
+      "start_s": 34,
+      "duration_s": 4,
+      "cast": [
+        "B",
+        "C"
+      ],
+      "scene": "溪流",
+      "shot_type": "反派落水全景",
+      "composition": "L4",
+      "camera": "固定全景，岸在左、河面在右，翠翠悬停画面上方",
+      "action": "笑点2结果：狼全速冲到岸边刹不住，四爪在落叶上打滑，整只滑进河里砸出大水花；只露出湿漉漉的脑袋顺流漂走，湿毛贴皮还保持凶狠表情；翠翠在空中看得呆住",
+      "start_state": {
+        "positions": "狼从左侧冲入，河面在右",
+        "gaze": "狼前视",
+        "props": "落叶打滑",
+        "motion": "失控滑行"
+      },
+      "end_state": {
+        "positions": "狼头在右侧河面漂流，翠翠悬停左上",
+        "gaze": "狼错愕，翠翠目瞪口呆",
+        "props": "水花四溅",
+        "motion": "顺流漂远"
+      },
+      "gag": "笑点2兑现：狼刹不住落水，凶脸与狼狈反差",
+      "sound_cues": [
+        "打滑",
+        "落水大水花（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S012.png",
+      "video_path": "episodes/E002-forest/clips/S012.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 4,
+      "freeze_s": 0.3,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "Seedance_2.0_mini_lite",
+          "task_id": "skill_074f85b9-59e5-43fc-98b4-d964888787bb",
+          "thread_id": "skill_195f821f-1622-453d-baf1-f210c9fde80c",
+          "generated_duration_s": 4,
+          "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_195f821f-1622-453d-baf1-f210c9fde80c&agent_name=pippit_video_part_agent"
+        }
+      ]
+    },
+    {
+      "shot_id": "S013",
+      "start_s": 38,
+      "duration_s": 4,
+      "cast": [
+        "C"
+      ],
+      "scene": "溪对岸",
+      "shot_type": "反派特写",
+      "composition": "L3",
+      "camera": "固定机位，狼在画面中央上岸",
+      "action": "狼湿淋淋爬上岸，甩毛甩出一圈水花，头上挂着水草和一片叶子，怒气值拉满仰天怒吼，重新锁定两人方向",
+      "start_state": {
+        "positions": "狼半身在水里扒住岸",
+        "gaze": "恼怒",
+        "props": "水草挂在头上",
+        "motion": "爬岸"
+      },
+      "end_state": {
+        "positions": "狼站定岸边甩完毛",
+        "gaze": "锁定画外",
+        "props": "水草还挂着",
+        "motion": "怒吼、再度起跑"
+      },
+      "gag": "落水余韵喜剧+威胁升级，推动第三幕",
+      "sound_cues": [
+        "甩水声",
+        "怒吼（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S013.png",
+      "video_path": "episodes/E002-forest/clips/S013.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 4,
+      "freeze_s": 0.2,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "Seedance_2.0_mini_lite",
+          "task_id": "skill_99e714fb-429f-44b1-98ef-73ffe07ac798",
+          "thread_id": "skill_201ab52f-9b03-4fff-9661-48255e4be10a",
+          "generated_duration_s": 4,
+          "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_201ab52f-9b03-4fff-9661-48255e4be10a&agent_name=pippit_video_part_agent"
+        }
+      ]
+    },
+    {
+      "shot_id": "S014",
+      "start_s": 42,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "蜂窝大树附近",
+      "shot_type": "双人谋划中近景",
+      "composition": "L1",
+      "camera": "固定机位，大树在画面右侧，蜂窝隐约可见于枝头",
+      "action": "翠翠短拉升侦察，一眼看见大树枝丫上的黄蜂窝，落回胖橘身边挤眉弄眼使眼色；胖橘看看蜂窝又看看翠翠，点头",
+      "start_state": {
+        "positions": "B从高回落到A身边",
+        "gaze": "B瞟向树上蜂窝",
+        "props": "蜂窝在右上枝头",
+        "motion": "落地"
+      },
+      "end_state": {
+        "positions": "两人并排看向右上方蜂窝",
+        "gaze": "会意对视",
+        "props": "蜂窝",
+        "motion": "蓄势"
+      },
+      "gag": "笑点3铺垫：发现蜂窝，诱敌计划成立",
+      "sound_cues": [
+        "隐约蜂鸣（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S014.png",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": [
+        {
+          "model": null,
+          "task_id": null,
+          "note": "积分额度耗尽未生成，成片用静态关键帧兜底"
+        }
+      ]
+    },
+    {
+      "shot_id": "S015",
+      "start_s": 46,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B",
+        "C"
+      ],
+      "scene": "蜂窝大树前",
+      "shot_type": "追逐全景",
+      "composition": "L1",
+      "camera": "固定全景，大树在右侧，树洞在树根处，轴线自左向右",
+      "action": "追逐继续：两人朝大树方向跑，接近时贴地急拐向树洞；狼全速咬在后面，完全没减速的意思",
+      "start_state": {
+        "positions": "A左B中低飞，狼右后",
+        "gaze": "都朝树",
+        "props": "树洞在树根",
+        "motion": "全速接近"
+      },
+      "end_state": {
+        "positions": "两人拐向树根树洞，狼直直冲向树冠方向",
+        "gaze": "狼死盯两人",
+        "props": "蜂窝在头顶枝头",
+        "motion": "急拐"
+      },
+      "gag": "笑点3铺垫：路线设计完成，狼的惯性成为陷阱",
+      "sound_cues": [
+        "脚步渐密（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S015.png",
+      "video_path": "episodes/E002-forest/clips/S015.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 4,
+      "freeze_s": 0.2,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "Seedance_2.0_mini_lite",
+          "task_id": "skill_65cd6684-8642-4bb4-803f-99ad9d0f2b66",
+          "thread_id": "skill_a78d6c0a-14fa-4121-8401-dfcfe47aa987",
+          "generated_duration_s": 4,
+          "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_a78d6c0a-14fa-4121-8401-dfcfe47aa987&agent_name=pippit_video_part_agent"
+        }
+      ]
+    },
+    {
+      "shot_id": "S016",
+      "start_s": 50,
+      "duration_s": 4,
+      "cast": [
+        "B",
+        "C"
+      ],
+      "scene": "树洞前",
+      "shot_type": "挑衅中近景",
+      "composition": "L2",
+      "camera": "固定机位，树洞在画面左侧，蜂窝在上方",
+      "action": "翠翠压低空贴着蜂窝下方的树洞钻过，回头朝追来的狼勾了勾翅膀挑衅，头顶短羽得意一抖；狼仰头收势不及",
+      "start_state": {
+        "positions": "B贴地低飞接近树洞，狼在后一步",
+        "gaze": "B回头看狼",
+        "props": "蜂窝在正上方",
+        "motion": "压低空钻洞"
+      },
+      "end_state": {
+        "positions": "B钻进树洞消失，狼冲到蜂窝正下方",
+        "gaze": "狼抬头",
+        "props": "蜂窝就在狼头顶",
+        "motion": "狼收不住"
+      },
+      "gag": "翠翠逞强性格的高光：勾翅挑衅补刀",
+      "sound_cues": [
+        "翅膀扑腾",
+        "勾翅挑衅哨音（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S016.png",
+      "video_path": "episodes/E002-forest/clips/S016.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 4,
+      "freeze_s": 0.2,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "Seedance_2.0_mini_lite",
+          "task_id": "skill_4abcd39c-a758-43e5-9146-47483f7c1bcc",
+          "thread_id": "skill_21ede0ee-18e0-4c34-b3af-c478f78c2120",
+          "generated_duration_s": 4,
+          "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_21ede0ee-18e0-4c34-b3af-c478f78c2120&agent_name=pippit_video_part_agent"
+        }
+      ]
+    },
+    {
+      "shot_id": "S017",
+      "start_s": 54,
+      "duration_s": 4,
+      "cast": [
+        "C"
+      ],
+      "scene": "蜂窝大树下",
+      "shot_type": "反派特写",
+      "composition": "L3",
+      "camera": "低机位固定仰角，狼与蜂窝同框",
+      "action": "笑点3触发：狼收不住脚一头撞进低垂的蜂窝，蜂窝整个扣在它头上，蜂群嗡地炸开",
+      "start_state": {
+        "positions": "狼冲入画面撞上蜂窝",
+        "gaze": "狼眼瞪圆",
+        "props": "蜂窝脱离枝头",
+        "motion": "撞击"
+      },
+      "end_state": {
+        "positions": "蜂窝扣在狼头上，狼僵住一瞬",
+        "gaze": "狼从错愕转惊恐",
+        "props": "蜂窝扣头，蜂群炸出",
+        "motion": "蜂群四散"
+      },
+      "gag": "笑点3核心：蜂窝扣头，灾难降临前一秒的静止",
+      "sound_cues": [
+        "撞击闷响",
+        "蜂群炸窝嗡声（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S017.png",
+      "video_path": "episodes/E002-forest/clips/S017.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 4,
+      "freeze_s": 0.3,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "Seedance_2.0_mini_lite",
+          "task_id": "skill_e1168b50-ca4e-499f-a4c2-18e022f8e89e",
+          "thread_id": "skill_feb06286-b47c-4682-93d1-a0e7f5e9397d",
+          "generated_duration_s": 4,
+          "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_feb06286-b47c-4682-93d1-a0e7f5e9397d&agent_name=pippit_video_part_agent"
+        }
+      ]
+    },
+    {
+      "shot_id": "S018",
+      "start_s": 58,
+      "duration_s": 4,
+      "cast": [
+        "C"
+      ],
+      "scene": "森林深处",
+      "shot_type": "反派败逃全景",
+      "composition": "L4",
+      "camera": "固定全景，狼从画面右侧向左侧反向狂奔出画",
+      "action": "笑点3结果：蜂窝扣在狼头上，黄蜂倾巢追扎，狼前爪捂着脸哀嚎狂奔，撞开灌木反向逃出画面，蜂群黑压压跟在后面，声音越跑越远",
+      "start_state": {
+        "positions": "狼在中央抱头，蜂群罩着它",
+        "gaze": "狼眯成线",
+        "props": "蜂窝还扣头上",
+        "motion": "起步狂逃"
+      },
+      "end_state": {
+        "positions": "狼与蜂群全部出画，森林恢复安静",
+        "gaze": "无",
+        "props": "撞开的灌木还在晃",
+        "motion": "出画"
+      },
+      "gag": "笑点3兑现：反派被黄蜂反杀出场",
+      "sound_cues": [
+        "蜂群嗡嗡",
+        "哀嚎渐远（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S018.png",
+      "video_path": "episodes/E002-forest/clips/S018.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 4,
+      "freeze_s": 0.3,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "Seedance_2.0_mini_lite",
+          "task_id": "skill_4bbdd670-98ba-4b35-bcfd-680b35b840ca",
+          "thread_id": "skill_ff0e6664-113a-4a88-bf98-3e843883b0ad",
+          "generated_duration_s": 4,
+          "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_ff0e6664-113a-4a88-bf98-3e843883b0ad&agent_name=pippit_video_part_agent"
+        }
+      ]
+    },
+    {
+      "shot_id": "S019",
+      "start_s": 62,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "树洞内",
+      "shot_type": "双人温馨中近景",
+      "composition": "L1",
+      "camera": "固定机位，树洞口透光，两人并排坐在洞口",
+      "action": "两人从树洞探头确认狼跑远，瘫坐下来喘粗气；翠翠羽毛上插着那片水草，胖橘伸爪轻轻帮它摘掉，两人相视一笑",
+      "start_state": {
+        "positions": "两人探头在洞口",
+        "gaze": "望向狼逃走的方向",
+        "props": "翠翠羽毛上插着水草",
+        "motion": "探头"
+      },
+      "end_state": {
+        "positions": "两人瘫坐并排",
+        "gaze": "相视",
+        "props": "水草被摘掉",
+        "motion": "喘粗气放松"
+      },
+      "gag": "紧张后的松弛+护伴性格呼应 E001",
+      "sound_cues": [
+        "喘气声",
+        "森林恢复鸟叫（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S019.png",
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "approved",
+      "video_status": "pending",
+      "generation": [
+        {
+          "model": null,
+          "task_id": null,
+          "note": "积分额度耗尽未生成，成片用静态关键帧兜底"
+        }
+      ]
+    },
+    {
+      "shot_id": "S020",
+      "start_s": 66,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "山坡高处",
+      "shot_type": "结尾钩子大远景",
+      "composition": "L2",
+      "camera": "低机位慢慢拉高，两人剪影走向远处山脊的灯光",
+      "action": "远处山脊透出灯光与炊烟；两人对视一眼，一猫一鸟并肩朝灯光方向走去，镜头拉高，森林深处暮色四合",
+      "start_state": {
+        "positions": "两人在前景背对镜头，灯光在远山",
+        "gaze": "望向灯光",
+        "props": "炊烟",
+        "motion": "起步行走"
+      },
+      "end_state": {
+        "positions": "两人变小走向灯光",
+        "gaze": "向前",
+        "props": "灯光渐亮",
+        "motion": "镜头拉高定格"
+      },
+      "gag": "结尾钩子：灯光处是新的人家还是新的麻烦，留待下一集",
+      "sound_cues": [
+        "晚风",
+        "远处隐约人声（待音效阶段）"
+      ],
+      "image_path": "episodes/E002-forest/keyframes/S020.png",
+      "video_path": "episodes/E002-forest/clips/S020.mp4",
+      "source_in_s": 0.0,
+      "source_out_s": 4,
+      "freeze_s": 0.5,
+      "status": "approved",
+      "image_status": "approved",
+      "video_status": "approved",
+      "generation": [
+        {
+          "model": "Seedance_2.0_mini_lite",
+          "task_id": "skill_2549c9ac-a2fb-4591-abd4-c01908e0d23b",
+          "thread_id": "skill_6cbd67a8-43a7-4b0e-8c95-ff666a8f70c6",
+          "generated_duration_s": 4,
+          "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_6cbd67a8-43a7-4b0e-8c95-ff666a8f70c6&agent_name=pippit_video_part_agent"
+        }
+      ]
+    }
+  ]
+}

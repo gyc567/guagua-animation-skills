@@ -1,0 +1,302 @@
+{
+  "S001": {
+    "error": "本次空间：个人空间（team_id=0）；积分账户：个人\n参考素材上传失败，未提交生成：\n第1张参考图片 \"cat-pangju-v4-ref.jpg\" 上传失败: 上传文件不存在: /Users/jie/code/guagua-animation-skills/episodes/E002-forest/reference-images/cat-pangju-v4-ref.jpg\n第2张参考图片 \"parrot-cuicui-v4-ref.jpg\" 上传失败: 上传文件不存在: /Users/jie/code/guagua-animation-skills/episodes/E002-forest/reference-images/parrot-cuicui-v4-ref.jpg\n",
+    "thread_id": "skill_3d80587d-7ae2-4bbb-a16e-836887ddea16",
+    "run_id": "skill_779321db-c8dd-45ee-a7ce-f5e0205d0e39",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_3d80587d-7ae2-4bbb-a16e-836887ddea16&agent_name=pippit_nest_agent",
+    "refs": [
+      "cat",
+      "parrot"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:12:03",
+    "image_path": "keyframes/S001.png",
+    "status": "generated"
+  },
+  "S012": {
+    "error": "本次空间：个人空间（team_id=0）；积分账户：个人\n参考素材上传失败，未提交生成：\n第1张参考图片 \"parrot-cuicui-v4-ref.jpg\" 上传失败: 上传文件不存在: /Users/jie/code/guagua-animation-skills/episodes/E002-forest/reference-images/parrot-cuicui-v4-ref.jpg\n",
+    "thread_id": "skill_70c6630c-ab31-442f-83b3-bcee454030f3",
+    "run_id": "skill_d99c3576-f05e-4766-b811-473c9e56a212",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_70c6630c-ab31-442f-83b3-bcee454030f3&agent_name=pippit_nest_agent",
+    "refs": [
+      "parrot",
+      "wolf"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:13:16",
+    "image_path": "keyframes/S012.png",
+    "status": "generated"
+  },
+  "S002": {
+    "thread_id": "skill_0c5d0002-4773-480f-b539-f95b762a23ac",
+    "run_id": "skill_ecd55559-cdfb-4a27-b227-38692a5d179c",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_0c5d0002-4773-480f-b539-f95b762a23ac&agent_name=pippit_nest_agent",
+    "refs": [
+      "cat",
+      "parrot"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:15:11",
+    "image_path": "keyframes/S002.png",
+    "status": "generated"
+  },
+  "S003": {
+    "thread_id": "skill_7bf8383f-8f08-4fbb-bf34-cf8c157b19e4",
+    "run_id": "skill_c0f56b06-f1de-4447-b7e1-4642f6cf91b7",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_7bf8383f-8f08-4fbb-bf34-cf8c157b19e4&agent_name=pippit_nest_agent",
+    "refs": [
+      "parrot"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:16:16",
+    "image_path": "keyframes/S003.png",
+    "status": "generated"
+  },
+  "S004": {
+    "thread_id": "skill_55b18e41-0860-4c91-bb93-aebddaa58c19",
+    "run_id": "skill_fcd9d335-7c98-4223-8fad-403f7115ca46",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_55b18e41-0860-4c91-bb93-aebddaa58c19&agent_name=pippit_nest_agent",
+    "refs": [
+      "wolf"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:17:20",
+    "image_path": "keyframes/S004.png",
+    "status": "generated"
+  },
+  "S005": {
+    "thread_id": "skill_2c908c08-8600-4325-b5dc-90ccba79234a",
+    "run_id": "skill_f7fd1942-52c5-4e62-ad83-cd9eab086e85",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_2c908c08-8600-4325-b5dc-90ccba79234a&agent_name=pippit_nest_agent",
+    "refs": [
+      "cat",
+      "parrot",
+      "wolf"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:18:25",
+    "image_path": "keyframes/S005.png",
+    "status": "generated"
+  },
+  "S006": {
+    "thread_id": "skill_237d08d6-b31e-4dd7-bb58-cc77e69cbc83",
+    "run_id": "skill_f6e21786-d78d-40ab-a0d7-2fe86ca1e19e",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_237d08d6-b31e-4dd7-bb58-cc77e69cbc83&agent_name=pippit_nest_agent",
+    "refs": [
+      "cat",
+      "parrot",
+      "wolf"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:19:38",
+    "image_path": "keyframes/S006.png",
+    "status": "generated"
+  },
+  "S007": {
+    "thread_id": "skill_1026daa5-c9e0-4fe0-a1a1-5627be0a36b1",
+    "run_id": "skill_4cf77458-c49b-4ac4-832b-c97e8cb0f58a",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_1026daa5-c9e0-4fe0-a1a1-5627be0a36b1&agent_name=pippit_nest_agent",
+    "refs": [
+      "cat",
+      "parrot",
+      "wolf"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:20:51",
+    "image_path": "keyframes/S007.png",
+    "status": "generated"
+  },
+  "S008": {
+    "thread_id": "skill_b8fff7f5-5b48-4684-ac95-84fdc889d49d",
+    "run_id": "skill_843530a0-6e24-4a58-a3dd-c57220e5e3f9",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_b8fff7f5-5b48-4684-ac95-84fdc889d49d&agent_name=pippit_nest_agent",
+    "refs": [
+      "cat",
+      "wolf"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:22:04",
+    "image_path": "keyframes/S008.png",
+    "status": "generated"
+  },
+  "S009": {
+    "thread_id": "skill_c001094d-9ed2-4d2e-b214-0f8fe8d7856e",
+    "run_id": "skill_7e971734-b486-4b3f-906b-24631d4ce4d5",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_c001094d-9ed2-4d2e-b214-0f8fe8d7856e&agent_name=pippit_nest_agent",
+    "refs": [
+      "cat",
+      "parrot"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:23:09",
+    "image_path": "keyframes/S009.png",
+    "status": "generated"
+  },
+  "S010": {
+    "thread_id": "skill_7d82a57f-1611-497d-9639-51b1d6ad7335",
+    "run_id": "skill_8b203db7-bc4b-4ea8-983b-5213e8b4c4a9",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_7d82a57f-1611-497d-9639-51b1d6ad7335&agent_name=pippit_nest_agent",
+    "refs": [
+      "cat",
+      "wolf"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:39:13",
+    "image_path": "keyframes/S010.png",
+    "status": "generated"
+  },
+  "S011": {
+    "thread_id": "skill_c6d05b73-22b5-4f3e-bbd4-ab043e8fbfaf",
+    "run_id": "skill_3c50f3ef-a517-48dd-952f-880b440b05ef",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_c6d05b73-22b5-4f3e-bbd4-ab043e8fbfaf&agent_name=pippit_nest_agent",
+    "refs": [
+      "cat"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:40:17",
+    "image_path": "keyframes/S011.png",
+    "status": "generated"
+  },
+  "S013": {
+    "thread_id": "skill_768f2b98-ce61-40e9-9287-009856e0a310",
+    "run_id": "skill_2371042f-d962-4e1e-b687-a05d903946cc",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_768f2b98-ce61-40e9-9287-009856e0a310&agent_name=pippit_nest_agent",
+    "refs": [
+      "wolf"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:41:13",
+    "image_path": "keyframes/S013.png",
+    "status": "generated"
+  },
+  "S014": {
+    "thread_id": "skill_1ac3ffd7-bd93-476e-8bed-a36d54508ba7",
+    "run_id": "skill_fc87b79d-aeca-4659-bc98-15ea49cb3960",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_1ac3ffd7-bd93-476e-8bed-a36d54508ba7&agent_name=pippit_nest_agent",
+    "refs": [
+      "cat",
+      "parrot"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:42:18",
+    "image_path": "keyframes/S014.png",
+    "status": "generated"
+  },
+  "S015": {
+    "thread_id": "skill_00f07b0b-953a-42cf-a2d8-87678610fc06",
+    "run_id": "skill_d26e4859-50b9-4942-b11f-a3eac3028dd8",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_00f07b0b-953a-42cf-a2d8-87678610fc06&agent_name=pippit_nest_agent",
+    "refs": [
+      "cat",
+      "parrot",
+      "wolf"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:43:23",
+    "image_path": "keyframes/S015.png",
+    "status": "generated"
+  },
+  "S016": {
+    "thread_id": "skill_03a5e23f-800f-46f9-bbb9-b5e8f1f232b4",
+    "run_id": "skill_62fde389-7710-4932-843d-ac3c05be5e79",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_03a5e23f-800f-46f9-bbb9-b5e8f1f232b4&agent_name=pippit_nest_agent",
+    "refs": [
+      "parrot",
+      "wolf"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:44:27",
+    "image_path": "keyframes/S016.png",
+    "status": "generated"
+  },
+  "S017": {
+    "thread_id": "skill_eb880ca5-aa17-4dc8-a846-7c9c30aa0702",
+    "run_id": "skill_1d644614-d51a-4aa6-9a84-e93e19251a6e",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_eb880ca5-aa17-4dc8-a846-7c9c30aa0702&agent_name=pippit_nest_agent",
+    "refs": [
+      "wolf"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:45:31",
+    "image_path": "keyframes/S017.png",
+    "status": "generated"
+  },
+  "S018": {
+    "thread_id": "skill_1e101460-b4de-4c98-8927-838d5b8e0741",
+    "run_id": "skill_98714a5a-b4a8-4589-ad40-88211167fa36",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_1e101460-b4de-4c98-8927-838d5b8e0741&agent_name=pippit_nest_agent",
+    "refs": [
+      "wolf"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:46:36",
+    "image_path": "keyframes/S018.png",
+    "status": "generated"
+  },
+  "S019": {
+    "thread_id": "skill_ce06dfe0-0251-4ffa-8f20-f17a766d9468",
+    "run_id": "skill_aeaef6d4-655c-47f3-8f54-e6c69305640e",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_ce06dfe0-0251-4ffa-8f20-f17a766d9468&agent_name=pippit_nest_agent",
+    "refs": [
+      "cat",
+      "parrot"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:47:40",
+    "image_path": "keyframes/S019.png",
+    "status": "generated"
+  },
+  "S020": {
+    "thread_id": "skill_edb4420f-ca5f-479f-830c-07642288c5b2",
+    "run_id": "skill_fa41b842-0bd0-4b81-9827-852d3aa362c7",
+    "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_edb4420f-ca5f-479f-830c-07642288c5b2&agent_name=pippit_nest_agent",
+    "refs": [
+      "cat",
+      "parrot"
+    ],
+    "model": "智能图片V2.5 Pro",
+    "resolution": "1K",
+    "effort": "medium",
+    "submitted_at": "2026-11-29T18:48:35",
+    "image_path": "keyframes/S020.png",
+    "status": "generated"
+  }
+}

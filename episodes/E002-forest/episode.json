@@ -1,0 +1,26 @@
+{
+  "episode_id": "E002-forest-draft",
+  "title": "森林大逃亡",
+  "sequence": "E001《放风筝》续集",
+  "character_version": "draft-v4",
+  "fps": 30,
+  "target_duration_s": 70,
+  "story_status": "approved",
+  "keyframe_status": "20/20 approved（1K，9:16）",
+  "animation_status": "16/20 approved（S009/S010/S014/S019 因积分额度耗尽未生成，成片用静态关键帧兜底）",
+  "audio_status": "31 条 cue，70.000 秒，均值 -35.8dB / 峰值 -7.0dB",
+  "final": "episodes/E002-forest/final.mp4",
+  "final_params": "1080x1920 / 30fps / MP4 H.264 (crf 20) + AAC 192k / 44.1kHz / 70.000 秒",
+  "image_model": "智能图片V2.5 Pro（1K，effort medium）",
+  "video_models": [
+    "Seedance 2.5 720p（S001）",
+    "Seedance 2.5 480p（S002）",
+    "Seedance 2.0 Mini 体验版（S003/S005-S008/S011-S013/S015-S018/S020）",
+    "Wan 3.0（S004）"
+  ],
+  "credits_spent": {
+    "images": 66,
+    "videos": 406,
+    "note": "初始额度 471，余额约 5"
+  }
+}

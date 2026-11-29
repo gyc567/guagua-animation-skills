@@ -1,0 +1,183 @@
+{
+  "episode_id": "E002-forest-draft",
+  "duration_s": 70.0,
+  "mix_path": "episodes/E002-forest/audio/mix-preview.mp3",
+  "source_bgm": "episodes/E001-kite/audio/bgm-xiaokuan.mp3（复用）",
+  "synthesized_sfx": [
+    "wolf-growl",
+    "water-splash",
+    "bee-buzz",
+    "brake-screech",
+    "ice-hit"
+  ],
+  "reused_sfx": [
+    "paw-grass",
+    "wing-flutter",
+    "meow-cat",
+    "squawk-parrot",
+    "gasp",
+    "surprise-tink",
+    "thud-root",
+    "rising-wind",
+    "ambience-field",
+    "flock-wings",
+    "click"
+  ],
+  "cues": [
+    {
+      "name": "thud-root",
+      "at_s": 0,
+      "gain_db": -12
+    },
+    {
+      "name": "paw-grass",
+      "at_s": 0.3,
+      "gain_db": -16
+    },
+    {
+      "name": "gasp",
+      "at_s": 1.2,
+      "gain_db": -14
+    },
+    {
+      "name": "squawk-parrot",
+      "at_s": 5.0,
+      "gain_db": -16
+    },
+    {
+      "name": "wing-flutter",
+      "at_s": 7,
+      "gain_db": -13
+    },
+    {
+      "name": "thud-root",
+      "at_s": 7.8,
+      "gain_db": -15
+    },
+    {
+      "name": "wolf-growl",
+      "at_s": 10,
+      "gain_db": -11
+    },
+    {
+      "name": "wolf-growl",
+      "at_s": 13,
+      "gain_db": -14
+    },
+    {
+      "name": "paw-grass",
+      "at_s": 15,
+      "gain_db": -15
+    },
+    {
+      "name": "paw-grass",
+      "at_s": 16.6,
+      "gain_db": -15
+    },
+    {
+      "name": "paw-grass",
+      "at_s": 19,
+      "gain_db": -15
+    },
+    {
+      "name": "ice-hit",
+      "at_s": 22,
+      "gain_db": -9
+    },
+    {
+      "name": "thud-root",
+      "at_s": 22,
+      "gain_db": -13
+    },
+    {
+      "name": "surprise-tink",
+      "at_s": 22.4,
+      "gain_db": -16
+    },
+    {
+      "name": "squawk-parrot",
+      "at_s": 25.6,
+      "gain_db": -15
+    },
+    {
+      "name": "paw-grass",
+      "at_s": 28,
+      "gain_db": -16
+    },
+    {
+      "name": "brake-screech",
+      "at_s": 31,
+      "gain_db": -11
+    },
+    {
+      "name": "water-splash",
+      "at_s": 34,
+      "gain_db": -8
+    },
+    {
+      "name": "gasp",
+      "at_s": 34.2,
+      "gain_db": -14
+    },
+    {
+      "name": "water-splash",
+      "at_s": 38,
+      "gain_db": -13
+    },
+    {
+      "name": "wolf-growl",
+      "at_s": 39.0,
+      "gain_db": -12
+    },
+    {
+      "name": "squawk-parrot",
+      "at_s": 42,
+      "gain_db": -15
+    },
+    {
+      "name": "paw-grass",
+      "at_s": 46,
+      "gain_db": -15
+    },
+    {
+      "name": "wing-flutter",
+      "at_s": 50,
+      "gain_db": -13
+    },
+    {
+      "name": "squawk-parrot",
+      "at_s": 50.8,
+      "gain_db": -14
+    },
+    {
+      "name": "thud-root",
+      "at_s": 54,
+      "gain_db": -10
+    },
+    {
+      "name": "bee-buzz",
+      "at_s": 54.3,
+      "gain_db": -10
+    },
+    {
+      "name": "bee-buzz",
+      "at_s": 58,
+      "gain_db": -9
+    },
+    {
+      "name": "flock-wings",
+      "at_s": 58,
+      "gain_db": -13
+    },
+    {
+      "name": "meow-cat",
+      "at_s": 62,
+      "gain_db": -17
+    },
+    {
+      "name": "rising-wind",
+      "at_s": 66,
+      "gain_db": -15
+    }
+  ]
+}

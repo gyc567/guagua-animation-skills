@@ -1,0 +1,58 @@
+{
+  "version": "draft-v4",
+  "status": "pending-review",
+  "note": "A/B 沿用 E001 draft-v4 设定与参考图；C（灰狼）为本集新增一次性对手角色，暂无参考图",
+  "style": "圆润鲜亮的温暖3D卡通（皮克斯质感），松杉混交森林，暖色日光透过树冠，材质柔和无尖锐边缘",
+  "pair": {
+    "height_ratio": "翠翠直立约为胖橘坐姿的1.2倍；灰狼站立肩高约为胖橘的3倍；数值仅为设计目标，不声称模型能精确遵守",
+    "relationship": "胖橘与翠翠互相兜底逃命；灰狼蠢萌倒霉，凶相与狼狈反差",
+    "contrast": "小而快对大而钝；急智连锁对惯性倒霉"
+  },
+  "characters": [
+    {
+      "id": "A",
+      "name": "胖橘",
+      "species": "猫",
+      "ref": "见 episodes/E001-kite/characters.json（draft-v4）",
+      "colors": "橘色虎斑（深橘色条纹），奶白色口鼻、胸口、肚皮与爪尖，粉色鼻子，琥珀色大圆眼，白色长胡须",
+      "locomotion": "四足奔跑、急刹（四爪抠地、重心下沉）、钻窄缝；不直立",
+      "signature_features": ["橘色虎斑条纹", "琥珀色大圆眼", "粉色鼻子与奶白色口鼻", "白色长胡须"],
+      "personality": ["心软", "护伴"],
+      "reference_images": ["episodes/E001-kite/reference-images/cat-pangju-v4-ref.jpg"]
+    },
+    {
+      "id": "B",
+      "name": "翠翠",
+      "species": "鹦鹉",
+      "ref": "见 episodes/E001-kite/characters.json（draft-v4）",
+      "colors": "灰色非洲灰鹦鹉：灰色鳞片状羽毛，浅灰白色面部，琥珀色大眼睛，深灰色弯钩喙，鲜红色短尾羽，头顶小撮短羽",
+      "locomotion": "密林中低空短距飞行与拉升侦察，双脚抓握、喙叼；翅膀不持物；不擅长长距离飞行",
+      "signature_features": ["灰色鳞片状羽毛", "深灰色弯钩喙", "鲜红色短尾羽", "头顶小撮短羽"],
+      "personality": ["嘴硬", "逞强"],
+      "reference_images": ["episodes/E001-kite/reference-images/parrot-cuicui-v4-ref.jpg"]
+    },
+    {
+      "id": "C",
+      "name": "灰狼",
+      "species": "狼",
+      "colors": "灰棕色毛发，腹部浅灰，黄色眼睛，黑色鼻尖，大尾巴",
+      "body_ratio": "站立肩高约为胖橘的3倍，体型壮硕但动作笨重；数值为设计目标",
+      "limbs": {
+        "arms": 0,
+        "legs": 4
+      },
+      "locomotion": "四足全力奔跑（直线快、转向慢），惯性大刹不住车；不会爬树",
+      "prop_handling": "不用任何道具；嘴只用于低吼与喘气，不产生语言对白",
+      "signature_features": ["灰棕色毛发", "黄色眼睛", "大尾巴", "蠢萌的凶相"],
+      "personality": ["贪吃", "倒霉"],
+      "expressions": {
+        "凶狠": "龇牙低吼、耳朵前压",
+        "得意": "眼看要追上时眯眼咧嘴",
+        "错愕": "被撞/被砸时眼睛瞪圆、耳朵弹起",
+        "狼狈": "落水后湿毛贴皮、挂水草，仍保持凶脸",
+        "崩溃": "被黄蜂追时抱头（前爪捂脸）狂奔，眼睛眯成线"
+      },
+      "reference_images": []
+    }
+  ]
+}
