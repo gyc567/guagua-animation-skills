@@ -2,7 +2,7 @@
   "episode_id": "E001-kite-draft",
   "theme": "放风筝",
   "target_duration_s": 70,
-  "character_version": "draft-v3",
+  "character_version": "draft-v4",
   "story_path": "story.md",
   "shots_path": "shots.json",
   "audio_path": "episodes/E001-kite/audio/mix-preview.mp3",

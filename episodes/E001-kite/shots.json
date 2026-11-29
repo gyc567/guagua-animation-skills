@@ -15,7 +15,7 @@
       "shot_type": "双人中近景",
       "composition": "L1",
       "camera": "固定机位，轴线自左向右，树在画面右侧",
-      "action": "风筝线猛地绷直，心太软前爪按住线轮、双耳后压，刚子脚抓线尾、冠羽竖起，两人同时僵住",
+      "action": "风筝线猛地绷直，胖橘前爪按住线轮、双耳后压，翠翠脚抓线尾、头顶短羽竖起，两人同时僵住",
       "start_state": {
         "positions": "A左B右，树在画面右侧",
         "gaze": "都看向右上方的风筝",
@@ -37,9 +37,9 @@
       "source_in_s": 0.0,
       "source_out_s": 3.0,
       "freeze_s": 0.3,
-      "status": "approved",
-      "image_status": "approved",
-      "video_status": "approved",
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
       "generation": [
         {
           "model": "VideoGen (image-to-video)",
@@ -62,8 +62,8 @@
       "scene": "草地同一棵树旁",
       "shot_type": "表情特写",
       "composition": "L2",
-      "camera": "固定机位，轻推近至心太软的圆脸与大眼",
-      "action": "心太软前爪小心按住线轮，后腿后退半步，耳朵向后压",
+      "camera": "固定机位，轻推近至胖橘的圆脸与大眼",
+      "action": "胖橘前爪小心按住线轮，后腿后退半步，耳朵向后压",
       "start_state": {
         "positions": "A在画面左侧站稳",
         "gaze": "看向右上方",
@@ -85,9 +85,9 @@
       "source_in_s": 0.0,
       "source_out_s": 3.0,
       "freeze_s": 0,
-      "status": "approved",
-      "image_status": "approved",
-      "video_status": "approved",
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
       "generation": [
         {
           "model": "VideoGen (image-to-video)",
@@ -110,8 +110,8 @@
       "scene": "草地同一棵树旁",
       "shot_type": "前景小角色与背景威胁",
       "composition": "L3",
-      "camera": "固定机位，刚子在前景、风筝在画面右上方远景",
-      "action": "刚子昂头冠羽竖起，一只脚悄悄钩住线轮，喙叼住线尾",
+      "camera": "固定机位，翠翠在前景、风筝在画面右上方远景",
+      "action": "翠翠昂头头顶短羽竖起，一只脚悄悄钩住线轮，喙叼住线尾",
       "start_state": {
         "positions": "B在画面右侧前景",
         "gaze": "抬头看风筝",
@@ -134,7 +134,7 @@
       "source_out_s": null,
       "freeze_s": 0,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     },
@@ -150,7 +150,7 @@
       "shot_type": "双人中近景",
       "composition": "L1",
       "camera": "固定机位，轴线不变",
-      "action": "心太软耳朵转向刚子想阻止，刚子脚趾一扣把线轮从猫爪下钩走",
+      "action": "胖橘耳朵转向翠翠想阻止，翠翠脚趾一扣把线轮从猫爪下钩走",
       "start_state": {
         "positions": "A左B右，相距一个身位",
         "gaze": "都看线轮",
@@ -172,9 +172,9 @@
       "source_in_s": 0.0,
       "source_out_s": 3.0,
       "freeze_s": 0,
-      "status": "approved",
-      "image_status": "approved",
-      "video_status": "approved",
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
       "generation": [
         {
           "model": "VideoGen (image-to-video)",
@@ -197,8 +197,8 @@
       "scene": "草地同一棵树旁",
       "shot_type": "表情特写",
       "composition": "L2",
-      "camera": "固定机位，对准刚子脚趾与线轮，冠羽在画面上方",
-      "action": "刚子另一只脚蹬地想扑飞，线轮却卡在脚趾间跟着转，冠羽倒伏",
+      "camera": "固定机位，对准翠翠脚趾与线轮，头顶短羽在画面上方",
+      "action": "翠翠另一只脚蹬地想扑飞，线轮却卡在脚趾间跟着转，头顶短羽倒伏",
       "start_state": {
         "positions": "B在右侧，昂头",
         "gaze": "得意看向前方",
@@ -207,7 +207,7 @@
       },
       "end_state": {
         "positions": "B原地打转半圈",
-        "gaze": "冠羽倒伏、眼睛瞪圆",
+        "gaze": "头顶短羽倒伏、眼睛瞪圆",
         "props": "线轮仍卡脚、线开始绕脚",
         "motion": "扑飞失败原地蹦"
       },
@@ -221,7 +221,7 @@
       "source_out_s": null,
       "freeze_s": 0.3,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     },
@@ -237,7 +237,7 @@
       "shot_type": "追逐全景",
       "composition": "L8",
       "camera": "固定全景，保留右侧树与左向空地，轴线不跨",
-      "action": "刚子原地乱蹦线绕脚，心太软上前想帮忙，也被线牵住退半步",
+      "action": "翠翠原地乱蹦线绕脚，胖橘上前想帮忙，也被线牵住退半步",
       "start_state": {
         "positions": "A左B右，线轮在B脚上",
         "gaze": "都盯着绕脚的线",
@@ -246,7 +246,7 @@
       },
       "end_state": {
         "positions": "A前伸一步停住，B仍在原地",
-        "gaze": "A耳朵前竖、B冠羽乱",
+        "gaze": "A耳朵前竖、B头顶短羽乱",
         "props": "线圈更乱",
         "motion": "两人同时僵住"
       },
@@ -260,7 +260,7 @@
       "source_out_s": null,
       "freeze_s": 0.3,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     },
@@ -274,8 +274,8 @@
       "scene": "草地同一棵树旁",
       "shot_type": "双人中近景",
       "composition": "L1",
-      "camera": "固定机位，心太软前爪伸向线轮时轻推近",
-      "action": "心太软前爪去够线轮，爪尖打滑，只碰到线轮边缘",
+      "camera": "固定机位，胖橘前爪伸向线轮时轻推近",
+      "action": "胖橘前爪去够线轮，爪尖打滑，只碰到线轮边缘",
       "start_state": {
         "positions": "A在左，B在右稍后",
         "gaze": "A看B脚上的线轮",
@@ -298,7 +298,7 @@
       "source_out_s": null,
       "freeze_s": 0,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     },
@@ -312,8 +312,8 @@
       "scene": "草地同一棵树旁",
       "shot_type": "表情特写",
       "composition": "L2",
-      "camera": "固定机位，对准刚子侧脸与卡脚的线轮",
-      "action": "刚子斜眼看心太软，昂头挺胸、翅膀半张，不肯松开卡着线轮的脚",
+      "camera": "固定机位，对准翠翠侧脸与卡脚的线轮",
+      "action": "翠翠斜眼看胖橘，昂头挺胸、翅膀半张，不肯松开卡着线轮的脚",
       "start_state": {
         "positions": "B在右，线轮卡脚",
         "gaze": "斜看向左边的A",
@@ -336,7 +336,7 @@
       "source_out_s": null,
       "freeze_s": 0,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     },
@@ -350,8 +350,8 @@
       "scene": "草地同一棵树旁",
       "shot_type": "表情特写",
       "composition": "L2",
-      "camera": "固定机位，对准心太软低头叼线的侧脸",
-      "action": "心太软心疼地低头，用嘴轻咬线想帮刚子解开",
+      "camera": "固定机位，对准胖橘低头叼线的侧脸",
+      "action": "胖橘心疼地低头，用嘴轻咬线想帮翠翠解开",
       "start_state": {
         "positions": "A在左，侧身向右",
         "gaze": "盯住B脚上的线",
@@ -374,7 +374,7 @@
       "source_out_s": null,
       "freeze_s": 0,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     },
@@ -388,8 +388,8 @@
       "scene": "草地同一棵树旁",
       "shot_type": "前景小角色与背景威胁",
       "composition": "L3",
-      "camera": "固定机位，刚子在前景扑飞，散落线团在地面",
-      "action": "刚子扑飞去抢线头，翅膀乱扇，蓝色长尾羽扫进地上的线团",
+      "camera": "固定机位，翠翠在前景扑飞，散落线团在地面",
+      "action": "翠翠扑飞去抢线头，翅膀乱扇，翅尖扫进地上的线团，线缠上翅膀根",
       "start_state": {
         "positions": "B在右侧腾起半个身位",
         "gaze": "盯住线头",
@@ -397,12 +397,12 @@
         "motion": "翅膀扑开"
       },
       "end_state": {
-        "positions": "B落回地面，尾羽压在线团上",
-        "gaze": "发现尾羽被缠住",
-        "props": "蓝尾羽卷进线团",
+        "positions": "B落回地面，被缠的翅膀压在线团上",
+        "gaze": "发现翅膀被线缠住",
+        "props": "线缠上翅膀根、线团越滚越大",
         "motion": "扑飞变踉跄"
       },
-      "gag": "笑点2转折：帮忙的翅膀把尾羽送进线团",
+      "gag": "笑点2转折：帮忙的翅膀把自己送进线团",
       "sound_cues": [
         "翅膀扑腾声（待音效阶段）"
       ],
@@ -412,7 +412,7 @@
       "source_out_s": null,
       "freeze_s": 0,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     },
@@ -428,17 +428,17 @@
       "shot_type": "追逐全景",
       "composition": "L8",
       "camera": "固定全景，右侧树根为目标点，轴线不变",
-      "action": "线团滚动缠住心太软的胡须与前爪，两人连成一团滚向右侧树根",
+      "action": "线团滚动缠住胖橘的胡须与前爪，两人连成一团滚向右侧树根",
       "start_state": {
         "positions": "A在左、B在右，线团居中",
         "gaze": "都看着滚来的线团",
-        "props": "B尾羽缠线、A胡须沾线",
+        "props": "B翅膀缠线、A胡须沾线",
         "motion": "线团开始滚"
       },
       "end_state": {
         "positions": "两团停在右侧树根前",
         "gaze": "晕乎乎对视",
-        "props": "两人被线连着，尾羽与胡须都缠线",
+        "props": "两人被线连着，翅膀与胡须都缠线",
         "motion": "撞树根停住"
       },
       "gag": "笑点2结果：越帮越乱，两个一起翻车",
@@ -451,7 +451,7 @@
       "source_out_s": null,
       "freeze_s": 0.3,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     },
@@ -490,7 +490,7 @@
       "source_out_s": null,
       "freeze_s": 0,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     },
@@ -529,7 +529,7 @@
       "source_out_s": null,
       "freeze_s": 0.5,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     },
@@ -545,7 +545,7 @@
       "shot_type": "仰拍",
       "composition": "L6",
       "camera": "低机位仰拍树杈，两人位于画面下方两侧",
-      "action": "心太软跳起来用前爪够风筝尾线，刚子双脚抓稳树根、喙拉线",
+      "action": "胖橘跳起来用前爪够风筝尾线，翠翠双脚抓稳树根、喙拉线",
       "start_state": {
         "positions": "A左B右，风筝在右上树杈",
         "gaze": "都盯风筝",
@@ -568,7 +568,7 @@
       "source_out_s": null,
       "freeze_s": 0,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     },
@@ -582,8 +582,8 @@
       "scene": "树杈上方",
       "shot_type": "仰拍",
       "composition": "L6",
-      "camera": "低机位，心太软在左下、风筝在右上，镜头轻推",
-      "action": "心太软第三次短跳，爪尖擦过风筝尾线，风筝向下晃一截",
+      "camera": "低机位，胖橘在左下、风筝在右上，镜头轻推",
+      "action": "胖橘第三次短跳，爪尖擦过风筝尾线，风筝向下晃一截",
       "start_state": {
         "positions": "A在左下地面",
         "gaze": "盯住尾线",
@@ -606,7 +606,7 @@
       "source_out_s": null,
       "freeze_s": 0,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     },
@@ -620,21 +620,21 @@
       "scene": "树根旁",
       "shot_type": "表情特写",
       "composition": "L2",
-      "camera": "固定机位，对准刚子的喙、脚与长蓝尾羽",
-      "action": "刚子用喙拉线，线却绕过自己的长蓝尾羽，扑飞时把自己绑在树枝上",
+      "camera": "固定机位，对准翠翠的喙、脚与翅膀根",
+      "action": "翠翠用喙拉线，线却滑过翅膀根越缠越紧，一扑飞把自己绑在树枝上",
       "start_state": {
         "positions": "B在树根右侧",
         "gaze": "以为喙里是风筝线",
-        "props": "蓝尾羽贴近线",
+        "props": "翅膀根贴近线",
         "motion": "脚抓树根、喙向后拉"
       },
       "end_state": {
         "positions": "B绕树枝半圈",
-        "gaze": "发现缠错后冠羽倒伏",
-        "props": "尾羽与线打结",
+        "gaze": "发现缠错后头顶短羽倒伏",
+        "props": "翅膀与线打结",
         "motion": "翅膀半张被绷住"
       },
-      "gag": "笑点3转折：拉的不是风筝，是自己的尾羽",
+      "gag": "笑点3转折：拉的不是风筝，是缠上自己翅膀的线",
       "sound_cues": [
         "羽毛被绷紧的窸窣声（待音效阶段）"
       ],
@@ -644,7 +644,7 @@
       "source_out_s": null,
       "freeze_s": 0.3,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     },
@@ -660,7 +660,7 @@
       "shot_type": "前景小角色与背景威胁",
       "composition": "L3",
       "camera": "低机位仰拍，前景两人，背景树杈上的风筝",
-      "action": "线轮从刚子脚上弹起，飞到树杈处正好套住风筝",
+      "action": "线轮从翠翠脚上弹起，飞到树杈处正好套住风筝",
       "start_state": {
         "positions": "A在左下落地，B缠在右侧树枝",
         "gaze": "都看向上方",
@@ -683,7 +683,7 @@
       "source_out_s": null,
       "freeze_s": 0,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     },
@@ -699,7 +699,7 @@
       "shot_type": "追逐全景",
       "composition": "L8",
       "camera": "固定全景后轻拉远，保留树与两人被拉起的方向",
-      "action": "风筝带线轮升空，把心太软的前爪和刚子的尾羽一起拽离地面",
+      "action": "风筝带线轮升空，把胖橘的前爪和翠翠被缠住的翅膀一起拽离地面",
       "start_state": {
         "positions": "A在左下地面，B在右侧树枝",
         "gaze": "都仰头看风筝",
@@ -709,7 +709,7 @@
       "end_state": {
         "positions": "两人都悬在半空，A左B右",
         "gaze": "大眼对视",
-        "props": "胡须与尾羽都连着线",
+        "props": "胡须与翅膀都连着线",
         "motion": "整体向右上方移动"
       },
       "gag": "笑点3结果：以为在收风筝，实际被风筝收走",
@@ -722,7 +722,7 @@
       "source_out_s": null,
       "freeze_s": 0.5,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     },
@@ -738,7 +738,7 @@
       "shot_type": "表情特写",
       "composition": "L2",
       "camera": "固定机位，两人悬空并列，天空为背景",
-      "action": "心太软胡须缠线、前爪护着刚子，刚子冠羽倒伏、尾羽还绑着线，两人对视",
+      "action": "胖橘胡须缠线、前爪护着翠翠，翠翠头顶短羽倒伏、翅膀还绑着线，两人对视",
       "start_state": {
         "positions": "A左B右悬空",
         "gaze": "互相看着",
@@ -761,7 +761,7 @@
       "source_out_s": null,
       "freeze_s": 0,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     },
@@ -800,7 +800,7 @@
       "source_out_s": null,
       "freeze_s": 0.5,
       "status": "pending",
-      "image_status": "approved",
+      "image_status": "pending",
       "video_status": "pending",
       "generation": []
     }

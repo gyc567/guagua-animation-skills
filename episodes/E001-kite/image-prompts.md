@@ -1,20 +1,28 @@
-# 关键帧提示词与生成记录（draft-v3 / 试跑 S001–S003）
+# 关键帧提示词与生成记录（draft-v4 / 历史记录为 draft-v3）
 
-- 日期：2026-11-28
-- 角色版本：`draft-v3`（心太软 = 毛茸茸的三花猫；刚子 = 彩色的鹦鹉）
+> ⚠️ **draft-v4 形象更新（2026-11-29）**：胖橘由"三花猫+红毛衣"改为**橘色虎斑猫**，翠翠由"彩色鹦鹉"改为**灰色非洲灰鹦鹉（红色短尾羽）**。基于 draft-v3 形象的 **20 张已审核关键帧全部作废待重做**（留存对照），`image_status` 全部回到 pending。下方 S001–S020 的提示词与审核记录保留为 draft-v3 历史档案；重新生成时须以 v4 参考图与本文"角色版本与道具约定（draft-v4）"为准，缠线机关由"蓝长尾羽"改为"翅膀根"。
+
+- 日期：2026-11-28（draft-v3 生成）；2026-11-29（draft-v4 形象更新）
+- 角色版本：`draft-v4`（胖橘 = 橘色虎斑猫；翠翠 = 灰色非洲灰鹦鹉，红色短尾羽）
 - 生成工具：ImageGen（图像生成单独计费，每张约 5–10 积分）
 - draft-v3 重做新生成 **3 张**（1 张猫参考图 + S001/S002 重做），约 15–30 积分；扩展 S004–S008 新增 **5 张**，约 25–50 积分；扩展 S009–S013 新增 **6 张**（5 张 + S011 直立作废重做 1 张），约 30–60 积分；扩展 S014–S020 新增 **13 张**（7 张首版 + 6 张重做），约 65–130 积分；累计本次会话约 **34 张**，约 170–340 积分
 - 本次**未生成视频或音频**
 - 参数：参考图 `1024x1024` / quality high；关键帧 `1024x1536`（竖向，成片阶段再统一到 9:16）/ quality high / `input_fidelity=high` / `revise=false`
 
-## 参考图（真实文件，已审核）
+## 参考图（真实文件）
 
-| 角色 | 参考图路径 | 审核结果 |
+当前版本（draft-v4，待审核定稿）：
+
+| 角色 | 参考图路径 | 说明 |
 |---|---|---|
-| 心太软（A，draft-v3） | `reference-images/cat-xintairuan-ref.webp` | 按用户提供的照片重做：橘色/灰黑三花斑纹、祖母绿大眼、粉鼻、白色口鼻与长胡须、红色针织毛衣；毛茸茸质感明显，三视图一致、六表情齐全、四足站立 |
-| 刚子（B，沿用） | `reference-images/parrot-gangzi-ref.webp` | 设计未变：绿身红橙腹、蓝长尾、黄喙、冠羽、双脚对趾，六表情齐全 |
+| 胖橘（A，draft-v4） | `reference-images/cat-pangju-v4-ref.jpg` | 用户提供：橘色虎斑猫四视图（正/侧/背），奶白口鼻/胸口/肚皮/爪尖、粉鼻、琥珀色大圆眼、白胡须；图中直立站姿仅为设定展示，正片保持四足 |
+| 翠翠（B，draft-v4） | `reference-images/parrot-cuicui-v4-ref.jpg` | 用户提供：灰色非洲灰鹦鹉四视图，灰色鳞片状羽毛、浅灰白面部、深灰弯喙、红色短尾羽、头顶小撮短羽 |
+| 场景：客厅 | `reference-images/scene-living-room-ref.jpg` | 暖调客厅：橘色沙发、猫爬架、毛线球、水晶吊灯，暖色日光 |
+| 场景：小镇街道 | `reference-images/scene-village-street-ref.jpg` | 皮克斯风小镇街道：面包房、路灯、石板路，暖色日光 |
 
 历史/作废留存（均未采用为当前版本）：
+- `reference-images/cat-pangju-ref.webp`：draft-v3 猫参考图（三花猫+红毛衣），被 draft-v4 取代。
+- `reference-images/parrot-cuicui-ref.webp`：draft-v2/v3 鹦鹉参考图（绿身红橙腹、蓝长尾、冠羽），被 draft-v4 取代。
 - `rejected/cat-reference-rejected-bipedal.webp`：draft-v2 第一版猫参考图，直立人形姿态，作废。
 - `rejected/cat-ref-v2-superseded.webp`：draft-v2 黄色猫参考图，被 draft-v3 取代。
 - `rejected/S001-rejected-wing-hand.webp`：S001 第一版鹦鹉翅膀出现"手"，作废。
@@ -26,11 +34,14 @@
 - `rejected/S020-rejected-upright-cat-and-extra-parrot.webp`：S020 首版猫直立且画面多出一只同款绿鹦鹉充当"大鸟"，作废。
 - `rejected/S014-accepted-circular-crop.webp`：S014 动作合格但被生成成圆形裁切，未采用为最终版。
 
-## 角色版本与道具约定（draft-v3）
+## 角色版本与道具约定（draft-v4）
 
-- 心太软：毛茸茸三花猫，四足着地，前爪按/抱线轮，嘴可叼线尾；不直立、不打结；红色毛衣全程保持。
-- 刚子：双脚抓握、喙叼线尾；翅膀只做扑飞与平衡，不持物、不叉腰；短距扑飞约两三个身位。
+- 胖橘：毛茸茸橘色虎斑猫（奶白口鼻/肚皮/爪尖、粉鼻、琥珀色大圆眼、白胡须），四足着地，前爪按/抱线轮，嘴可叼线尾；不直立、不打结、不穿衣物。
+- 翠翠：灰色非洲灰鹦鹉（红色短尾羽、深灰弯喙、头顶小撮短羽），双脚抓握、喙叼线尾；翅膀只做扑飞与平衡，不持物、不叉腰；短距扑飞约两三个身位；无长尾羽，缠线机关一律用翅膀根。
+- 统一英文描述：猫 = `chubby orange tabby cat with cream-white muzzle, belly and paw tips, pink nose, big amber eyes, white whiskers`；鹦鹉 = `grey African grey parrot with scalloped grey feathers, pale face, dark grey hooked beak, short bright-red tail, small crown feather tuft`。
 - 镜头轴线：自左向右，A 在左、B 在右，树在画面右侧，风筝线向右上。
+
+## 以下为 draft-v3 历史生成记录（素材已随 v4 作废，仅存档对照）
 
 ---
 
@@ -42,7 +53,7 @@
 **输出**：`images/Vertical_9_16_animation_keyfra_2026-11-28T03-22-33.png`
 **审核**：通过。猫毛茸茸三花、绿眼红毛衣、四足按轮；鹦鹉双脚着地、翅膀收拢、仅用喙叼线；树在右，双人中近景。`image_status=approved`，`video_status=pending`。
 
-## S002（3–6 秒，心太软表情特写，draft-v3 重做）
+## S002（3–6 秒，胖橘表情特写，draft-v3 重做）
 
 **提示词**：Vertical 9:16 animation keyframe, shot S002, character version draft-v3. Use the attached sheets as definitive designs; this shot features ONLY the fluffy calico cat. Warm rounded 3D cartoon, extremely soft fluffy fur, plush-toy charm, bright warm daylight, grassy field. Close-up of a chubby calico cat with orange and gray-black patches, big emerald-green eyes, pink nose, white fluffy muzzle, long whiskers and a red knitted turtleneck sweater, standing on all four legs, carefully pressing a wooden kite spool with both front paws, ears pressed back, eyes narrowed with worry, hind legs stepping half a step backward, claws not extended. The kite line pulls gently to the upper right. Shallow depth of field, expressive cute face, no other characters in frame, no text.
 
@@ -50,7 +61,7 @@
 **输出**：`images/Vertical_9_16_animation_keyfra_2026-11-28T03-23-05.png`
 **审核**：通过。只有猫，毛茸茸三花特征与红毛衣一致，四足按轮、担忧表情、线向右上。`image_status=approved`，`video_status=pending`。
 
-## S003（6–9 秒，刚子前景与风筝，沿用 draft-v2 成图）
+## S003（6–9 秒，翠翠前景与风筝，沿用 draft-v2 成图）
 
 **提示词**：Vertical 9:16 animation keyframe, shot S003. Use the two attached character sheets as definitive designs; this shot features ONLY the colorful parrot with emerald green body, red-orange chest, long blue tail feathers, yellow hooked beak and upright crest. Warm rounded 3D cartoon, soft matte material, bright warm daylight, grassy field. Foreground medium shot of the parrot standing on two zygodactyl feet, one foot secretly hooking the kite spool, yellow beak holding the kite line tail, head lifted with proud expression, crest erect, wings folded at sides (wings are not hands). In the upper-right background a small colorful kite floats in the sky, kite line stretching down to the parrot. Shallow depth of field, no cat in frame, no text.
 
@@ -131,5 +142,6 @@
 - 二十镜同属《放风筝》单集，暖色日光一致；主场景从草地（S001–S011）→ 树根（S012–S013）→ 树杈上方（S014–S017）→ 树梢天空（S018–S020）。轴线始终左→右、树在右。
 - 完整因果链：线绷直 → 鹦鹉钩走线轮卡脚 → 两人拉扯 → 猫叼线帮忙 → 鹦鹉尾羽缠线团 → 两人滚到树根 → 风筝卡树杈 → 分工够风筝 → 鹦鹉把自己绑在树上 → 线轮套住风筝 → 风筝带两人升空 → 大鸟叼线拖走（下一集钩子：鸟群方向）。
 - 猫腾空镜头（S014/S015/S018/S019/S020）经多次重做后达成"身体水平/蜷缩、不直立"的最低可读标准，S014/S015 前爪仍略像手，属已知残留瑕疵；若进入精细动画阶段建议重点重做这两镜。
-- 当前 **S001–S020 全部 20 镜关键帧通过视觉审核**，`image_path` 均指向真实文件，`image_status=approved`；所有镜头的 `status` 与 `video_status` 仍为 `pending`。
-- 下一步：需视频生成工具与预算授权，才能进入 animation-prompt / 镜头动画与 video-editor 合成；本阶段未生成任何视频或音频。
+- （draft-v3 时点）S001–S020 全部 20 镜关键帧通过视觉审核，`image_path` 均指向真实文件，`image_status=approved`；所有镜头的 `status` 与 `video_status` 仍为 `pending`。
+- **draft-v4 现状（2026-11-29）**：上述 20 张关键帧形象已过期，`image_status` 全部回到 pending，待按 v4 参考图重新生成并审核；重做时 S010/S011/S016/S018 的缠线机关按"翅膀根"新设计执行。
+- 下一步：按 v4 形象重新生成 20 镜关键帧并逐镜审核；需图像/视频生成工具与预算授权。
