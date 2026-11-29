@@ -71,6 +71,8 @@ $guagua-animation-pipeline 本集主题是放风筝。先完成角色文字方�
 
 `examples/minimal-handoff` 演示的是文件交接结构、媒体状态全部为 pending；`episodes/E001-kite` 是真实生成并逐镜审核过的产出，两者定位不同。
 
+[episodes/E002-forest](episodes/E002-forest/) 是 E001 的续集《森林大逃亡》，用**小云雀 CLI**（`@pippit-dev/cli`）跑通的第二次端到端实测：灰狼参考图 1 张 + 关键帧 **20/20** + 镜头动画 **16/20**（四镜因积分额度耗尽用静态关键帧兜底）+ 31 条音效 cue，输出 `final.mp4`（1080×1920 / 30fps / 70.000 秒）。该集同时产出了可复现的批量生成脚本与实测价格表，见上节。
+
 ## 依赖与实际交付
 
 | 环节 | 需要的能力 | 无相应工具时 |
@@ -82,6 +84,20 @@ $guagua-animation-pipeline 本集主题是放风筝。先完成角色文字方�
 | 剪辑 | 实际可用剪辑工具，如本地 FFmpeg 或已连接编辑器 | 不宣称已导出 MP4 |
 
 具体模型、尺寸、时长、价格和工具能力在执行时核实。技能中保留了原项目的 `image2.5` 图像模型偏好；这不是可用性声明，其他使用者可在请求中指定自己的工具与模型。无法选择或验证时须明确说明。
+
+### 小云雀 CLI 实测价格与选型（2026-11-29）
+
+本仓库 E002 用小云雀 CLI（`@pippit-dev/cli`）跑通全流程，实测单价如下，**同一档位的价差可达 5 倍，选型直接决定能否跑完整集**：
+
+| 用途 | 命令与档位 | 实测单价 | 说明 |
+|---|---|---|---|
+| 关键帧 | `generate-image --model "智能图片V2.5 Pro" --resolution 1K --ratio 3` | 约 3 积分/张 | 20 镜全片约 60–70 积分 |
+| 镜头动画 | `generate-video --model Seedance_2.5 --resolution 720p` | 约 20 积分/秒（4 秒片约 80 积分） | 画质最好，最贵 |
+| 镜头动画 | `generate-video --model Seedance_2.5 --resolution 480p` | 约 12 积分/秒（约 48 积分） | 720p 的一半价格 |
+| 镜头动画 | `generate-video --model wan3.0` | 约 14 积分/秒（约 56 积分） | 表现稳定 |
+| 镜头动画 | `generate-video --model "Seedance_2.0_mini_lite"`（Seedance 2.0 Mini 体验版） | **约 4 积分/秒（约 16 积分）** | 最省档位，默认首选 |
+
+规则已写入 [scene-generator](scene-generator/SKILL.md)、[animation-prompt](animation-prompt/SKILL.md) 与[工作流契约](guagua-animation-pipeline/references/workflow.md)：默认用最便宜档位铺满全片，余额再花在少数关键镜头；预算不足时按"笑点镜头 → 动作镜头 → 静态铺垫镜头"降级，兜底镜头用关键帧填充并在成片中写明。模型 key 必须来自 `pippit-tool-cli model list` 的完整 key，不自行拼接。
 
 每集可保存 `characters.json`、`story.md`、`shots.json`、`audio.json`、`episode.json`、实际图片/视频/音频和剪辑时间轴。只有真实导出并完成视听检查，才标记成片完成。
 
