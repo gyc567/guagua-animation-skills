@@ -50,7 +50,11 @@
           "has_audio": true,
           "note": "模型最短4秒，取用0-3秒；动作细微但可读，视觉审核通过"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.0,
+      "ken_burns": false
     },
     {
       "shot_id": "S002",
@@ -98,7 +102,11 @@
           "has_audio": true,
           "note": "模型最短4秒，取用0-3秒；视觉审核通过"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     },
     {
       "shot_id": "S003",
@@ -136,7 +144,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S004",
@@ -185,7 +197,11 @@
           "has_audio": true,
           "note": "模型最短4秒，取用0-3秒；视觉审核通过"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     },
     {
       "shot_id": "S005",
@@ -223,7 +239,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S006",
@@ -262,7 +282,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S007",
@@ -300,7 +324,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S008",
@@ -338,7 +366,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S009",
@@ -376,7 +408,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S010",
@@ -414,7 +450,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S011",
@@ -453,7 +493,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S012",
@@ -492,7 +536,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S013",
@@ -531,7 +579,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S014",
@@ -570,7 +622,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S015",
@@ -608,7 +664,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S016",
@@ -646,7 +706,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S017",
@@ -685,7 +749,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S018",
@@ -724,7 +792,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S019",
@@ -763,7 +835,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S020",
@@ -802,7 +878,11 @@
       "status": "pending",
       "image_status": "pending",
       "video_status": "pending",
-      "generation": []
+      "generation": [],
+      "transition_frames": 0,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     }
   ]
 }

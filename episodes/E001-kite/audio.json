@@ -1,475 +1,352 @@
 {
   "episode_id": "E001-kite-draft",
-  "total_duration_s": 70,
-  "mix_policy": {
-    "source_audio": "mute",
-    "reason": "图生视频自带模型生成的环境音（均值约 -19dB），与本集音效/BGM 叠加会互相掩盖；成片统一由本 audio.json 铺音",
-    "bgm_gain_db": -18,
-    "ambience_gain_db": -24,
-    "note": "gain_db 为初值，需在真实混音试听后调整；BGM 低于角色叫声与动作音效"
-  },
+  "duration_s": 70.0,
+  "mix_path": "episodes/E001-kite/audio/mix-preview.mp3",
+  "bgm_source": "episodes/E001-kite/audio/bgm-xiaokuan.mp3（复用，-19dB，随音效闪避）",
+  "cue_count": 49,
   "cues": [
     {
-      "id": "A01",
-      "shot_id": "S001",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/line-taut.mp3",
-      "source": "本地 FFmpeg 合成（anoisesrc + highpass/bandpass 包络）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0,
-      "start_s": 0.6,
-      "duration_s": 0.55,
-      "gain_db": -15,
-      "fade_in_s": 0.02,
-      "fade_out_s": 0.12
+      "kind": "bed",
+      "name": "wind-blowing-ambience-2658.mp3",
+      "at_s": 0.0,
+      "gain_db": -21,
+      "duration_s": 70.0
     },
     {
-      "id": "A02",
-      "shot_id": "S001",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/surprise-tink.mp3",
-      "source": "macOS 系统音效 /System/Library/Sounds/Tink.aiff",
-      "usage_terms": "系统自带音效",
-      "source_in_s": 0,
-      "start_s": 1.35,
-      "duration_s": 0.45,
-      "gain_db": -12,
-      "fade_in_s": 0.01,
-      "fade_out_s": 0.14
-    },
-    {
-      "id": "A03",
-      "shot_id": "S002",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/paw-grass.mp3",
-      "source": "本地 FFmpeg 合成（粉噪带通）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0,
-      "start_s": 3.8,
-      "duration_s": 0.42,
-      "gain_db": -15,
-      "fade_in_s": 0.03,
-      "fade_out_s": 0.14
-    },
-    {
-      "id": "A04",
-      "shot_id": "S002",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/gasp.mp3",
-      "source": "本地 FFmpeg 合成（白噪高通）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0,
-      "start_s": 5.4,
-      "duration_s": 0.5,
-      "gain_db": -12,
-      "fade_in_s": 0.06,
-      "fade_out_s": 0.3
-    },
-    {
-      "id": "A05",
-      "shot_id": "S003",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/click.mp3",
-      "source": "macOS 系统音效 /System/Library/Sounds/Glass.aiff 截取变调",
-      "usage_terms": "系统自带音效",
-      "source_in_s": 0,
-      "start_s": 7.4,
-      "duration_s": 0.22,
-      "gain_db": -15,
-      "fade_in_s": 0.01,
-      "fade_out_s": 0.1
-    },
-    {
-      "id": "A06",
-      "shot_id": "S003",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/squawk-parrot.mp3",
-      "source": "macOS 系统音效 Frog.aiff 变调上扬拟音",
-      "usage_terms": "系统自带音效（变调）",
-      "source_in_s": 0,
-      "start_s": 8.3,
-      "duration_s": 0.5,
-      "gain_db": -12,
-      "fade_in_s": 0.02,
-      "fade_out_s": 0.2
-    },
-    {
-      "id": "A07",
-      "shot_id": "S004",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/click.mp3",
-      "source": "macOS 系统音效 /System/Library/Sounds/Glass.aiff 截取变调",
-      "usage_terms": "系统自带音效",
-      "source_in_s": 0,
-      "start_s": 10.1,
-      "duration_s": 0.22,
-      "gain_db": -15,
-      "fade_in_s": 0.01,
-      "fade_out_s": 0.1
-    },
-    {
-      "id": "A08",
-      "shot_id": "S004",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/meow-cat.mp3",
-      "source": "本地 FFmpeg 合成（正弦扫频 + 颤音）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0,
-      "start_s": 10.8,
-      "duration_s": 0.6,
-      "gain_db": -12,
-      "fade_in_s": 0.05,
-      "fade_out_s": 0.2
-    },
-    {
-      "id": "A09",
-      "shot_id": "S005",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/line-winding.mp3",
-      "source": "本地 FFmpeg 合成（布朗噪带通 + 颤音）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0,
-      "start_s": 12.4,
-      "duration_s": 1.4,
-      "gain_db": -10,
-      "fade_in_s": 0.08,
-      "fade_out_s": 0.2
-    },
-    {
-      "id": "A10",
-      "shot_id": "S005",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/squawk-parrot.mp3",
-      "source": "macOS 系统音效 Frog.aiff 变调上扬拟音",
-      "usage_terms": "系统自带音效（变调）",
-      "source_in_s": 0,
-      "start_s": 13.9,
-      "duration_s": 0.5,
-      "gain_db": -12,
-      "fade_in_s": 0.02,
-      "fade_out_s": 0.2
-    },
-    {
-      "id": "A11",
-      "shot_id": "S006",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/line-winding.mp3",
-      "source": "本地 FFmpeg 合成（布朗噪带通 + 颤音）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0.0,
-      "start_s": 15.2,
-      "duration_s": 1.4,
-      "gain_db": -10,
-      "fade_in_s": 0.08,
-      "fade_out_s": 0.2
-    },
-    {
-      "id": "A12",
-      "shot_id": "S007",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/paw-grass.mp3",
-      "source": "本地 FFmpeg 合成（粉噪带通）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0,
-      "start_s": 19.3,
-      "duration_s": 0.42,
-      "gain_db": -15,
-      "fade_in_s": 0.03,
-      "fade_out_s": 0.14
-    },
-    {
-      "id": "A13",
-      "shot_id": "S008",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/squawk-parrot.mp3",
-      "source": "macOS 系统音效 Frog.aiff 变调上扬拟音",
-      "usage_terms": "系统自带音效（变调）",
-      "source_in_s": 0.0,
-      "start_s": 22.3,
-      "duration_s": 0.52,
-      "gain_db": -12,
-      "fade_in_s": 0.02,
-      "fade_out_s": 0.18
-    },
-    {
-      "id": "A14",
-      "shot_id": "S009",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/line-taut.mp3",
-      "source": "本地 FFmpeg 合成（anoisesrc + highpass/bandpass 包络）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0,
-      "start_s": 25.2,
-      "duration_s": 0.5,
-      "gain_db": -15,
-      "fade_in_s": 0.02,
-      "fade_out_s": 0.12
-    },
-    {
-      "id": "A15",
-      "shot_id": "S010",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/wing-flutter.mp3",
-      "source": "本地 FFmpeg 合成（粉噪带通 + 颤音）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0,
-      "start_s": 27.3,
-      "duration_s": 0.9,
-      "gain_db": -10,
-      "fade_in_s": 0.05,
-      "fade_out_s": 0.3
-    },
-    {
-      "id": "A16",
-      "shot_id": "S010",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/surprise-tink.mp3",
-      "source": "macOS 系统音效 /System/Library/Sounds/Tink.aiff",
-      "usage_terms": "系统自带音效",
-      "source_in_s": 0,
-      "start_s": 29.2,
-      "duration_s": 0.45,
-      "gain_db": -12,
-      "fade_in_s": 0.01,
-      "fade_out_s": 0.14
-    },
-    {
-      "id": "A17",
-      "shot_id": "S011",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/line-winding.mp3",
-      "source": "本地 FFmpeg 合成（布朗噪带通 + 颤音）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0.0,
-      "start_s": 30.4,
-      "duration_s": 1.4,
-      "gain_db": -10,
-      "fade_in_s": 0.08,
-      "fade_out_s": 0.2
-    },
-    {
-      "id": "A18",
-      "shot_id": "S011",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/thud-root.mp3",
-      "source": "本地 FFmpeg 合成（低通布朗噪冲击）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0,
-      "start_s": 33.2,
-      "duration_s": 0.5,
-      "gain_db": -10,
-      "fade_in_s": 0.005,
-      "fade_out_s": 0.38
-    },
-    {
-      "id": "A19",
-      "shot_id": "S012",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/kite-flap.mp3",
-      "source": "本地 FFmpeg 合成（粉噪高频带通 + 颤音）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0,
-      "start_s": 35.2,
-      "duration_s": 1.1,
-      "gain_db": -15,
-      "fade_in_s": 0.1,
-      "fade_out_s": 0.4
-    },
-    {
-      "id": "A20",
-      "shot_id": "S013",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/gasp.mp3",
-      "source": "本地 FFmpeg 合成（白噪高通）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0,
-      "start_s": 40.2,
-      "duration_s": 0.5,
-      "gain_db": -12,
-      "fade_in_s": 0.06,
-      "fade_out_s": 0.3
-    },
-    {
-      "id": "A21",
-      "shot_id": "S014",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/wing-flutter.mp3",
-      "source": "本地 FFmpeg 合成（粉噪带通 + 颤音）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0.0,
-      "start_s": 43.0,
-      "duration_s": 0.9,
-      "gain_db": -10,
-      "fade_in_s": 0.05,
-      "fade_out_s": 0.3
-    },
-    {
-      "id": "A22",
-      "shot_id": "S015",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/paw-grass.mp3",
-      "source": "本地 FFmpeg 合成（粉噪带通）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0,
-      "start_s": 46.3,
-      "duration_s": 0.42,
-      "gain_db": -15,
-      "fade_in_s": 0.03,
-      "fade_out_s": 0.14
-    },
-    {
-      "id": "A23",
-      "shot_id": "S015",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/surprise-tink.mp3",
-      "source": "macOS 系统音效 /System/Library/Sounds/Tink.aiff",
-      "usage_terms": "系统自带音效",
-      "source_in_s": 0,
-      "start_s": 48.6,
-      "duration_s": 0.45,
-      "gain_db": -12,
-      "fade_in_s": 0.01,
-      "fade_out_s": 0.14
-    },
-    {
-      "id": "A24",
-      "shot_id": "S016",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/click.mp3",
-      "source": "macOS 系统音效 /System/Library/Sounds/Glass.aiff 截取变调",
-      "usage_terms": "系统自带音效",
-      "source_in_s": 0,
-      "start_s": 51.4,
-      "duration_s": 0.22,
-      "gain_db": -15,
-      "fade_in_s": 0.01,
-      "fade_out_s": 0.1
-    },
-    {
-      "id": "A25",
-      "shot_id": "S016",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/squawk-parrot.mp3",
-      "source": "macOS 系统音效 Frog.aiff 变调上扬拟音",
-      "usage_terms": "系统自带音效（变调）",
-      "source_in_s": 0,
-      "start_s": 52.6,
-      "duration_s": 0.5,
-      "gain_db": -12,
-      "fade_in_s": 0.02,
-      "fade_out_s": 0.2
-    },
-    {
-      "id": "A26",
-      "shot_id": "S017",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/spool-bounce.mp3",
-      "source": "macOS 系统音效 /System/Library/Sounds/Ping.aiff",
-      "usage_terms": "系统自带音效",
-      "source_in_s": 0,
-      "start_s": 55.4,
-      "duration_s": 1.4,
-      "gain_db": -10,
-      "fade_in_s": 0.01,
-      "fade_out_s": 0.5
-    },
-    {
-      "id": "A27",
-      "shot_id": "S017",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/surprise-tink.mp3",
-      "source": "macOS 系统音效 /System/Library/Sounds/Tink.aiff",
-      "usage_terms": "系统自带音效",
-      "source_in_s": 0,
-      "start_s": 57.2,
-      "duration_s": 0.45,
-      "gain_db": -12,
-      "fade_in_s": 0.01,
-      "fade_out_s": 0.14
-    },
-    {
-      "id": "A28",
-      "shot_id": "S018",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/rising-wind.mp3",
-      "source": "本地 FFmpeg 合成（白噪带通 + 渐强渐弱）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0,
-      "start_s": 59.2,
-      "duration_s": 1.8,
-      "gain_db": -10,
-      "fade_in_s": 0.3,
-      "fade_out_s": 0.6
-    },
-    {
-      "id": "A29",
-      "shot_id": "S019",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/meow-cat.mp3",
-      "source": "本地 FFmpeg 合成（正弦扫频 + 颤音）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0,
-      "start_s": 65.4,
-      "duration_s": 0.6,
-      "gain_db": -12,
-      "fade_in_s": 0.05,
-      "fade_out_s": 0.2
-    },
-    {
-      "id": "A30",
-      "shot_id": "S020",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/flock-wings.mp3",
-      "source": "本地 FFmpeg 合成（粉噪带通 + 颤音）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0,
-      "start_s": 68.2,
-      "duration_s": 1.6,
-      "gain_db": -10,
-      "fade_in_s": 0.12,
-      "fade_out_s": 0.5
-    },
-    {
-      "id": "A31",
-      "shot_id": "S020",
-      "kind": "sfx",
-      "path": "episodes/E001-kite/audio/sfx/rising-wind.mp3",
-      "source": "本地 FFmpeg 合成（白噪带通 + 渐强渐弱）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0.6,
-      "start_s": 68.6,
-      "duration_s": 1.2,
-      "gain_db": -10,
-      "fade_in_s": 0.2,
-      "fade_out_s": 0.4
-    },
-    {
-      "id": "B01",
-      "shot_id": null,
-      "kind": "bgm",
-      "path": "episodes/E001-kite/audio/bgm-xiaokuan.mp3",
-      "source": "本地 FFmpeg 合成（四音木琴式正弦 + 回声）",
-      "usage_terms": "自制音乐",
-      "source_in_s": 0,
-      "start_s": 0,
-      "duration_s": 70,
+      "kind": "bed",
+      "name": "forest-birds-ambience-1210.mp3",
+      "at_s": 0.0,
       "gain_db": -20,
-      "fade_in_s": 1.5,
-      "fade_out_s": 4.0
+      "duration_s": 26.0
     },
     {
-      "id": "B02",
-      "shot_id": null,
-      "kind": "bgm",
-      "path": "episodes/E001-kite/audio/sfx/ambience-field.mp3",
-      "source": "本地 FFmpeg 合成（粉噪草地环境底噪）",
-      "usage_terms": "自制音效",
-      "source_in_s": 0,
-      "start_s": 0,
-      "duration_s": 70,
-      "gain_db": -26,
-      "fade_in_s": 2.0,
-      "fade_out_s": 4.0
+      "kind": "bed",
+      "name": "morning-birds-2472.mp3",
+      "at_s": 33.0,
+      "gain_db": -21,
+      "duration_s": 37.0
+    },
+    {
+      "kind": "bed",
+      "name": "wind-in-the-forest-1237.mp3",
+      "at_s": 46.0,
+      "gain_db": -25,
+      "duration_s": 24.0
+    },
+    {
+      "kind": "sfx",
+      "name": "glasses-clinking-2836.mp3",
+      "at_s": 0.2,
+      "gain_db": -14,
+      "note": "线绷紧的绷声"
+    },
+    {
+      "kind": "sfx",
+      "name": "dry-leaves-rustling-2430.mp3",
+      "at_s": 0.0,
+      "gain_db": -16,
+      "note": "草叶被风带动"
+    },
+    {
+      "kind": "sfx",
+      "name": "sweet-kitty-meow-93.mp3",
+      "at_s": 0.9,
+      "gain_db": -17,
+      "note": "胖橘惊呼"
+    },
+    {
+      "kind": "sfx",
+      "name": "footsteps-on-tall-grass-532.mp3",
+      "at_s": 2.78,
+      "gain_db": -10,
+      "note": "爪垫踩草后退"
+    },
+    {
+      "kind": "sfx",
+      "name": "heavy-grass-step-1922.mp3",
+      "at_s": 4.38,
+      "gain_db": -11,
+      "note": "后腿陷进草里"
+    },
+    {
+      "kind": "sfx",
+      "name": "sweet-kitty-meow-93.mp3",
+      "at_s": 3.78,
+      "gain_db": -14,
+      "note": "胖橘担忧哼"
+    },
+    {
+      "kind": "sfx",
+      "name": "glasses-clinking-2836.mp3",
+      "at_s": 6.58,
+      "gain_db": -15,
+      "note": "脚趾扣线轮"
+    },
+    {
+      "kind": "sfx",
+      "name": "morning-birds-2472.mp3",
+      "at_s": 6.98,
+      "gain_db": -18,
+      "note": "翠翠得意叫"
+    },
+    {
+      "kind": "sfx",
+      "name": "wine-glass-clink-2936.mp3",
+      "at_s": 9.28,
+      "gain_db": -13,
+      "note": "线轮脱手"
+    },
+    {
+      "kind": "sfx",
+      "name": "sweet-kitty-meow-93.mp3",
+      "at_s": 10.18,
+      "gain_db": -17,
+      "note": "胖橘扑空"
+    },
+    {
+      "kind": "sfx",
+      "name": "cinematic-whoosh-fast-transition-1492.mp3",
+      "at_s": 11.78,
+      "gain_db": -12,
+      "note": "蹬地扑飞"
+    },
+    {
+      "kind": "sfx",
+      "name": "glasses-clinking-2836.mp3",
+      "at_s": 12.68,
+      "gain_db": -14,
+      "note": "线轮卡脚"
+    },
+    {
+      "kind": "sfx",
+      "name": "morning-birds-2472.mp3",
+      "at_s": 13.58,
+      "gain_db": -17,
+      "note": "翠翠慌张叫"
+    },
+    {
+      "kind": "sfx",
+      "name": "footsteps-in-woods-loop-533.mp3",
+      "at_s": 14.78,
+      "gain_db": -14,
+      "note": "原地乱蹦"
+    },
+    {
+      "kind": "sfx",
+      "name": "heavy-grass-step-1922.mp3",
+      "at_s": 16.28,
+      "gain_db": -14,
+      "note": "乱蹦踏地"
+    },
+    {
+      "kind": "sfx",
+      "name": "footsteps-on-tall-grass-532.mp3",
+      "at_s": 18.18,
+      "gain_db": -14,
+      "note": "爪尖打滑"
+    },
+    {
+      "kind": "sfx",
+      "name": "flickering-insect-whoosh-2651.mp3",
+      "at_s": 18.98,
+      "gain_db": -16,
+      "note": "爪子刮过"
+    },
+    {
+      "kind": "sfx",
+      "name": "morning-birds-2472.mp3",
+      "at_s": 21.38,
+      "gain_db": -17,
+      "note": "翠翠斜眼哼"
+    },
+    {
+      "kind": "sfx",
+      "name": "sweet-kitty-meow-93.mp3",
+      "at_s": 22.38,
+      "gain_db": -18,
+      "note": "胖橘无奈"
+    },
+    {
+      "kind": "sfx",
+      "name": "sweet-kitty-meow-93.mp3",
+      "at_s": 24.08,
+      "gain_db": -14,
+      "note": "胖橘咬线"
+    },
+    {
+      "kind": "sfx",
+      "name": "footsteps-on-tall-grass-532.mp3",
+      "at_s": 25.18,
+      "gain_db": -16,
+      "note": "凑近的脚步"
+    },
+    {
+      "kind": "sfx",
+      "name": "cinematic-whoosh-fast-transition-1492.mp3",
+      "at_s": 26.78,
+      "gain_db": -10,
+      "note": "翅膀扑开"
+    },
+    {
+      "kind": "sfx",
+      "name": "flickering-insect-whoosh-2651.mp3",
+      "at_s": 27.58,
+      "gain_db": -13,
+      "note": "翅尖扫线团"
+    },
+    {
+      "kind": "sfx",
+      "name": "running-through-the-forest-1232.mp3",
+      "at_s": 29.78,
+      "gain_db": -13,
+      "note": "滚动"
+    },
+    {
+      "kind": "sfx",
+      "name": "dry-leaves-rustling-2430.mp3",
+      "at_s": 30.98,
+      "gain_db": -13,
+      "note": "卷起落叶"
+    },
+    {
+      "kind": "sfx",
+      "name": "sweet-kitty-meow-93.mp3",
+      "at_s": 32.18,
+      "gain_db": -16,
+      "note": "胖橘惊呼"
+    },
+    {
+      "kind": "sfx",
+      "name": "cinematic-whoosh-fast-transition-1492.mp3",
+      "at_s": 33.78,
+      "gain_db": -14,
+      "note": "风筝升空"
+    },
+    {
+      "kind": "sfx",
+      "name": "morning-birds-2472.mp3",
+      "at_s": 34.78,
+      "gain_db": -18,
+      "note": "希望的一刻"
+    },
+    {
+      "kind": "sfx",
+      "name": "sweet-kitty-meow-93.mp3",
+      "at_s": 38.58,
+      "gain_db": -17,
+      "note": "胖橘应声"
+    },
+    {
+      "kind": "sfx",
+      "name": "morning-birds-2472.mp3",
+      "at_s": 39.58,
+      "gain_db": -18,
+      "note": "翠翠回应"
+    },
+    {
+      "kind": "sfx",
+      "name": "cinematic-whoosh-fast-transition-1492.mp3",
+      "at_s": 41.78,
+      "gain_db": -11,
+      "note": "腾空"
+    },
+    {
+      "kind": "sfx",
+      "name": "heavy-grass-step-1922.mp3",
+      "at_s": 42.68,
+      "gain_db": -13,
+      "note": "起跳蹬地"
+    },
+    {
+      "kind": "sfx",
+      "name": "cinematic-whoosh-fast-transition-1492.mp3",
+      "at_s": 45.78,
+      "gain_db": -11,
+      "note": "再次短跳"
+    },
+    {
+      "kind": "sfx",
+      "name": "footsteps-on-tall-grass-532.mp3",
+      "at_s": 47.18,
+      "gain_db": -14,
+      "note": "落地"
+    },
+    {
+      "kind": "sfx",
+      "name": "wine-glass-clink-2936.mp3",
+      "at_s": 49.78,
+      "gain_db": -12,
+      "note": "线滑过翅膀根"
+    },
+    {
+      "kind": "sfx",
+      "name": "cinematic-whoosh-fast-transition-1492.mp3",
+      "at_s": 50.98,
+      "gain_db": -13,
+      "note": "扑飞"
+    },
+    {
+      "kind": "sfx",
+      "name": "glass-break-with-hammer-thud-759.mp3",
+      "at_s": 53.78,
+      "gain_db": -9,
+      "note": "线轮弹起"
+    },
+    {
+      "kind": "sfx",
+      "name": "wine-glass-clink-2936.mp3",
+      "at_s": 54.28,
+      "gain_db": -12,
+      "note": "套住风筝"
+    },
+    {
+      "kind": "sfx",
+      "name": "cinematic-whoosh-fast-transition-1492.mp3",
+      "at_s": 58.78,
+      "gain_db": -8,
+      "note": "升空"
+    },
+    {
+      "kind": "sfx",
+      "name": "sweet-kitty-meow-93.mp3",
+      "at_s": 60.38,
+      "gain_db": -15,
+      "note": "胖橘惊叫"
+    },
+    {
+      "kind": "sfx",
+      "name": "morning-birds-2472.mp3",
+      "at_s": 65.28,
+      "gain_db": -16,
+      "note": "翠翠轻叫"
+    },
+    {
+      "kind": "sfx",
+      "name": "sweet-kitty-meow-93.mp3",
+      "at_s": 66.18,
+      "gain_db": -16,
+      "note": "胖橘回应"
+    },
+    {
+      "kind": "sfx",
+      "name": "flock-of-wild-geese-20.mp3",
+      "at_s": 67.78,
+      "gain_db": -9,
+      "note": "鸟群掠过"
+    },
+    {
+      "kind": "sfx",
+      "name": "morning-birds-2472.mp3",
+      "at_s": 68.38,
+      "gain_db": -13,
+      "note": "群鸟翅鸣"
+    },
+    {
+      "kind": "sfx",
+      "name": "sweet-kitty-meow-93.mp3",
+      "at_s": 68.98,
+      "gain_db": -14,
+      "note": "被拖走的惊叫"
     }
   ]
 }

@@ -1,0 +1,30 @@
+# E001《放风筝》音效精选清单（草地 / 树 / 风筝 / 猫 / 鹦鹉 / 鸟群）
+# 格式：分类<TAB>音效标题
+# 来源：https://mixkit.co/free-sound-effects/ —— Mixkit Sound Effects Free License，可商用、无需署名
+
+nature	Wind blowing ambience
+nature	Dry leaves rustling
+nature	Morning birds
+nature	Birds in the jungle
+forest	Wind in the forest
+forest	Forest birds ambience
+forest	Little birds singing in the trees
+forest	Footsteps in the forest ground
+forest	Running through the forest
+footsteps	Footsteps on tall grass
+footsteps	Heavy grass step
+footsteps	Footsteps in woods loop
+footsteps	Walking through dry forest leaves
+animals	Sweet kitty meow
+animals	Cartoon kitty begging meow
+animals	Little birds singing in the trees
+animals	Flock of wild geese
+birds	Bird movement while flying
+birds	Cartoon dazzle hit and birds
+water	Water splash
+whoosh	Cinematic whoosh fast transition
+whoosh	Fast whoosh transition
+glass	Glass break with hammer thud
+glass	Glasses clinking
+glass	Wine glass clink
+insects	Flickering insect whoosh
