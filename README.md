@@ -67,7 +67,7 @@ $guagua-animation-pipeline 本集主题是放风筝。先完成角色文字方�
 
 本集的全部产出物均已入库：角色方案、故事、分镜、20 张已审核关键帧、3 段已审核动画片段、16 个音效素材、BGM、混音成品、成片样片、可复现脚本，以及制作过程日志（[docs/production-log](docs/production-log/)）与安全审计报告（[docs](docs/)）。
 
-完整提示词、逐镜审核结论、工具限制与音效时间轴见 [episodes/E001-kite/README.md](episodes/E001-kite/README.md)。该集的成片目前仍是阶段性样片（已生成动画的镜头 + 其余静态关键帧），**不作为最终成片**。
+完整提示词、逐镜审核结论、工具限制与音效时间轴见 [episodes/E001-kite/README.md](episodes/E001-kite/README.md)。2026-11-29 已用新流程重做该集音轨（Mixkit 真实音效、49 条 cue、逐镜 RMS 覆盖达标）与剪辑（切在动作上 + 8 帧叠化 + J-cut + 静态镜 Ken Burns），输出 `final.mp4`（1080×1920 / 30fps / 70.000 秒）；但该集画面仍是 **draft-v3 形象**且镜头动画只有 3/20，因此是**剪辑与声音达标的阶段性成片**，角色形象与镜头数量仍待补齐。
 
 `examples/minimal-handoff` 演示的是文件交接结构、媒体状态全部为 pending；`episodes/E001-kite` 是真实生成并逐镜审核过的产出，两者定位不同。
 
