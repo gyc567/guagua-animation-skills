@@ -17,7 +17,7 @@ description: "根据已审核关键帧和分镜编写动作提示词并调用可
 - 提交：`pippit-tool-cli generate-video --model <key> --task-type reference --image <首帧> --duration <秒> --ratio 9:16`。模型 key 取自 `pippit-tool-cli model list --type video` 的完整 key，不自行拼接或截断；`--duration` 可用范围 4–30 秒，短镜生成 4 秒再截取；部分档位不支持 `--resolution`，按 `model describe` 的实际配置决定是否传。
 - 实测单价（2026-11-29，4 秒片）：Seedance 2.5 720p 约 80 积分、Seedance 2.5 480p 约 48 积分、Wan 3.0 约 56 积分、**Seedance 2.0 Mini 体验版约 16 积分**。最贵档是最便宜档的 5 倍。
 - 默认用最便宜可用档位铺满全片，把余额花在少数关键镜头上重生成到高档位；不要一上来就用最贵档位铺全片。
-- 提交前用 `get-credit-balance` 估算"最便宜档 × 计划总时长"。余额不足以覆盖全片时，先与用户确认范围与降级方案，不要提交注定失败的任务。
+- 提交前用 `get-credit-balance` 估算"最便宜档 × 计划总时长"，或直接跑仓库级预检 `python3 tools/xyq_preflight.py --shots <shots.json>`，它会给出各档位总成本、余额覆盖范围与缺口对策。余额不足以覆盖全片时，先与用户确认范围与降级方案，不要提交注定失败的任务。
 - 预算不足时的生成顺序固定为：笑点镜头 → 动作镜头 → 静态铺垫镜头。被跳过的镜头用已审核关键帧兜底，成片须写明哪些镜头是静态兜底，不把兜底成片称为全动画终版。
 - 产物缺失或下载失败时，用同一 thread_id/run_id 重新查询下载，不要重新提交生成（会重复扣费）；只有原任务明确失败才按已授权范围重试。
 

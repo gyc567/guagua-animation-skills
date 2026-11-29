@@ -99,6 +99,12 @@ $guagua-animation-pipeline 本集主题是放风筝。先完成角色文字方�
 
 规则已写入 [scene-generator](scene-generator/SKILL.md)、[animation-prompt](animation-prompt/SKILL.md) 与[工作流契约](guagua-animation-pipeline/references/workflow.md)：默认用最便宜档位铺满全片，余额再花在少数关键镜头；预算不足时按"笑点镜头 → 动作镜头 → 静态铺垫镜头"降级，兜底镜头用关键帧填充并在成片中写明。模型 key 必须来自 `pippit-tool-cli model list` 的完整 key，不自行拼接。
 
+完整复盘、SOP 与成本模型见 **[docs/COST-OPTIMIZATION.md](docs/COST-OPTIMIZATION.md)**；生成前用 `tools/xyq_preflight.py` 做预算预检：
+
+```bash
+python3 tools/xyq_preflight.py --shots episodes/E002-forest/shots.json
+```
+
 每集可保存 `characters.json`、`story.md`、`shots.json`、`audio.json`、`episode.json`、实际图片/视频/音频和剪辑时间轴。只有真实导出并完成视听检查，才标记成片完成。
 
 ## 边界与常见问题
