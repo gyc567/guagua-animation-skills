@@ -117,10 +117,15 @@ def main():
                         "gain_db": db, "duration_s": dur})
 
     # ---------- 逐镜卡点音效 ----------
+    J_LEAD = 0.22   # J-cut：下一镜的音效先于画面切换进入，掩盖切点跳变
+
     def cue(path, at, db, kind="sfx", note=""):
         a = decode(path)
-        place(sfx_buf, a, at, db)
-        cue_log.append({"kind": kind, "name": os.path.basename(path), "at_s": round(at, 2),
+        # 首个切点之前的音效不提前，其余整体提前 J_LEAD 形成声音先行
+        at_eff = at - J_LEAD if at >= 4.0 else at
+        at_eff = max(0.0, at_eff)
+        place(sfx_buf, a, at_eff, db)
+        cue_log.append({"kind": kind, "name": os.path.basename(path), "at_s": round(max(0.0, at - J_LEAD) if at >= 4.0 else at, 2),
                         "gain_db": db, "note": note})
 
     # S001 摔进落叶堆

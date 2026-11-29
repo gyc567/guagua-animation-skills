@@ -23,7 +23,8 @@
 episode.json保存episode_id、theme、target_duration_s、character_version、story_path、shots_path、audio_path、output_path、status；必要时附budget与retry_limit，未获授权不得填成已批准。
 shots.json顶层episode_id、fps、target_duration_s、shots；以镜号关联图片、视频、声音。每镜status可为pending、generating、needs_review、approved、retry_needed；图片与视频分别记录image_status/video_status，避免图片通过就误判视频通过。分镜初建时status、image_status、video_status均为pending；image_status与video_status使用相同的五种状态。image_status由关键帧环节维护，video_status由视频环节维护。两者均approved且真实媒体及取用区间有效后，镜头status才可为approved；任一阶段需重做时status为retry_needed。文字分镜审核与媒体审核分开，不能仅因文字通过就把镜头status标为approved。
 生成记录置于各镜generation数组：kind、model、task_id、status、attempt、output_path、actual_credits（无确证为null）。已提交先查状态再重试，不覆盖正在运行任务。
-source_in_s和source_out_s属于源视频，start_s和duration_s属于成片，两者不得混用。duration_s包含freeze_s；需要变速、转场或复杂剪辑时明确时间映射，不能假设源长等于成片长。
+source_in_s和source_out_s属于源视频，start_s和duration_s属于成片，两者不得混用。
+每镜可记录转场字段：transition_frames（该镜尾部用于叠化的帧数）、cut_on_action（起幅是否落在动作峰值）、j_cut_s（下一镜音效提前进入的秒数）、ken_burns（静态兜底镜是否加推近）。有这些字段，剪辑与混音可复现同样的自然度处理，不必每次重新判断。duration_s包含freeze_s；需要变速、转场或复杂剪辑时明确时间映射，不能假设源长等于成片长。
 audio.json的start_s为成片入点，source_in_s为音源取用起点。分镜修订后重新校准声音。
 series-log.json逐集保存episode_id、status、theme、gags、antagonist、reused_assets、ending_hook、highlights、final_path；草稿与已完成集区分。
 

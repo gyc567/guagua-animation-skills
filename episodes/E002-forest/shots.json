@@ -49,7 +49,11 @@
           "generated_duration_s": 4,
           "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_42e75335-0890-40c4-8a69-23ab2881a877&agent_name=pippit_video_part_agent"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.0,
+      "ken_burns": false
     },
     {
       "shot_id": "S002",
@@ -97,7 +101,11 @@
           "generated_duration_s": 4,
           "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_b4f449b9-8e45-4b77-a409-3803642b018e&agent_name=pippit_video_part_agent"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     },
     {
       "shot_id": "S003",
@@ -144,7 +152,11 @@
           "generated_duration_s": 4,
           "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_8c3b2159-b760-4f50-998d-c2947d077691&agent_name=pippit_video_part_agent"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     },
     {
       "shot_id": "S004",
@@ -191,7 +203,11 @@
           "generated_duration_s": 4,
           "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_f86554b7-19f1-408f-bb43-d82a781d8d50&agent_name=pippit_video_part_agent"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     },
     {
       "shot_id": "S005",
@@ -240,7 +256,11 @@
           "generated_duration_s": 4,
           "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_f3889aa1-ae81-497d-bbc0-31ac3070ca0a&agent_name=pippit_video_part_agent"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     },
     {
       "shot_id": "S006",
@@ -289,7 +309,11 @@
           "generated_duration_s": 4,
           "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_95e502b8-f226-47ee-ac2a-1023e2f93c15&agent_name=pippit_video_part_agent"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     },
     {
       "shot_id": "S007",
@@ -338,7 +362,11 @@
           "generated_duration_s": 4,
           "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_4c0d929c-2666-4c7b-bb0e-7406b8db2319&agent_name=pippit_video_part_agent"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     },
     {
       "shot_id": "S008",
@@ -386,7 +414,11 @@
           "generated_duration_s": 4,
           "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_d82b5abc-dc43-4e99-8a94-d2f2c3b64131&agent_name=pippit_video_part_agent"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     },
     {
       "shot_id": "S009",
@@ -434,7 +466,11 @@
         }
       ],
       "static_ok": true,
-      "static_reason": "铺垫/观察类镜头，动作幅度小，静态关键帧可接受；积分额度不足时优先保留此镜"
+      "static_reason": "铺垫/观察类镜头，动作幅度小，静态关键帧可接受；积分额度不足时优先保留此镜",
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S010",
@@ -482,7 +518,11 @@
         }
       ],
       "static_ok": true,
-      "static_reason": "铺垫/观察类镜头，动作幅度小，静态关键帧可接受；积分额度不足时优先保留此镜"
+      "static_reason": "铺垫/观察类镜头，动作幅度小，静态关键帧可接受；积分额度不足时优先保留此镜",
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S011",
@@ -529,7 +569,11 @@
           "generated_duration_s": 4,
           "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_8581d763-f3a7-49cd-8f93-ea308fa7e984&agent_name=pippit_video_part_agent"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     },
     {
       "shot_id": "S012",
@@ -577,7 +621,11 @@
           "generated_duration_s": 4,
           "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_195f821f-1622-453d-baf1-f210c9fde80c&agent_name=pippit_video_part_agent"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     },
     {
       "shot_id": "S013",
@@ -624,7 +672,11 @@
           "generated_duration_s": 4,
           "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_201ab52f-9b03-4fff-9661-48255e4be10a&agent_name=pippit_video_part_agent"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     },
     {
       "shot_id": "S014",
@@ -671,7 +723,11 @@
         }
       ],
       "static_ok": true,
-      "static_reason": "铺垫/观察类镜头，动作幅度小，静态关键帧可接受；积分额度不足时优先保留此镜"
+      "static_reason": "铺垫/观察类镜头，动作幅度小，静态关键帧可接受；积分额度不足时优先保留此镜",
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S015",
@@ -719,7 +775,11 @@
           "generated_duration_s": 4,
           "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_a78d6c0a-14fa-4121-8401-dfcfe47aa987&agent_name=pippit_video_part_agent"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     },
     {
       "shot_id": "S016",
@@ -767,7 +827,11 @@
           "generated_duration_s": 4,
           "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_21ede0ee-18e0-4c34-b3af-c478f78c2120&agent_name=pippit_video_part_agent"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     },
     {
       "shot_id": "S017",
@@ -814,7 +878,11 @@
           "generated_duration_s": 4,
           "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_feb06286-b47c-4682-93d1-a0e7f5e9397d&agent_name=pippit_video_part_agent"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     },
     {
       "shot_id": "S018",
@@ -861,7 +929,11 @@
           "generated_duration_s": 4,
           "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_ff0e6664-113a-4a88-bf98-3e843883b0ad&agent_name=pippit_video_part_agent"
         }
-      ]
+      ],
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     },
     {
       "shot_id": "S019",
@@ -909,7 +981,11 @@
         }
       ],
       "static_ok": true,
-      "static_reason": "铺垫/观察类镜头，动作幅度小，静态关键帧可接受；积分额度不足时优先保留此镜"
+      "static_reason": "铺垫/观察类镜头，动作幅度小，静态关键帧可接受；积分额度不足时优先保留此镜",
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
     },
     {
       "shot_id": "S020",
@@ -957,7 +1033,11 @@
           "generated_duration_s": 4,
           "web_thread_link": "https://xyq.jianying.com/home?tab_name=integrated-agent&thread_id=skill_6cbd67a8-43a7-4b0e-8c95-ff666a8f70c6&agent_name=pippit_video_part_agent"
         }
-      ]
+      ],
+      "transition_frames": 0,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
     }
   ]
 }
