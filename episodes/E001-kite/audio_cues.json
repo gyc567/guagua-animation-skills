@@ -1,0 +1,415 @@
+{
+  "sources": {
+    "mixkit": "audio/sfx_mixkit",
+    "local": "audio/sfx"
+  },
+  "bgm": {
+    "path": "audio/bgm-xiaokuan.mp3",
+    "gain_db": -19
+  },
+  "j_cut_s": 0.22,
+  "beds": [
+    {
+      "name": "wind-blowing-ambience",
+      "source": "mixkit",
+      "from_s": 0.0,
+      "to_s": 70.0,
+      "gain_db": -21,
+      "fade_in_s": 2.0,
+      "fade_out_s": 3.0,
+      "loop": true
+    },
+    {
+      "name": "forest-birds-ambience",
+      "source": "mixkit",
+      "from_s": 0.0,
+      "to_s": 26.0,
+      "gain_db": -20,
+      "fade_in_s": 1.5,
+      "fade_out_s": 3.0,
+      "loop": true
+    },
+    {
+      "name": "morning-birds",
+      "source": "mixkit",
+      "from_s": 33.0,
+      "to_s": 37.0,
+      "gain_db": -21,
+      "fade_in_s": 2.5,
+      "fade_out_s": 2.5,
+      "loop": true
+    },
+    {
+      "name": "wind-in-the-forest",
+      "source": "mixkit",
+      "from_s": 46.0,
+      "to_s": 24.0,
+      "gain_db": -25,
+      "fade_in_s": 3.0,
+      "fade_out_s": 3.0,
+      "loop": true
+    }
+  ],
+  "cues": [
+    {
+      "name": "glasses-clinking",
+      "source": "mixkit",
+      "shot": "S001",
+      "offset_s": 0.2,
+      "gain_db": -14,
+      "note": "线绷紧的绷声"
+    },
+    {
+      "name": "dry-leaves-rustling",
+      "source": "mixkit",
+      "shot": "S001",
+      "offset_s": 0.0,
+      "gain_db": -16,
+      "note": "草叶被风带动"
+    },
+    {
+      "name": "sweet-kitty-meow",
+      "source": "mixkit",
+      "shot": "S001",
+      "offset_s": 0.9,
+      "gain_db": -17,
+      "note": "胖橘惊呼"
+    },
+    {
+      "name": "footsteps-on-tall-grass",
+      "source": "mixkit",
+      "shot": "S002",
+      "offset_s": 0.0,
+      "gain_db": -10,
+      "note": "爪垫踩草后退"
+    },
+    {
+      "name": "heavy-grass-step",
+      "source": "mixkit",
+      "shot": "S002",
+      "offset_s": 1.6,
+      "gain_db": -11,
+      "note": "后腿陷进草里"
+    },
+    {
+      "name": "sweet-kitty-meow",
+      "source": "mixkit",
+      "shot": "S002",
+      "offset_s": 1.0,
+      "gain_db": -14,
+      "note": "胖橘担忧哼"
+    },
+    {
+      "name": "glasses-clinking",
+      "source": "mixkit",
+      "shot": "S003",
+      "offset_s": 0.8,
+      "gain_db": -15,
+      "note": "脚趾扣线轮"
+    },
+    {
+      "name": "morning-birds",
+      "source": "mixkit",
+      "shot": "S003",
+      "offset_s": 1.2,
+      "gain_db": -18,
+      "note": "翠翠得意叫"
+    },
+    {
+      "name": "wine-glass-clink",
+      "source": "mixkit",
+      "shot": "S004",
+      "offset_s": 0.5,
+      "gain_db": -13,
+      "note": "线轮脱手"
+    },
+    {
+      "name": "sweet-kitty-meow",
+      "source": "mixkit",
+      "shot": "S004",
+      "offset_s": 1.4,
+      "gain_db": -17,
+      "note": "胖橘扑空"
+    },
+    {
+      "name": "cinematic-whoosh-fast-transition",
+      "source": "mixkit",
+      "shot": "S005",
+      "offset_s": 0.0,
+      "gain_db": -12,
+      "note": "蹬地扑飞"
+    },
+    {
+      "name": "glasses-clinking",
+      "source": "mixkit",
+      "shot": "S005",
+      "offset_s": 0.9,
+      "gain_db": -14,
+      "note": "线轮卡脚"
+    },
+    {
+      "name": "morning-birds",
+      "source": "mixkit",
+      "shot": "S005",
+      "offset_s": 1.8,
+      "gain_db": -17,
+      "note": "翠翠慌张叫"
+    },
+    {
+      "name": "footsteps-in-woods-loop",
+      "source": "mixkit",
+      "shot": "S006",
+      "offset_s": 0.0,
+      "gain_db": -14,
+      "note": "原地乱蹦"
+    },
+    {
+      "name": "heavy-grass-step",
+      "source": "mixkit",
+      "shot": "S006",
+      "offset_s": 1.5,
+      "gain_db": -14,
+      "note": "乱蹦踏地"
+    },
+    {
+      "name": "footsteps-on-tall-grass",
+      "source": "mixkit",
+      "shot": "S007",
+      "offset_s": 0.4,
+      "gain_db": -14,
+      "note": "爪尖打滑"
+    },
+    {
+      "name": "flickering-insect-whoosh",
+      "source": "mixkit",
+      "shot": "S007",
+      "offset_s": 1.2,
+      "gain_db": -16,
+      "note": "爪子刮过"
+    },
+    {
+      "name": "morning-birds",
+      "source": "mixkit",
+      "shot": "S008",
+      "offset_s": 0.6,
+      "gain_db": -17,
+      "note": "翠翠斜眼哼"
+    },
+    {
+      "name": "sweet-kitty-meow",
+      "source": "mixkit",
+      "shot": "S008",
+      "offset_s": 1.6,
+      "gain_db": -18,
+      "note": "胖橘无奈"
+    },
+    {
+      "name": "sweet-kitty-meow",
+      "source": "mixkit",
+      "shot": "S009",
+      "offset_s": 0.3,
+      "gain_db": -14,
+      "note": "胖橘咬线"
+    },
+    {
+      "name": "footsteps-on-tall-grass",
+      "source": "mixkit",
+      "shot": "S009",
+      "offset_s": 1.4,
+      "gain_db": -16,
+      "note": "凑近的脚步"
+    },
+    {
+      "name": "cinematic-whoosh-fast-transition",
+      "source": "mixkit",
+      "shot": "S010",
+      "offset_s": 0.0,
+      "gain_db": -10,
+      "note": "翅膀扑开"
+    },
+    {
+      "name": "flickering-insect-whoosh",
+      "source": "mixkit",
+      "shot": "S010",
+      "offset_s": 0.8,
+      "gain_db": -13,
+      "note": "翅尖扫线团"
+    },
+    {
+      "name": "running-through-the-forest",
+      "source": "mixkit",
+      "shot": "S011",
+      "offset_s": 0.0,
+      "gain_db": -13,
+      "note": "滚动"
+    },
+    {
+      "name": "dry-leaves-rustling",
+      "source": "mixkit",
+      "shot": "S011",
+      "offset_s": 1.2,
+      "gain_db": -13,
+      "note": "卷起落叶"
+    },
+    {
+      "name": "sweet-kitty-meow",
+      "source": "mixkit",
+      "shot": "S011",
+      "offset_s": 2.4,
+      "gain_db": -16,
+      "note": "胖橘惊呼"
+    },
+    {
+      "name": "cinematic-whoosh-fast-transition",
+      "source": "mixkit",
+      "shot": "S012",
+      "offset_s": 0.0,
+      "gain_db": -14,
+      "note": "风筝升空"
+    },
+    {
+      "name": "morning-birds",
+      "source": "mixkit",
+      "shot": "S012",
+      "offset_s": 1.0,
+      "gain_db": -18,
+      "note": "希望的一刻"
+    },
+    {
+      "name": "sweet-kitty-meow",
+      "source": "mixkit",
+      "shot": "S013",
+      "offset_s": 0.8,
+      "gain_db": -17,
+      "note": "胖橘应声"
+    },
+    {
+      "name": "morning-birds",
+      "source": "mixkit",
+      "shot": "S013",
+      "offset_s": 1.8,
+      "gain_db": -18,
+      "note": "翠翠回应"
+    },
+    {
+      "name": "cinematic-whoosh-fast-transition",
+      "source": "mixkit",
+      "shot": "S014",
+      "offset_s": 0.0,
+      "gain_db": -11,
+      "note": "腾空"
+    },
+    {
+      "name": "heavy-grass-step",
+      "source": "mixkit",
+      "shot": "S014",
+      "offset_s": 0.9,
+      "gain_db": -13,
+      "note": "起跳蹬地"
+    },
+    {
+      "name": "cinematic-whoosh-fast-transition",
+      "source": "mixkit",
+      "shot": "S015",
+      "offset_s": 0.0,
+      "gain_db": -11,
+      "note": "再次短跳"
+    },
+    {
+      "name": "footsteps-on-tall-grass",
+      "source": "mixkit",
+      "shot": "S015",
+      "offset_s": 1.4,
+      "gain_db": -14,
+      "note": "落地"
+    },
+    {
+      "name": "wine-glass-clink",
+      "source": "mixkit",
+      "shot": "S016",
+      "offset_s": 0.0,
+      "gain_db": -12,
+      "note": "线滑过翅膀根"
+    },
+    {
+      "name": "cinematic-whoosh-fast-transition",
+      "source": "mixkit",
+      "shot": "S016",
+      "offset_s": 1.2,
+      "gain_db": -13,
+      "note": "扑飞"
+    },
+    {
+      "name": "glass-break-with-hammer-thud",
+      "source": "mixkit",
+      "shot": "S017",
+      "offset_s": 0.0,
+      "gain_db": -9,
+      "note": "线轮弹起"
+    },
+    {
+      "name": "wine-glass-clink",
+      "source": "mixkit",
+      "shot": "S017",
+      "offset_s": 0.5,
+      "gain_db": -12,
+      "note": "套住风筝"
+    },
+    {
+      "name": "cinematic-whoosh-fast-transition",
+      "source": "mixkit",
+      "shot": "S018",
+      "offset_s": 0.0,
+      "gain_db": -8,
+      "note": "升空"
+    },
+    {
+      "name": "sweet-kitty-meow",
+      "source": "mixkit",
+      "shot": "S018",
+      "offset_s": 1.6,
+      "gain_db": -15,
+      "note": "胖橘惊叫"
+    },
+    {
+      "name": "morning-birds",
+      "source": "mixkit",
+      "shot": "S019",
+      "offset_s": 0.5,
+      "gain_db": -16,
+      "note": "翠翠轻叫"
+    },
+    {
+      "name": "sweet-kitty-meow",
+      "source": "mixkit",
+      "shot": "S019",
+      "offset_s": 1.4,
+      "gain_db": -16,
+      "note": "胖橘回应"
+    },
+    {
+      "name": "flock-of-wild-geese",
+      "source": "mixkit",
+      "shot": "S020",
+      "offset_s": 0.0,
+      "gain_db": -9,
+      "note": "鸟群掠过"
+    },
+    {
+      "name": "morning-birds",
+      "source": "mixkit",
+      "shot": "S020",
+      "offset_s": 0.6,
+      "gain_db": -13,
+      "note": "群鸟翅鸣"
+    },
+    {
+      "name": "sweet-kitty-meow",
+      "source": "mixkit",
+      "shot": "S020",
+      "offset_s": 1.2,
+      "gain_db": -14,
+      "note": "被拖走的惊叫"
+    }
+  ]
+}

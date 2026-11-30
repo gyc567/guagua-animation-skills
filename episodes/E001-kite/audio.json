@@ -2,348 +2,394 @@
   "episode_id": "E001-kite-draft",
   "duration_s": 70.0,
   "mix_path": "episodes/E001-kite/audio/mix-preview.mp3",
-  "bgm_source": "episodes/E001-kite/audio/bgm-xiaokuan.mp3（复用，-19dB，随音效闪避）",
+  "plan_path": "episodes/E001-kite/audio_cues.json",
+  "sfx_source": "Mixkit 免费音效库（真实录音，Mixkit Sound Effects Free License）",
   "cue_count": 49,
   "cues": [
     {
       "kind": "bed",
-      "name": "wind-blowing-ambience-2658.mp3",
+      "name": "wind-blowing-ambience",
       "at_s": 0.0,
       "gain_db": -21,
       "duration_s": 70.0
     },
     {
       "kind": "bed",
-      "name": "forest-birds-ambience-1210.mp3",
+      "name": "forest-birds-ambience",
       "at_s": 0.0,
       "gain_db": -20,
       "duration_s": 26.0
     },
     {
       "kind": "bed",
-      "name": "morning-birds-2472.mp3",
+      "name": "morning-birds",
       "at_s": 33.0,
       "gain_db": -21,
-      "duration_s": 37.0
+      "duration_s": 4.0
     },
     {
       "kind": "bed",
-      "name": "wind-in-the-forest-1237.mp3",
+      "name": "wind-in-the-forest",
       "at_s": 46.0,
       "gain_db": -25,
-      "duration_s": 24.0
+      "duration_s": -22.0
     },
     {
       "kind": "sfx",
-      "name": "glasses-clinking-2836.mp3",
+      "name": "glasses-clinking",
+      "shot": "S001",
       "at_s": 0.2,
       "gain_db": -14,
       "note": "线绷紧的绷声"
     },
     {
       "kind": "sfx",
-      "name": "dry-leaves-rustling-2430.mp3",
+      "name": "dry-leaves-rustling",
+      "shot": "S001",
       "at_s": 0.0,
       "gain_db": -16,
       "note": "草叶被风带动"
     },
     {
       "kind": "sfx",
-      "name": "sweet-kitty-meow-93.mp3",
+      "name": "sweet-kitty-meow",
+      "shot": "S001",
       "at_s": 0.9,
       "gain_db": -17,
       "note": "胖橘惊呼"
     },
     {
       "kind": "sfx",
-      "name": "footsteps-on-tall-grass-532.mp3",
-      "at_s": 2.78,
+      "name": "footsteps-on-tall-grass",
+      "shot": "S002",
+      "at_s": 3.0,
       "gain_db": -10,
       "note": "爪垫踩草后退"
     },
     {
       "kind": "sfx",
-      "name": "heavy-grass-step-1922.mp3",
+      "name": "heavy-grass-step",
+      "shot": "S002",
       "at_s": 4.38,
       "gain_db": -11,
       "note": "后腿陷进草里"
     },
     {
       "kind": "sfx",
-      "name": "sweet-kitty-meow-93.mp3",
+      "name": "sweet-kitty-meow",
+      "shot": "S002",
       "at_s": 3.78,
       "gain_db": -14,
       "note": "胖橘担忧哼"
     },
     {
       "kind": "sfx",
-      "name": "glasses-clinking-2836.mp3",
+      "name": "glasses-clinking",
+      "shot": "S003",
       "at_s": 6.58,
       "gain_db": -15,
       "note": "脚趾扣线轮"
     },
     {
       "kind": "sfx",
-      "name": "morning-birds-2472.mp3",
+      "name": "morning-birds",
+      "shot": "S003",
       "at_s": 6.98,
       "gain_db": -18,
       "note": "翠翠得意叫"
     },
     {
       "kind": "sfx",
-      "name": "wine-glass-clink-2936.mp3",
+      "name": "wine-glass-clink",
+      "shot": "S004",
       "at_s": 9.28,
       "gain_db": -13,
       "note": "线轮脱手"
     },
     {
       "kind": "sfx",
-      "name": "sweet-kitty-meow-93.mp3",
+      "name": "sweet-kitty-meow",
+      "shot": "S004",
       "at_s": 10.18,
       "gain_db": -17,
       "note": "胖橘扑空"
     },
     {
       "kind": "sfx",
-      "name": "cinematic-whoosh-fast-transition-1492.mp3",
+      "name": "cinematic-whoosh-fast-transition",
+      "shot": "S005",
       "at_s": 11.78,
       "gain_db": -12,
       "note": "蹬地扑飞"
     },
     {
       "kind": "sfx",
-      "name": "glasses-clinking-2836.mp3",
+      "name": "glasses-clinking",
+      "shot": "S005",
       "at_s": 12.68,
       "gain_db": -14,
       "note": "线轮卡脚"
     },
     {
       "kind": "sfx",
-      "name": "morning-birds-2472.mp3",
+      "name": "morning-birds",
+      "shot": "S005",
       "at_s": 13.58,
       "gain_db": -17,
       "note": "翠翠慌张叫"
     },
     {
       "kind": "sfx",
-      "name": "footsteps-in-woods-loop-533.mp3",
+      "name": "footsteps-in-woods-loop",
+      "shot": "S006",
       "at_s": 14.78,
       "gain_db": -14,
       "note": "原地乱蹦"
     },
     {
       "kind": "sfx",
-      "name": "heavy-grass-step-1922.mp3",
+      "name": "heavy-grass-step",
+      "shot": "S006",
       "at_s": 16.28,
       "gain_db": -14,
       "note": "乱蹦踏地"
     },
     {
       "kind": "sfx",
-      "name": "footsteps-on-tall-grass-532.mp3",
+      "name": "footsteps-on-tall-grass",
+      "shot": "S007",
       "at_s": 18.18,
       "gain_db": -14,
       "note": "爪尖打滑"
     },
     {
       "kind": "sfx",
-      "name": "flickering-insect-whoosh-2651.mp3",
+      "name": "flickering-insect-whoosh",
+      "shot": "S007",
       "at_s": 18.98,
       "gain_db": -16,
       "note": "爪子刮过"
     },
     {
       "kind": "sfx",
-      "name": "morning-birds-2472.mp3",
+      "name": "morning-birds",
+      "shot": "S008",
       "at_s": 21.38,
       "gain_db": -17,
       "note": "翠翠斜眼哼"
     },
     {
       "kind": "sfx",
-      "name": "sweet-kitty-meow-93.mp3",
+      "name": "sweet-kitty-meow",
+      "shot": "S008",
       "at_s": 22.38,
       "gain_db": -18,
       "note": "胖橘无奈"
     },
     {
       "kind": "sfx",
-      "name": "sweet-kitty-meow-93.mp3",
+      "name": "sweet-kitty-meow",
+      "shot": "S009",
       "at_s": 24.08,
       "gain_db": -14,
       "note": "胖橘咬线"
     },
     {
       "kind": "sfx",
-      "name": "footsteps-on-tall-grass-532.mp3",
+      "name": "footsteps-on-tall-grass",
+      "shot": "S009",
       "at_s": 25.18,
       "gain_db": -16,
       "note": "凑近的脚步"
     },
     {
       "kind": "sfx",
-      "name": "cinematic-whoosh-fast-transition-1492.mp3",
+      "name": "cinematic-whoosh-fast-transition",
+      "shot": "S010",
       "at_s": 26.78,
       "gain_db": -10,
       "note": "翅膀扑开"
     },
     {
       "kind": "sfx",
-      "name": "flickering-insect-whoosh-2651.mp3",
+      "name": "flickering-insect-whoosh",
+      "shot": "S010",
       "at_s": 27.58,
       "gain_db": -13,
       "note": "翅尖扫线团"
     },
     {
       "kind": "sfx",
-      "name": "running-through-the-forest-1232.mp3",
+      "name": "running-through-the-forest",
+      "shot": "S011",
       "at_s": 29.78,
       "gain_db": -13,
       "note": "滚动"
     },
     {
       "kind": "sfx",
-      "name": "dry-leaves-rustling-2430.mp3",
+      "name": "dry-leaves-rustling",
+      "shot": "S011",
       "at_s": 30.98,
       "gain_db": -13,
       "note": "卷起落叶"
     },
     {
       "kind": "sfx",
-      "name": "sweet-kitty-meow-93.mp3",
+      "name": "sweet-kitty-meow",
+      "shot": "S011",
       "at_s": 32.18,
       "gain_db": -16,
       "note": "胖橘惊呼"
     },
     {
       "kind": "sfx",
-      "name": "cinematic-whoosh-fast-transition-1492.mp3",
+      "name": "cinematic-whoosh-fast-transition",
+      "shot": "S012",
       "at_s": 33.78,
       "gain_db": -14,
       "note": "风筝升空"
     },
     {
       "kind": "sfx",
-      "name": "morning-birds-2472.mp3",
+      "name": "morning-birds",
+      "shot": "S012",
       "at_s": 34.78,
       "gain_db": -18,
       "note": "希望的一刻"
     },
     {
       "kind": "sfx",
-      "name": "sweet-kitty-meow-93.mp3",
+      "name": "sweet-kitty-meow",
+      "shot": "S013",
       "at_s": 38.58,
       "gain_db": -17,
       "note": "胖橘应声"
     },
     {
       "kind": "sfx",
-      "name": "morning-birds-2472.mp3",
+      "name": "morning-birds",
+      "shot": "S013",
       "at_s": 39.58,
       "gain_db": -18,
       "note": "翠翠回应"
     },
     {
       "kind": "sfx",
-      "name": "cinematic-whoosh-fast-transition-1492.mp3",
+      "name": "cinematic-whoosh-fast-transition",
+      "shot": "S014",
       "at_s": 41.78,
       "gain_db": -11,
       "note": "腾空"
     },
     {
       "kind": "sfx",
-      "name": "heavy-grass-step-1922.mp3",
+      "name": "heavy-grass-step",
+      "shot": "S014",
       "at_s": 42.68,
       "gain_db": -13,
       "note": "起跳蹬地"
     },
     {
       "kind": "sfx",
-      "name": "cinematic-whoosh-fast-transition-1492.mp3",
+      "name": "cinematic-whoosh-fast-transition",
+      "shot": "S015",
       "at_s": 45.78,
       "gain_db": -11,
       "note": "再次短跳"
     },
     {
       "kind": "sfx",
-      "name": "footsteps-on-tall-grass-532.mp3",
+      "name": "footsteps-on-tall-grass",
+      "shot": "S015",
       "at_s": 47.18,
       "gain_db": -14,
       "note": "落地"
     },
     {
       "kind": "sfx",
-      "name": "wine-glass-clink-2936.mp3",
+      "name": "wine-glass-clink",
+      "shot": "S016",
       "at_s": 49.78,
       "gain_db": -12,
       "note": "线滑过翅膀根"
     },
     {
       "kind": "sfx",
-      "name": "cinematic-whoosh-fast-transition-1492.mp3",
+      "name": "cinematic-whoosh-fast-transition",
+      "shot": "S016",
       "at_s": 50.98,
       "gain_db": -13,
       "note": "扑飞"
     },
     {
       "kind": "sfx",
-      "name": "glass-break-with-hammer-thud-759.mp3",
+      "name": "glass-break-with-hammer-thud",
+      "shot": "S017",
       "at_s": 53.78,
       "gain_db": -9,
       "note": "线轮弹起"
     },
     {
       "kind": "sfx",
-      "name": "wine-glass-clink-2936.mp3",
+      "name": "wine-glass-clink",
+      "shot": "S017",
       "at_s": 54.28,
       "gain_db": -12,
       "note": "套住风筝"
     },
     {
       "kind": "sfx",
-      "name": "cinematic-whoosh-fast-transition-1492.mp3",
+      "name": "cinematic-whoosh-fast-transition",
+      "shot": "S018",
       "at_s": 58.78,
       "gain_db": -8,
       "note": "升空"
     },
     {
       "kind": "sfx",
-      "name": "sweet-kitty-meow-93.mp3",
+      "name": "sweet-kitty-meow",
+      "shot": "S018",
       "at_s": 60.38,
       "gain_db": -15,
       "note": "胖橘惊叫"
     },
     {
       "kind": "sfx",
-      "name": "morning-birds-2472.mp3",
+      "name": "morning-birds",
+      "shot": "S019",
       "at_s": 65.28,
       "gain_db": -16,
       "note": "翠翠轻叫"
     },
     {
       "kind": "sfx",
-      "name": "sweet-kitty-meow-93.mp3",
+      "name": "sweet-kitty-meow",
+      "shot": "S019",
       "at_s": 66.18,
       "gain_db": -16,
       "note": "胖橘回应"
     },
     {
       "kind": "sfx",
-      "name": "flock-of-wild-geese-20.mp3",
+      "name": "flock-of-wild-geese",
+      "shot": "S020",
       "at_s": 67.78,
       "gain_db": -9,
       "note": "鸟群掠过"
     },
     {
       "kind": "sfx",
-      "name": "morning-birds-2472.mp3",
+      "name": "morning-birds",
+      "shot": "S020",
       "at_s": 68.38,
       "gain_db": -13,
       "note": "群鸟翅鸣"
     },
     {
       "kind": "sfx",
-      "name": "sweet-kitty-meow-93.mp3",
+      "name": "sweet-kitty-meow",
+      "shot": "S020",
       "at_s": 68.98,
       "gain_db": -14,
       "note": "被拖走的惊叫"

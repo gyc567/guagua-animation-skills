@@ -73,6 +73,19 @@ $guagua-animation-pipeline 本集主题是放风筝。先完成角色文字方�
 
 [episodes/E002-forest](episodes/E002-forest/) 是 E001 的续集《森林大逃亡》，用**小云雀 CLI**（`@pippit-dev/cli`）跑通的第二次端到端实测：灰狼参考图 1 张 + 关键帧 **20/20** + 镜头动画 **16/20**（四镜因积分额度耗尽用静态关键帧兜底）+ 31 条音效 cue，输出 `final.mp4`（1080×1920 / 30fps / 70.000 秒）。该集同时产出了可复现的批量生成脚本与实测价格表，见上节。
 
+## 流水线
+
+媒体生产已脚本化，入口在 `tools/pipeline.py`：
+
+```bash
+python3 tools/pipeline.py <集ID> --stage plan          # 预算预估（0 成本）
+python3 tools/pipeline.py <集ID> --stage keys --confirm # 关键帧（付费，需确认）
+python3 tools/pipeline.py <集ID> --stage anim --confirm # 镜头动画（付费，需确认）
+python3 tools/pipeline.py <集ID> --stage sound|cut|verify|pack   # 混音/剪辑/验收/记账（0 成本）
+```
+
+阶段可断点续跑，付费前查余额并要求 `--confirm`，验收用三张量化表（逐镜 RMS、切点帧差、爆点突出度）。各集只留数据文件，逻辑集中在 `tools/lib/`，改一处全集生效。架构见 [docs/PIPELINE.md](docs/PIPELINE.md)。
+
 ## 依赖与实际交付
 
 | 环节 | 需要的能力 | 无相应工具时 |

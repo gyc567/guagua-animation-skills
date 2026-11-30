@@ -8,5 +8,21 @@
   "audio_path": "episodes/E001-kite/audio/mix-preview.mp3",
   "output_path": "final-preview.mp4",
   "status": "needs_review",
-  "story_ready": true
+  "story_ready": true,
+  "key_shots": [
+    "S008",
+    "S011",
+    "S017",
+    "S018",
+    "S020"
+  ],
+  "manual_review": [
+    "keys",
+    "anim"
+  ],
+  "tier": "mini",
+  "money_shots": [
+    "S008",
+    "S011"
+  ]
 }

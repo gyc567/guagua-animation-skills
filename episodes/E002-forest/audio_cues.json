@@ -1,0 +1,551 @@
+{
+  "sources": {
+    "mixkit": "audio/sfx_mixkit",
+    "local": "audio/sfx"
+  },
+  "bgm": {
+    "path": "audio/bgm-xiaokuan.mp3",
+    "gain_db": -19
+  },
+  "j_cut_s": 0.22,
+  "beds": [
+    {
+      "name": "forest-birds-ambience",
+      "source": "mixkit",
+      "from_s": 0.0,
+      "to_s": 15.0,
+      "gain_db": -17,
+      "fade_in_s": 1.0,
+      "fade_out_s": 2.0,
+      "loop": true
+    },
+    {
+      "name": "little-birds-singing-in-the-trees",
+      "source": "mixkit",
+      "from_s": 0.0,
+      "to_s": 12.0,
+      "gain_db": -24,
+      "fade_in_s": 0.5,
+      "fade_out_s": 2.0,
+      "loop": false
+    },
+    {
+      "name": "wind-blowing-ambience",
+      "source": "mixkit",
+      "from_s": 8.0,
+      "to_s": 62.0,
+      "gain_db": -22,
+      "fade_in_s": 3.0,
+      "fade_out_s": 4.0,
+      "loop": true
+    },
+    {
+      "name": "wolves-at-scary-forest",
+      "source": "mixkit",
+      "from_s": 9.5,
+      "to_s": 6.0,
+      "gain_db": -17,
+      "fade_in_s": 1.0,
+      "fade_out_s": 1.5,
+      "loop": false
+    },
+    {
+      "name": "birds-chirping-near-the-river",
+      "source": "mixkit",
+      "from_s": 24.0,
+      "to_s": 15.0,
+      "gain_db": -18,
+      "fade_in_s": 2.0,
+      "fade_out_s": 3.0,
+      "loop": true
+    },
+    {
+      "name": "river-water-flow-and-surroundings",
+      "source": "mixkit",
+      "from_s": 26.0,
+      "to_s": 14.0,
+      "gain_db": -20,
+      "fade_in_s": 2.0,
+      "fade_out_s": 2.0,
+      "loop": true
+    },
+    {
+      "name": "wind-in-the-forest",
+      "source": "mixkit",
+      "from_s": 44.0,
+      "to_s": 26.0,
+      "gain_db": -26,
+      "fade_in_s": 3.0,
+      "fade_out_s": 3.0,
+      "loop": true
+    },
+    {
+      "name": "night-forest-with-insects",
+      "source": "mixkit",
+      "from_s": 60.0,
+      "to_s": 10.0,
+      "gain_db": -18,
+      "fade_in_s": 2.5,
+      "fade_out_s": 1.5,
+      "loop": true
+    }
+  ],
+  "cues": [
+    {
+      "name": "dry-leaves-rustling",
+      "source": "mixkit",
+      "shot": "S001",
+      "offset_s": 0.0,
+      "gain_db": -12,
+      "note": "摔进落叶堆"
+    },
+    {
+      "name": "cartoon-kitty-begging-meow",
+      "source": "mixkit",
+      "shot": "S001",
+      "offset_s": 0.6,
+      "gain_db": -15,
+      "note": "胖橘惊叫"
+    },
+    {
+      "name": "sweet-kitty-meow",
+      "source": "mixkit",
+      "shot": "S001",
+      "offset_s": 1.6,
+      "gain_db": -18,
+      "note": "胖橘闷叫"
+    },
+    {
+      "name": "footsteps-on-tall-grass",
+      "source": "mixkit",
+      "shot": "S002",
+      "offset_s": 0.0,
+      "gain_db": -14,
+      "note": "胖橘原地转圈踩草"
+    },
+    {
+      "name": "cartoon-kitty-begging-meow",
+      "source": "mixkit",
+      "shot": "S002",
+      "offset_s": 1.6,
+      "gain_db": -13,
+      "note": "翠翠困惑叫"
+    },
+    {
+      "name": "dry-leaves-rustling",
+      "source": "mixkit",
+      "shot": "S002",
+      "offset_s": 0.8,
+      "gain_db": -17,
+      "note": "转圈扫叶"
+    },
+    {
+      "name": "flickering-insect-whoosh",
+      "source": "mixkit",
+      "shot": "S003",
+      "offset_s": 0.3,
+      "gain_db": -8,
+      "note": "翅膀扑腾"
+    },
+    {
+      "name": "dry-leaves-rustling",
+      "source": "mixkit",
+      "shot": "S003",
+      "offset_s": 1.4,
+      "gain_db": -12,
+      "note": "摔回落叶"
+    },
+    {
+      "name": "heavy-grass-step",
+      "source": "mixkit",
+      "shot": "S003",
+      "offset_s": 1.2,
+      "gain_db": -15,
+      "note": "落地闷响"
+    },
+    {
+      "name": "aggressive-beast-roar",
+      "source": "mixkit",
+      "shot": "S004",
+      "offset_s": 0.4,
+      "gain_db": -12,
+      "note": "狼低吼"
+    },
+    {
+      "name": "wolf-howling",
+      "source": "mixkit",
+      "shot": "S004",
+      "offset_s": 1.4,
+      "gain_db": -10,
+      "note": "狼嚎"
+    },
+    {
+      "name": "dry-leaves-rustling",
+      "source": "mixkit",
+      "shot": "S005",
+      "offset_s": 0.0,
+      "gain_db": -14,
+      "note": "炸毛起步"
+    },
+    {
+      "name": "footsteps-on-tall-grass",
+      "source": "mixkit",
+      "shot": "S005",
+      "offset_s": 0.5,
+      "gain_db": -16,
+      "note": "起跑"
+    },
+    {
+      "name": "running-through-the-forest",
+      "source": "mixkit",
+      "shot": "S006",
+      "offset_s": 0.0,
+      "gain_db": -8,
+      "note": "全力奔跑"
+    },
+    {
+      "name": "footsteps-in-the-forest-ground",
+      "source": "mixkit",
+      "shot": "S006",
+      "offset_s": 1.8,
+      "gain_db": -12,
+      "note": "脚步"
+    },
+    {
+      "name": "aggressive-beast-roar",
+      "source": "mixkit",
+      "shot": "S006",
+      "offset_s": 2.4,
+      "gain_db": -14,
+      "note": "身后狼吼"
+    },
+    {
+      "name": "dry-leaves-rustling",
+      "source": "mixkit",
+      "shot": "S006",
+      "offset_s": 3.0,
+      "gain_db": -12,
+      "note": "钻缝掀叶"
+    },
+    {
+      "name": "running-through-the-forest",
+      "source": "mixkit",
+      "shot": "S007",
+      "offset_s": 0.0,
+      "gain_db": -6,
+      "note": "急转奔跑"
+    },
+    {
+      "name": "footsteps-in-woods-loop",
+      "source": "mixkit",
+      "shot": "S007",
+      "offset_s": 1.2,
+      "gain_db": -9,
+      "note": "脚步"
+    },
+    {
+      "name": "dry-leaves-rustling",
+      "source": "mixkit",
+      "shot": "S007",
+      "offset_s": 2.2,
+      "gain_db": -6,
+      "note": "尾巴扫树"
+    },
+    {
+      "name": "dropping-ice-into-a-glass",
+      "source": "mixkit",
+      "shot": "S008",
+      "offset_s": 0.2,
+      "gain_db": -13,
+      "note": "冰块碎裂"
+    },
+    {
+      "name": "glass-break-with-hammer-thud",
+      "source": "mixkit",
+      "shot": "S008",
+      "offset_s": 0.2,
+      "gain_db": -12,
+      "note": "砸中闷响"
+    },
+    {
+      "name": "cartoon-kitty-begging-meow",
+      "source": "mixkit",
+      "shot": "S008",
+      "offset_s": 0.9,
+      "gain_db": -15,
+      "note": "胖橘回头愣住"
+    },
+    {
+      "name": "cartoon-kitty-begging-meow",
+      "source": "mixkit",
+      "shot": "S009",
+      "offset_s": 0.8,
+      "gain_db": -17,
+      "note": "发现河流"
+    },
+    {
+      "name": "forest-birds-singing",
+      "source": "mixkit",
+      "shot": "S009",
+      "offset_s": 1.6,
+      "gain_db": -18,
+      "note": "翠翠鸣叫"
+    },
+    {
+      "name": "running-through-the-forest",
+      "source": "mixkit",
+      "shot": "S010",
+      "offset_s": 0.0,
+      "gain_db": -8,
+      "note": "冲刺"
+    },
+    {
+      "name": "footsteps-in-the-forest-ground",
+      "source": "mixkit",
+      "shot": "S010",
+      "offset_s": 1.4,
+      "gain_db": -12,
+      "note": "脚步"
+    },
+    {
+      "name": "aggressive-beast-roar",
+      "source": "mixkit",
+      "shot": "S010",
+      "offset_s": 2.0,
+      "gain_db": -15,
+      "note": "狼紧追不舍"
+    },
+    {
+      "name": "cinematic-whoosh-fast-transition",
+      "source": "mixkit",
+      "shot": "S011",
+      "offset_s": 0.0,
+      "gain_db": -2,
+      "note": "急刹摩擦"
+    },
+    {
+      "name": "heavy-grass-step",
+      "source": "mixkit",
+      "shot": "S011",
+      "offset_s": 1.0,
+      "gain_db": -3,
+      "note": "四爪抠地"
+    },
+    {
+      "name": "jump-into-the-water",
+      "source": "mixkit",
+      "shot": "S012",
+      "offset_s": 0.2,
+      "gain_db": -11,
+      "note": "扑通入水"
+    },
+    {
+      "name": "water-splash",
+      "source": "mixkit",
+      "shot": "S012",
+      "offset_s": 0.3,
+      "gain_db": -10,
+      "note": "大水花"
+    },
+    {
+      "name": "cartoon-kitty-begging-meow",
+      "source": "mixkit",
+      "shot": "S012",
+      "offset_s": 0.6,
+      "gain_db": -15,
+      "note": "翠翠惊呼"
+    },
+    {
+      "name": "water-splash",
+      "source": "mixkit",
+      "shot": "S013",
+      "offset_s": 0.0,
+      "gain_db": -14,
+      "note": "甩水"
+    },
+    {
+      "name": "aggressive-beast-roar",
+      "source": "mixkit",
+      "shot": "S013",
+      "offset_s": 1.2,
+      "gain_db": -12,
+      "note": "怒吼"
+    },
+    {
+      "name": "wolf-howling",
+      "source": "mixkit",
+      "shot": "S013",
+      "offset_s": 2.2,
+      "gain_db": -13,
+      "note": "狼嚎"
+    },
+    {
+      "name": "forest-birds-singing",
+      "source": "mixkit",
+      "shot": "S014",
+      "offset_s": 0.6,
+      "gain_db": -18,
+      "note": "翠翠叫"
+    },
+    {
+      "name": "sweet-kitty-meow",
+      "source": "mixkit",
+      "shot": "S014",
+      "offset_s": 1.6,
+      "gain_db": -18,
+      "note": "胖橘应声"
+    },
+    {
+      "name": "running-through-the-forest",
+      "source": "mixkit",
+      "shot": "S015",
+      "offset_s": 0.0,
+      "gain_db": -13,
+      "note": "奔跑"
+    },
+    {
+      "name": "monster-footstep",
+      "source": "mixkit",
+      "shot": "S015",
+      "offset_s": 1.4,
+      "gain_db": -13,
+      "note": "狼的沉重脚步"
+    },
+    {
+      "name": "flickering-insect-whoosh",
+      "source": "mixkit",
+      "shot": "S016",
+      "offset_s": 0.0,
+      "gain_db": -14,
+      "note": "翠翠低飞"
+    },
+    {
+      "name": "forest-birds-singing",
+      "source": "mixkit",
+      "shot": "S016",
+      "offset_s": 0.9,
+      "gain_db": -16,
+      "note": "翠翠挑衅叫"
+    },
+    {
+      "name": "glass-break-with-hammer-thud",
+      "source": "mixkit",
+      "shot": "S017",
+      "offset_s": 0.0,
+      "gain_db": -2,
+      "note": "撞上蜂窝闷响"
+    },
+    {
+      "name": "bee-buzz",
+      "source": "mixkit",
+      "shot": "S017",
+      "offset_s": 0.3,
+      "gain_db": -5,
+      "note": "蜂群炸窝"
+    },
+    {
+      "name": "big-bee-hard-flying-sound",
+      "source": "mixkit",
+      "shot": "S017",
+      "offset_s": 0.9,
+      "gain_db": -9,
+      "note": "蜂群扑出"
+    },
+    {
+      "name": "bee-buzz",
+      "source": "mixkit",
+      "shot": "S018",
+      "offset_s": 0.0,
+      "gain_db": -4,
+      "note": "蜂群追咬"
+    },
+    {
+      "name": "cartoon-angry-insect-buzz",
+      "source": "mixkit",
+      "shot": "S018",
+      "offset_s": 0.8,
+      "gain_db": -9,
+      "note": "蜂群愤怒"
+    },
+    {
+      "name": "big-bee-hard-flying-sound",
+      "source": "mixkit",
+      "shot": "S018",
+      "offset_s": 1.8,
+      "gain_db": -10,
+      "note": "蜂群跟随"
+    },
+    {
+      "name": "aggressive-beast-roar",
+      "source": "mixkit",
+      "shot": "S018",
+      "offset_s": 2.8,
+      "gain_db": -11,
+      "note": "狼惨叫"
+    },
+    {
+      "name": "sweet-kitty-meow",
+      "source": "mixkit",
+      "shot": "S019",
+      "offset_s": 0.6,
+      "gain_db": -11,
+      "note": "胖橘喘气"
+    },
+    {
+      "name": "cartoon-kitty-begging-meow",
+      "source": "mixkit",
+      "shot": "S019",
+      "offset_s": 1.3,
+      "gain_db": -13,
+      "note": "胖橘松口气"
+    },
+    {
+      "name": "forest-birds-singing",
+      "source": "mixkit",
+      "shot": "S019",
+      "offset_s": 1.6,
+      "gain_db": -15,
+      "note": "翠翠轻叫"
+    },
+    {
+      "name": "wind-in-the-forest",
+      "source": "mixkit",
+      "shot": "S019",
+      "offset_s": 0.0,
+      "gain_db": -18,
+      "note": "树洞外风声"
+    },
+    {
+      "name": "little-birds-singing-in-the-trees",
+      "source": "mixkit",
+      "shot": "S020",
+      "offset_s": 1.0,
+      "gain_db": -7,
+      "note": "暮色鸟鸣"
+    },
+    {
+      "name": "wind-in-the-forest",
+      "source": "mixkit",
+      "shot": "S020",
+      "offset_s": 0.0,
+      "gain_db": -11,
+      "note": "晚风"
+    },
+    {
+      "name": "footsteps-on-tall-grass",
+      "source": "mixkit",
+      "shot": "S020",
+      "offset_s": 1.8,
+      "gain_db": -12,
+      "note": "并肩走向灯光"
+    },
+    {
+      "name": "cartoon-kitty-begging-meow",
+      "source": "mixkit",
+      "shot": "S020",
+      "offset_s": 2.6,
+      "gain_db": -17,
+      "note": "翠翠招呼"
+    }
+  ]
+}

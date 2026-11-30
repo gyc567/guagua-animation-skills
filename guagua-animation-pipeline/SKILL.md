@@ -13,6 +13,19 @@ description: "按呱呱历险记创作手册调度角色、编剧、分镜、关
 首次角色与分镜由用户确认后再批量生成；已有确认与预算授权沿用，不重复询问。先用少量连续镜头试跑，再扩展。声音方案可提前准备，但最终卡点需等实际视频。
 每步更新清单及真实产物路径，角色/分镜改变时标出受影响素材，保留无关通过镜头。中断恢复先检查文件和已提交任务，避免重新生成收费。
 用户只要求文本策划时，允许draft角色设定进入编剧和分镜，不要求角色图片；产物保持待审核，不能据此进入媒体生成或标记成片完成。用户只要求某环节时停在指定范围。工具不可用时完成独立可做的文本工作，明确阻塞；不能承诺文字Skill自动获得媒体能力。
+## 执行方式：优先用仓库级流水线
+本仓库提供可执行的流水线 `tools/pipeline.py`，把媒体生产与验收串成阶段机。执行媒体环节时优先调用它，而不是手写一次性命令：
+```bash
+python3 tools/pipeline.py <集ID> --stage plan      # 预算预估，不花钱
+python3 tools/pipeline.py <集ID> --stage keys --confirm   # 关键帧（付费，需确认）
+python3 tools/pipeline.py <集ID> --stage anim --confirm   # 镜头动画（付费，需确认）
+python3 tools/pipeline.py <集ID> --stage sound    # 混音
+python3 tools/pipeline.py <集ID> --stage cut       # 剪辑
+python3 tools/pipeline.py <集ID> --stage verify    # 三张量化验收表
+```
+各集的提示词、音效计划、分镜、状态都是**数据文件**（prompts.json / audio_cues.json / shots.json / episode.json），改内容不改代码。共享逻辑在 `tools/lib/`，见[流水线架构](../docs/PIPELINE.md)。
+付费阶段必须显式确认；关键镜（episode.json.key_shots）需人工审核后才算通过。流水线负责记账与写生产日志，不再手工回写状态。
+
 ## 完成条件
 单集只有真实MP4导出并读回参数、完整视听审核后才能称为完成；输出位置、质量缺口、实际费用（仅引用工具可核实数据）一并说明。合集另行验收；默认不发布。
 

@@ -1,0 +1,147 @@
+{
+  "audio_coverage": {
+    "pass": true,
+    "weak": [],
+    "rows": [
+      {
+        "shot_id": "S001",
+        "start_s": 0,
+        "rms_db": -31.5,
+        "ok": true
+      },
+      {
+        "shot_id": "S002",
+        "start_s": 4,
+        "rms_db": -30.6,
+        "ok": true
+      },
+      {
+        "shot_id": "S003",
+        "start_s": 7,
+        "rms_db": -28.5,
+        "ok": true
+      },
+      {
+        "shot_id": "S004",
+        "start_s": 10,
+        "rms_db": -23.6,
+        "ok": true
+      },
+      {
+        "shot_id": "S005",
+        "start_s": 13,
+        "rms_db": -24.2,
+        "ok": true
+      },
+      {
+        "shot_id": "S006",
+        "start_s": 15,
+        "rms_db": -30.7,
+        "ok": true
+      },
+      {
+        "shot_id": "S007",
+        "start_s": 19,
+        "rms_db": -32.5,
+        "ok": true
+      },
+      {
+        "shot_id": "S008",
+        "start_s": 22,
+        "rms_db": -27.1,
+        "ok": true
+      },
+      {
+        "shot_id": "S009",
+        "start_s": 25,
+        "rms_db": -29.1,
+        "ok": true
+      },
+      {
+        "shot_id": "S010",
+        "start_s": 28,
+        "rms_db": -30.6,
+        "ok": true
+      },
+      {
+        "shot_id": "S011",
+        "start_s": 31,
+        "rms_db": -25.3,
+        "ok": true
+      },
+      {
+        "shot_id": "S012",
+        "start_s": 34,
+        "rms_db": -28.1,
+        "ok": true
+      },
+      {
+        "shot_id": "S013",
+        "start_s": 38,
+        "rms_db": -26.9,
+        "ok": true
+      },
+      {
+        "shot_id": "S014",
+        "start_s": 42,
+        "rms_db": -29.6,
+        "ok": true
+      },
+      {
+        "shot_id": "S015",
+        "start_s": 46,
+        "rms_db": -32.8,
+        "ok": true
+      },
+      {
+        "shot_id": "S016",
+        "start_s": 50,
+        "rms_db": -25.8,
+        "ok": true
+      },
+      {
+        "shot_id": "S017",
+        "start_s": 54,
+        "rms_db": -26.2,
+        "ok": true
+      },
+      {
+        "shot_id": "S018",
+        "start_s": 58,
+        "rms_db": -25.1,
+        "ok": true
+      },
+      {
+        "shot_id": "S019",
+        "start_s": 62,
+        "rms_db": -27.6,
+        "ok": true
+      },
+      {
+        "shot_id": "S020",
+        "start_s": 66,
+        "rms_db": -33.5,
+        "ok": true
+      }
+    ]
+  },
+  "cut_jumps": {
+    "pass": true,
+    "max": 28.66796875,
+    "frames_over_threshold": 0
+  },
+  "final_check": {
+    "duration_s": 70.0,
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "has_audio": true,
+    "black_frames": {
+      "count": 0,
+      "pass": true,
+      "detail": []
+    },
+    "issues": [],
+    "pass": true
+  }
+}

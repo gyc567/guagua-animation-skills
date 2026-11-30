@@ -22,5 +22,21 @@
     "images": 66,
     "videos": 406,
     "note": "初始额度 471，余额约 5"
-  }
+  },
+  "key_shots": [
+    "S008",
+    "S011",
+    "S012",
+    "S017",
+    "S018"
+  ],
+  "manual_review": [
+    "keys",
+    "anim"
+  ],
+  "tier": "mini",
+  "money_shots": [
+    "S008",
+    "S011"
+  ]
 }
