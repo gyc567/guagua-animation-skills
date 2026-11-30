@@ -203,6 +203,18 @@
       ],
       "total": 0.0,
       "unit": "积分"
+    },
+    {
+      "stage": "clips",
+      "at": "2026-12-01T01:36:43",
+      "items": [
+        {
+          "shot": "S014",
+          "cost": 0
+        }
+      ],
+      "total": 0.0,
+      "unit": "积分"
     }
   ],
   "grand_total": 42.0

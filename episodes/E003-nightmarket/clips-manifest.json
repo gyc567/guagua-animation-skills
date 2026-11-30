@@ -3,5 +3,10 @@
     "backend": "comfyui-local",
     "status": "generated",
     "video_path": "clips/S020.mp4"
+  },
+  "S014": {
+    "backend": "comfyui-local",
+    "status": "generated",
+    "video_path": "clips/S014.mp4"
   }
 }

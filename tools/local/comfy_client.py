@@ -319,3 +319,90 @@ def generate_video_5b(prompt, first_frame, dest, width=640, height=1152, length=
             shutil.copy(cands[-1], dest)
             return dest
     raise RuntimeError(f"未找到视频产物: {files}")
+
+
+# ---------- LTX-2.3 / Sulphur 2（GGUF，ComfyUI-GGUF 插件） ----------
+
+LTX_GGUF = "10Eros_v1-Q4_K_M"
+LTX_TEXT_ENCODER = "gemma_3_12B_it_fp4_mixed.safetensors"
+LTX_VAE = "taeltx2_3.safetensors"
+LTX_NEGATIVE = ("low quality, worst quality, deformed, distorted, disfigured, motion smear, "
+                "motion blur, overexposed, static, watermark, text, subtitle, jpeg artifacts, "
+                "duplicate character, extra limbs, deformed hands, ugly")
+
+
+def generate_video_ltx_gguf(prompt, first_frame, dest, width=768, height=1152, length=49,
+                            steps=8, cfg=1.0, shift=2.05, fps=24, seed=None, timeout=5400,
+                            strength=1.0, unet=LTX_GGUF, text_encoder=LTX_TEXT_ENCODER,
+                            vae=LTX_VAE, ckpt_name=""):
+    """LTX-2.3（Sulphur 2 系）图生视频，GGUF 权重。
+
+    需要 ComfyUI-GGUF 插件（提供 UnetLoaderGGUF）。
+    """
+    os.makedirs(INPUT_DIR, exist_ok=True)
+    # 文件名必须带尺寸：ComfyUI 的 LoadImage 会按路径缓存张量，
+    # 同名文件改了尺寸仍会拿到旧图，导致 latent 尺寸对不上。
+    stem = os.path.splitext(os.path.basename(first_frame))[0]
+    name = f"{stem}_{width}x{height}.png"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", first_frame,
+                    "-vf", f"scale={width}:{height}:force_original_aspect_ratio=increase,"
+                           f"crop={width}:{height}", os.path.join(INPUT_DIR, name)], check=True)
+    seed = seed if seed is not None else int(time.time()) % 100000
+
+    g = {
+        "1": {"class_type": "UnetLoaderGGUF", "inputs": {"unet_name": unet if unet.endswith(".gguf") else unet + ".gguf"}},
+        # 纯视频路径用普通 CLIPLoader(type=ltxv) 即可：
+        # LTXAVTextEncoderLoader 是音频版专用，它要求同时再加载一个 checkpoint
+        "2": {"class_type": "CLIPLoader",
+              "inputs": {"clip_name": text_encoder, "type": "ltxv", "device": "default"}},
+        "3": {"class_type": "VAELoader", "inputs": {"vae_name": vae}},
+        "4": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["2", 0], "text": prompt}},
+        "5": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["2", 0], "text": LTX_NEGATIVE}},
+        "6": {"class_type": "LoadImage", "inputs": {"image": name}},
+        # img_compression=0 → preprocess 原样返回。
+        # 非 0 时 ComfyUI 的 preprocess 会把图像张量的第 0/1 维各砍一半（批次与高度），
+        # 导致 VAE 出来的 latent 与目标 latent 尺寸对不上。
+        "7": {"class_type": "LTXVPreprocess", "inputs": {"image": ["6", 0], "img_compression": 0}},
+        # LTX-2.3 官方结构：空 latent → Inplace 灌入首帧 → 文本条件 → 调度
+        "8": {"class_type": "EmptyLTXVLatentVideo",
+              "inputs": {"width": width, "height": height, "length": length, "batch_size": 1}},
+        "9": {"class_type": "LTXVImgToVideoInplace",
+              "inputs": {"vae": ["3", 0], "image": ["7", 0], "latent": ["8", 0],
+                         "strength": strength, "bypass": False}},
+        "10": {"class_type": "LTXVConditioning",
+               "inputs": {"positive": ["4", 0], "negative": ["5", 0], "frame_rate": fps}},
+        "11": {"class_type": "LTXVScheduler",
+               "inputs": {"steps": steps, "max_shift": shift, "base_shift": 0.95,
+                          "stretch": True, "terminal": 0.1, "latent": ["9", 0]}},
+        "12": {"class_type": "KSamplerSelect", "inputs": {"sampler_name": "euler"}},
+        "13": {"class_type": "CFGGuider",
+               "inputs": {"model": ["1", 0], "positive": ["10", 0], "negative": ["10", 1], "cfg": cfg}},
+        "14": {"class_type": "RandomNoise", "inputs": {"noise_seed": seed}},
+        "15": {"class_type": "SamplerCustomAdvanced",
+               "inputs": {"noise": ["14", 0], "guider": ["13", 0], "sampler": ["12", 0],
+                          "sigmas": ["11", 0], "latent_image": ["9", 0]}},
+        "16": {"class_type": "VAEDecode", "inputs": {"samples": ["15", 0], "vae": ["3", 0]}},
+        "17": {"class_type": "CreateVideo",
+               "inputs": {"images": ["16", 0], "fps": fps, "bit_depth": 8,
+                          "color_space": "sRGB", "chroma_subsampling": "auto", "codec": "auto"}},
+        "18": {"class_type": "SaveVideo", "inputs": {"video": ["17", 0],
+                                                     "filename_prefix": "xyq_local_ltx",
+                                                     "format": "auto", "codec": "auto"}},
+    }
+    files, _ = _run(g, timeout=timeout)
+    for f in files:
+        fn = f.get("filename", "")
+        if str(fn).endswith((".mp4", ".webm")):
+            src = os.path.join(OUTPUT_DIR, f.get("subfolder", ""), fn)
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            shutil.copy(src, dest)
+            return dest
+    outdir = os.path.join(OUTPUT_DIR, "xyq_local_ltx")
+    if os.path.isdir(outdir):
+        cands = sorted([os.path.join(outdir, f) for f in os.listdir(outdir) if f.endswith(".mp4")],
+                       key=os.path.getmtime)
+        if cands:
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            shutil.copy(cands[-1], dest)
+            return dest
+    raise RuntimeError(f"未找到视频产物: {files}")

@@ -302,10 +302,12 @@ def stage_anim(root, args, meta):
         dur = max(4, int(round(float(s["duration_s"]))))
 
         if provider_is_local(args):
-            comfy = local_module("comfy_client")
-            comfy.generate_video_5b(prompt, kf, dest, width=args.local_vw, height=args.local_vh,
-                                    length=args.local_frames, steps=args.local_steps,
-                                    fps=args.local_fps, seed=int(time.time()) % 100000)
+            # 本地视频：LTX-2.3 (10Eros GGUF) 图生视频，实测 MPS 上可用
+            ltx = local_module("ltx_video")
+            ltx.generate(prompt, kf, dest, width=args.local_vw, height=args.local_vh,
+                         length=args.local_frames, steps=args.local_steps, cfg=args.local_cfg,
+                         fps=args.local_fps, seed=int(time.time()) % 100000,
+                         lora_name=args.local_lora or None, lora_strength=args.local_lora_strength)
             manifest.setdefault(sid, {}).update({"backend": "comfyui-local", "status": "generated",
                                                   "video_path": f"clips/{sid}.mp4"})
             _save_manifest(root, "clips", manifest)
@@ -473,11 +475,15 @@ def main():
     ap.add_argument("--local-denoise", type=float, default=0.6, help="本地 img2img 的 denoise")
     ap.add_argument("--local-init", default="scene", choices=["scene", "ref"],
                     help="本地 img2img 起点：scene=同场景已有关键帧（默认）/ ref=角色设定表（会继承白底）")
-    ap.add_argument("--local-vw", type=int, default=640, help="本地生视频宽")
-    ap.add_argument("--local-vh", type=int, default=1152, help="本地生视频高")
+    ap.add_argument("--local-vw", type=int, default=512, help="本地生视频宽（须为 16 的倍数）")
+    ap.add_argument("--local-vh", type=int, default=896, help="本地生视频高（9:16 用 512x896）")
     ap.add_argument("--local-frames", type=int, default=61, help="本地生视频帧数")
     ap.add_argument("--local-steps", type=int, default=20, help="本地生视频步数")
     ap.add_argument("--local-fps", type=int, default=16, help="本地生视频帧率")
+    ap.add_argument("--local-cfg", type=float, default=3.0, help="本地生视频 CFG")
+    ap.add_argument("--local-lora", default="ltx-2.3-22b-distilled-lora-1.1_fro90_ceil72_condsafe.safetensors",
+                    help="本地生视频用的蒸馏 LoRA")
+    ap.add_argument("--local-lora-strength", type=float, default=0.8, help="本地 LoRA 强度")
     a = ap.parse_args()
 
     root = ep_root(a.episode)
