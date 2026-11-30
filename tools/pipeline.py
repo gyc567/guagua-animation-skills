@@ -259,7 +259,7 @@ def stage_anim(root, args, meta):
         if not comfy.health().get("ok"):
             print("[anim] ❌ provider=local 但 ComfyUI 不可用；不会自动回退到云端")
             return False
-        print("[anim] 本地后端：0 积分（Wan 2.2 TI2V-5B，本地耗时较长）")
+        print("[anim] 本地后端：0 积分（LTX-2.3 / 10Eros GGUF 图生视频，本地较慢但免费）")
     else:
         bal = xyq.balance()
         plan = budget.plan(pending, tier=meta.get("tier", "mini"),
