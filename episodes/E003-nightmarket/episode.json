@@ -24,8 +24,8 @@
   ],
   "image_model": "智能图片V2.5 Pro",
   "video_model_key": "Seedance_2.0_mini_lite",
-  "keyframe_status": "20/20 已生成（42 积分）；13 镜自动通过，7 个关键镜待人工审",
-  "animation_status": "pending（14 镜 Mini 需 228 积分，当前余额 16，缺口 212）",
+  "keyframe_status": "20/20 已生成（S007/S009 已换用 1152x2047 新版）",
+  "animation_status": "未生成（余额不足）。本集以动态漫模式成片：20 镜关键帧 + Ken Burns + 8 帧叠化 + J-cut",
   "audio_status": "已混音：4 段环境底噪 + 53 条卡点 cue，逐镜 RMS 覆盖 20/20 达标",
   "output": "final.mp4",
   "plan_cost": {
@@ -36,5 +36,11 @@
     "upgrade_note": "S006/S015 升 720p 约 +128 分"
   },
   "money_shots_note": "默认全片最省档位（Mini，约 288 分）；余额充足时把 S006/S015 升到 720p，每镜 +64 分",
-  "credit_spent": 42
+  "credit_spent": 42,
+  "mode": "dynamic-comic",
+  "verify": {
+    "audio_coverage": true,
+    "cut_jumps": true,
+    "final_check": true
+  }
 }
