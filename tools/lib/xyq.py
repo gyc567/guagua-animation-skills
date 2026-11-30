@@ -115,3 +115,19 @@ def find_output(result):
                 if p and os.path.exists(p):
                     return p
     return None
+
+def resolve_video_key(name, refresh=False):
+    """按模型名解析真实 key。
+
+    配置文件里存的是模型名而不是 key：key 会随服务端变化，且部分环境会对 key 做占位符替换，
+    写在文件里的占位符在运行时不会被展开，必须每次按名��查一次。
+    """
+    if not name:
+        raise RuntimeError("未指定视频模型名")
+    for m in models("video", refresh=refresh):
+        if m.get("name") == name:
+            return m["key"]
+    for m in models("video", refresh=refresh):
+        if name.lower() in str(m.get("name", "")).lower():
+            return m["key"]
+    raise RuntimeError(f"模型列表里没有 {name}")

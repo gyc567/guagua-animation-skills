@@ -103,11 +103,18 @@ def _save_manifest(root, name, data):
 def stage_keys(root, args, meta):
     """生成关键帧。参考图与提示词全部来自数据（prompts.json / characters.json）。"""
     shots = shots_of(root)
+    only = set(args.shots or [])
+    if only:
+        shots = [s for s in shots if s["shot_id"] in only]
+    # 只算待生成的镜头：已完成的不该再计入预算
+    pending = [s for s in shots
+               if not os.path.exists(os.path.join(root, "keyframes", f"{s['shot_id']}.png"))]
     static = [s["shot_id"] for s in shots if s.get("static_ok")]
     bal = xyq.balance()
     money = meta.get("money_shots", [])
-    plan = budget.plan(shots, tier=meta.get("tier", "mini"), money_shots=money,
+    plan = budget.plan(pending, tier=meta.get("tier", "mini"), money_shots=money,
                        static_shots=static, include_images=True)
+    print(f"[keys] 待生成 {len(pending)} 张（已完成 {len(shots)-len(pending)} 张）")
     keys_only = dict(plan, video_cost=0.0, total_cost=plan["image_cost"])
     print("[keys] " + budget.render_plan(keys_only, bal).replace("\n", "\n[keys] "))
     if args.dry_run:
@@ -128,6 +135,8 @@ def stage_keys(root, args, meta):
     dl = os.path.join(root, "xyq_output", "keyframes")
     items = []
     for sid in sorted(shot_prompts.keys()):
+        if only and sid not in only:
+            continue
         dest = os.path.join(root, "keyframes", f"{sid}.png")
         if os.path.exists(dest) and os.path.getsize(dest) > 0:
             print(f"[keys] skip {sid}（已存在）")
@@ -146,26 +155,36 @@ def stage_keys(root, args, meta):
         if out:
             import shutil
             shutil.copy(out, dest)
-            manifest[sid].update({"image_path": f"keyframes/{sid}.png", "status": "generated"})
+            chk = qc.check_keyframe(dest)
+            manifest[sid].update({"image_path": f"keyframes/{sid}.png",
+                                  "status": "generated" if chk["ok"] else "needs_regen",
+                                  "check": chk})
             items.append({"shot": sid, "cost": budget.IMAGE_COST_EACH})
-            print(f"[keys] ok {sid}")
+            print(f"[keys] ok {sid}" + ("" if chk["ok"] else f" ⚠️ {chk['reason']}"))
         else:
             manifest[sid].update({"status": res.get("status", "unknown")})
             print(f"[keys] FAIL {sid} status={res.get('status')}")
         _save_manifest(root, "keyframes", manifest)
-    if items:
-        budget.record(root, "keyframes", items)
+        if items:                      # 逐条入账，进程被杀也不丢成本记录
+            budget.record(root, "keyframes", items)
+            items = []
     print("[keys] 完成。请人工审关键镜：" + ", ".join(meta.get("key_shots", [])))
     return True
 
 
 def stage_anim(root, args, meta):
     shots = shots_of(root)
+    only = set(args.shots or [])
+    if only:
+        shots = [s for s in shots if s["shot_id"] in only]
     static = {s["shot_id"] for s in shots if s.get("static_ok")}
+    pending = [s for s in shots
+               if not os.path.exists(os.path.join(root, "clips", f"{s['shot_id']}.mp4"))]
     bal = xyq.balance()
-    plan = budget.plan(shots, tier=meta.get("tier", "mini"),
+    plan = budget.plan(pending, tier=meta.get("tier", "mini"),
                        money_shots=meta.get("money_shots", []), static_shots=static,
                        include_images=False)
+    print(f"[anim] 待生成 {len(pending)} 镜（已完成 {len(shots)-len(pending)} 镜）")
     print("[anim] " + budget.render_plan(plan, bal).replace("\n", "\n[anim] "))
     if args.dry_run:
         print("[anim] dry-run：未提交任何任务")
@@ -185,6 +204,8 @@ def stage_anim(root, args, meta):
         sid = s["shot_id"]
         if sid in static:
             continue
+        if only and sid not in only:
+            continue
         dest = os.path.join(root, "clips", f"{sid}.mp4")
         if os.path.exists(dest) and os.path.getsize(dest) > 0:
             continue
@@ -197,7 +218,8 @@ def stage_anim(root, args, meta):
         if vp.get("constraint"):
             prompt = f"{prompt} {vp['constraint']}"
         dur = max(4, int(round(float(s["duration_s"]))))
-        t = xyq.generate_video(prompt, model=meta.get("video_model_key", ""),
+        model_key = xyq.resolve_video_key(meta.get("video_model_name", "Seedance 2.0 Mini 体验版"))
+        t = xyq.generate_video(prompt, model=model_key,
                                image=[kf], duration=dur, ratio="9:16")
         manifest.setdefault(sid, {}).update({"thread_id": t["thread_id"], "run_id": t["run_id"],
                                               "submitted_at": time.strftime("%Y-%m-%dT%H:%M:%S")})
@@ -213,8 +235,9 @@ def stage_anim(root, args, meta):
             manifest[sid].update({"status": res.get("status", "unknown")})
             print(f"[anim] FAIL {sid} status={res.get('status')}")
         _save_manifest(root, "clips", manifest)
-    if items:
-        budget.record(root, "clips", items)
+        if items:
+            budget.record(root, "clips", items)
+            items = []
     return True
 
 
@@ -296,11 +319,13 @@ def main():
     ap.add_argument("--stage", default="all", help="阶段名或 all：" + "/".join(STAGES))
     ap.add_argument("--confirm", action="store_true", help="确认付费生成（keys/anim 阶段必须）")
     ap.add_argument("--dry-run", action="store_true", help="只打印计划，不提交任何任务")
+    ap.add_argument("--shots", default="", help="只处理指定镜号，逗号分隔（分批验证用）")
     a = ap.parse_args()
 
     root = ep_root(a.episode)
     if not os.path.isdir(root):
         sys.exit(f"集不存在: {root}")
+    a.shots = [x.strip().upper() for x in a.shots.split(",") if x.strip()]
     stages = STAGES if a.stage == "all" else [a.stage]
     for s in stages:
         if s not in RUNNERS:

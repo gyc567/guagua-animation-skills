@@ -1,0 +1,173 @@
+{
+  "entries": [
+    {
+      "stage": "keyframes",
+      "at": "2026-11-30T09:51:23",
+      "items": [
+        {
+          "shot": "S005",
+          "cost": 3.0
+        }
+      ],
+      "total": 3.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "keyframes",
+      "at": "2026-11-30T09:52:21",
+      "items": [
+        {
+          "shot": "S006",
+          "cost": 3.0
+        }
+      ],
+      "total": 3.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "keyframes",
+      "at": "2026-11-30T09:53:20",
+      "items": [
+        {
+          "shot": "S007",
+          "cost": 3.0
+        }
+      ],
+      "total": 3.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "keyframes",
+      "at": "2026-11-30T09:54:18",
+      "items": [
+        {
+          "shot": "S008",
+          "cost": 3.0
+        }
+      ],
+      "total": 3.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "keyframes",
+      "at": "2026-11-30T09:55:25",
+      "items": [
+        {
+          "shot": "S009",
+          "cost": 3.0
+        }
+      ],
+      "total": 3.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "keyframes",
+      "at": "2026-11-30T09:56:34",
+      "items": [
+        {
+          "shot": "S010",
+          "cost": 3.0
+        }
+      ],
+      "total": 3.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "keyframes",
+      "at": "2026-11-30T09:57:42",
+      "items": [
+        {
+          "shot": "S011",
+          "cost": 3.0
+        }
+      ],
+      "total": 3.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "keyframes",
+      "at": "2026-11-30T09:58:50",
+      "items": [
+        {
+          "shot": "S012",
+          "cost": 3.0
+        }
+      ],
+      "total": 3.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "keyframes",
+      "at": "2026-11-30T09:59:58",
+      "items": [
+        {
+          "shot": "S013",
+          "cost": 3.0
+        }
+      ],
+      "total": 3.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "keyframes",
+      "at": "2026-11-30T10:01:06",
+      "items": [
+        {
+          "shot": "S016",
+          "cost": 3.0
+        }
+      ],
+      "total": 3.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "keyframes",
+      "at": "2026-11-30T10:02:14",
+      "items": [
+        {
+          "shot": "S017",
+          "cost": 3.0
+        }
+      ],
+      "total": 3.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "keyframes",
+      "at": "2026-11-30T10:03:22",
+      "items": [
+        {
+          "shot": "S018",
+          "cost": 3.0
+        }
+      ],
+      "total": 3.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "keyframes",
+      "at": "2026-11-30T10:04:42",
+      "items": [
+        {
+          "shot": "S019",
+          "cost": 3.0
+        }
+      ],
+      "total": 3.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "keyframes",
+      "at": "2026-11-30T10:05:52",
+      "items": [
+        {
+          "shot": "S020",
+          "cost": 3.0
+        }
+      ],
+      "total": 3.0,
+      "unit": "积分"
+    }
+  ],
+  "grand_total": 42.0
+}

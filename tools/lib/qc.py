@@ -134,3 +134,17 @@ def check_final(video_path, expect_duration=None, fps=30, res=(1080, 1920)):
     return {"duration_s": round(float(dur), 3), "width": v.get("width"), "height": v.get("height"),
             "fps": v.get("r_frame_rate"), "has_audio": bool(a), "black_frames": bf,
             "issues": issues, "pass": not issues}
+
+def check_keyframe(path, aspect=9 / 16, tolerance=0.02):
+    """关键帧客观校验：文件有效、比例正确（不要求绝对尺寸，模型偶尔返回更大分辨率）。"""
+    if not os.path.exists(path) or os.path.getsize(path) < 10000:
+        return {"ok": False, "reason": "文件缺失或过小", "path": path}
+    info = media_info(path)
+    v = next((x for x in info.get("streams", []) if x.get("codec_type") == "video"), {})
+    w, h = v.get("width"), v.get("height")
+    if not w or not h:
+        return {"ok": False, "reason": "无法读取尺寸", "path": path}
+    r = w / h
+    if abs(r - aspect) > tolerance:
+        return {"ok": False, "reason": f"比例 {w}x{h} 偏离 {aspect:.3f}", "width": w, "height": h, "path": path}
+    return {"ok": True, "width": w, "height": h, "reason": "", "path": path}
