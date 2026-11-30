@@ -67,7 +67,8 @@ def place(buf, audio, at, gain_db=0.0, fade_in=0.0, fade_out=0.0, loop=False):
 
 
 def resolve_source(root, plan, name, source):
-    src_dir = plan.get("sources", {}).get(source, "audio/sfx")
+    """source 可以是 sources 里的键，也可以直接是相对目录路径（便于跨集复用音效）。"""
+    src_dir = plan.get("sources", {}).get(source, source)
     d = os.path.join(root, src_dir)
     if not os.path.isdir(d):
         raise FileNotFoundError(f"音效目录不存在: {d}")

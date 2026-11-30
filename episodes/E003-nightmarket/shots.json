@@ -1,0 +1,886 @@
+{
+  "episode_id": "E003-nightmarket-draft",
+  "fps": 30,
+  "target_duration_s": 70,
+  "shots": [
+    {
+      "shot_id": "S001",
+      "start_s": 0.0,
+      "duration_s": 5,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "山脊暮色",
+      "shot_type": "双人中景",
+      "composition": "L1",
+      "camera": "固定机位",
+      "action": "两人走上山脊，远处灯火渐近，胖橘松一口气抬头，翠翠却突然停住",
+      "start_state": {
+        "positions": "A左B右（山脊暮色）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（山脊暮色）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": false,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.0,
+      "ken_burns": false
+    },
+    {
+      "shot_id": "S002",
+      "start_s": 5.0,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "夜市入口",
+      "shot_type": "全景",
+      "composition": "L2",
+      "camera": "固定机位",
+      "action": "两排灯笼在绳上次第亮起，照出一排盖着布幔的空摊位，没有摊主也没有客人",
+      "start_state": {
+        "positions": "A左B右（夜市入口）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（夜市入口）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": false,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
+    },
+    {
+      "shot_id": "S003",
+      "start_s": 9.0,
+      "duration_s": 3,
+      "cast": [
+        "B"
+      ],
+      "scene": "夜市空摊位",
+      "shot_type": "道具特写",
+      "composition": "L3",
+      "camera": "固定机位",
+      "action": "一只铜锣无风自敲，锣面轻颤",
+      "start_state": {
+        "positions": "A左B右（夜市空摊位）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（夜市空摊位）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "推进/钩子",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": true,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
+    },
+    {
+      "shot_id": "S004",
+      "start_s": 12.0,
+      "duration_s": 3,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "木台边",
+      "shot_type": "双人中近景",
+      "composition": "L4",
+      "camera": "固定机位",
+      "action": "两人试探着靠近空摊位，木板在脚下咯吱作响，胖橘试探性踩了踩",
+      "start_state": {
+        "positions": "A左B右（木台边）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（木台边）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": true,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
+    },
+    {
+      "shot_id": "S005",
+      "start_s": 15.0,
+      "duration_s": 3,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "木台边",
+      "shot_type": "双人中近景",
+      "composition": "L1",
+      "camera": "固定机位",
+      "action": "铜锣再次响起，两人同时一激灵，胖橘向后猛跳一步",
+      "start_state": {
+        "positions": "A左B右（木台边）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（木台边）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "笑点铺垫",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": true,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
+    },
+    {
+      "shot_id": "S006",
+      "start_s": 18.0,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "木台",
+      "shot_type": "主角中景",
+      "composition": "L2",
+      "camera": "固定机位",
+      "action": "笑点1：胖橘后跳正好踩中藏在木板缝里的旧弹簧踏板，踏板猛地弹起把他抛到半空，身体水平四肢收拢",
+      "start_state": {
+        "positions": "A左B右（木台）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（木台）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "推进/钩子",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": false,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
+    },
+    {
+      "shot_id": "S007",
+      "start_s": 22.0,
+      "duration_s": 2,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "木台",
+      "shot_type": "全身中景",
+      "composition": "L3",
+      "camera": "固定机位",
+      "action": "笑点1结果：胖橘被踏板连弹三下，节奏恰好踩在锣点上，两只前爪慌乱找平衡，像在跳舞台舞步",
+      "start_state": {
+        "positions": "A左B右（木台）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（木台）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "笑点结果",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": false,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
+    },
+    {
+      "shot_id": "S008",
+      "start_s": 24.0,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "风车灯架",
+      "shot_type": "跟拍中景",
+      "composition": "L4",
+      "camera": "侧向跟拍机位",
+      "action": "笑点2铺垫：翠翠想飞走，翅膀一动就带响一排吊在横梁上的小风车铃铛，风车开始转动",
+      "start_state": {
+        "positions": "A左B右（风车灯架）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（风车灯架）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "笑点铺垫",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": false,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
+    },
+    {
+      "shot_id": "S009",
+      "start_s": 28.0,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "风车灯架",
+      "shot_type": "跟拍中景",
+      "composition": "L1",
+      "camera": "侧向跟拍机位",
+      "action": "笑点2：风车越转越快追着翠翠，她绕着挂灯笼的立柱盘旋，彩纸带从柱顶垂下",
+      "start_state": {
+        "positions": "A左B右（风车灯架）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（风车灯架）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "推进/钩子",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": false,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
+    },
+    {
+      "shot_id": "S010",
+      "start_s": 32.0,
+      "duration_s": 3,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "立柱旁",
+      "shot_type": "特写",
+      "composition": "L2",
+      "camera": "固定机位",
+      "action": "彩纸带缠住翠翠的翅膀，她扑腾着被越缠越紧",
+      "start_state": {
+        "positions": "A左B右（立柱旁）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（立柱旁）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "推进/钩子",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": true,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
+    },
+    {
+      "shot_id": "S011",
+      "start_s": 35.0,
+      "duration_s": 3,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "木台中央",
+      "shot_type": "全身中景",
+      "composition": "L3",
+      "camera": "固定机位",
+      "action": "笑点2结果：翠翠从柱上滑下来轻飘飘落在台中央，羽毛上挂着彩纸带，装作若无其事地站直",
+      "start_state": {
+        "positions": "A左B右（木台中央）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（木台中央）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "笑点结果",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": false,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
+    },
+    {
+      "shot_id": "S012",
+      "start_s": 38.0,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "摊位布幔",
+      "shot_type": "全景",
+      "composition": "L4",
+      "camera": "固定机位",
+      "action": "摊位布幔被风掀起，露出一排机关：手摇彩带机、泡泡机、连排转灯",
+      "start_state": {
+        "positions": "A左B右（摊位布幔）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（摊位布幔）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "推进/钩子",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": false,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
+    },
+    {
+      "shot_id": "S013",
+      "start_s": 42.0,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "木台",
+      "shot_type": "双人中景",
+      "composition": "L1",
+      "camera": "固定机位",
+      "action": "机关判定正式演出：铜锣连敲，彩纸与泡泡齐飞，灯笼全部转亮聚在台中央",
+      "start_state": {
+        "positions": "A左B右（木台）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（木台）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "推进/钩子",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": false,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
+    },
+    {
+      "shot_id": "S014",
+      "start_s": 46.0,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "木台",
+      "shot_type": "跟拍中景",
+      "composition": "L2",
+      "camera": "侧向跟拍机位",
+      "action": "胖橘脚被彩带缠住，在木台上转圈滑行，越滑越快，四肢收拢保持平衡",
+      "start_state": {
+        "positions": "A左B右（木台）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（木台）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "推进/钩子",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": false,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
+    },
+    {
+      "shot_id": "S015",
+      "start_s": 50.0,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "木台上空",
+      "shot_type": "仰拍中景",
+      "composition": "L3",
+      "camera": "低机位仰拍",
+      "action": "翠翠翅膀被彩带挂住吊在半空，扑腾着原地转圈，纸屑落在她身上",
+      "start_state": {
+        "positions": "A左B右（木台上空）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（木台上空）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "推进/钩子",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": false,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
+    },
+    {
+      "shot_id": "S016",
+      "start_s": 54.0,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "木台",
+      "shot_type": "双人中近景",
+      "composition": "L4",
+      "camera": "固定机位",
+      "action": "机关收场：锣声戛然而止，灯笼一盏盏灭，胖橘在台上滑停，翠翠从半空落下",
+      "start_state": {
+        "positions": "A左B右（木台）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（木台）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "推进/钩子",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": true,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
+    },
+    {
+      "shot_id": "S017",
+      "start_s": 58.0,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "木台",
+      "shot_type": "全景",
+      "composition": "L1",
+      "camera": "固定机位",
+      "action": "全场只剩纸屑缓缓飘落，两个身影狼狈地摊在台上，胖橘头顶顶着一只没灭的小灯笼",
+      "start_state": {
+        "positions": "A左B右（木台）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（木台）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "推进/钩子",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": false,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
+    },
+    {
+      "shot_id": "S018",
+      "start_s": 62.0,
+      "duration_s": 4,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "木台",
+      "shot_type": "双人近景",
+      "composition": "L2",
+      "camera": "固定机位",
+      "action": "黑暗中只有两个喘气声，胖橘伸手替翠翠摘掉羽毛上的纸屑，她靠过来",
+      "start_state": {
+        "positions": "A左B右（木台）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（木台）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "推进/钩子",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": false,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
+    },
+    {
+      "shot_id": "S019",
+      "start_s": 66.0,
+      "duration_s": 2,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "山脊另一侧",
+      "shot_type": "远景",
+      "composition": "L3",
+      "camera": "固定机位",
+      "action": "远处山脊另一侧，一排新的灯笼次第亮起，比刚才那排更长",
+      "start_state": {
+        "positions": "A左B右（山脊另一侧）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（山脊另一侧）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "推进/钩子",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": true,
+      "transition_frames": 8,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": true
+    },
+    {
+      "shot_id": "S020",
+      "start_s": 68.0,
+      "duration_s": 2,
+      "cast": [
+        "A",
+        "B"
+      ],
+      "scene": "夜色小径",
+      "shot_type": "背影中景",
+      "composition": "L4",
+      "camera": "固定机位",
+      "action": "两人对视一眼，捡起一把纸屑当纪念，一猫一鸟并肩朝新的灯光走去",
+      "start_state": {
+        "positions": "A左B右（夜色小径）",
+        "gaze": "看向画面中心",
+        "props": "无",
+        "motion": "静止"
+      },
+      "end_state": {
+        "positions": "A左B右（夜色小径）",
+        "gaze": "看向画面中心",
+        "props": "机关道具",
+        "motion": "动作完成"
+      },
+      "gag": "推进/钩子",
+      "sound_cues": [
+        "（待音效阶段）"
+      ],
+      "image_path": null,
+      "video_path": null,
+      "source_in_s": null,
+      "source_out_s": null,
+      "freeze_s": 0.3,
+      "status": "pending",
+      "image_status": "pending",
+      "video_status": "pending",
+      "generation": [],
+      "static_ok": false,
+      "transition_frames": 0,
+      "cut_on_action": true,
+      "j_cut_s": 0.22,
+      "ken_burns": false
+    }
+  ]
+}

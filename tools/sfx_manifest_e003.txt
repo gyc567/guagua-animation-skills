@@ -1,0 +1,23 @@
+# E003《夜市开张》音效精选清单
+bells	Cartoon door melodic bell
+bells	Relaxing bell chime
+bells	Cowbell sharp hit
+bells	Kids cartoon close bells
+percussion	Drum and percussion
+drums	Drum joke accent
+drums	Drum deep impact
+drums	Short bass hit
+crowd	People in fair ambience and laughter
+crowd	End of show clapping crowd
+crowd	Audience light applause
+cartoon	Boing hit sound
+cartoon	Metallic boing hit
+cartoon	Silly pop cluster
+cartoon	Hard pop click
+paper	Papers blowing in the windstorm
+paper	Paper quick movement
+paper	Paper crinkle
+paper	Quick paper crumple sound
+bells	Happy bells notification
+whoosh	Cinematic whoosh fast transition
+whoosh	Fast whoosh transition

@@ -1,0 +1,25 @@
+{
+  "constraint": "Fixed camera, no cut, no morphing, no flicker, no extra limbs, no text. Preserve the exact character designs from the first frame. The cat stays a real quadrupedal cat on four legs, never upright, no human arms, no hands. The parrot has ONLY two bird feet and a beak, wings are flat feathered wings, NO hands, NO fingers, never holding anything with its wings. Warm 3D cartoon style, subtle natural motion.",
+  "shots": {
+    "S001": "The two walk slowly up the ridge toward the distant glow; the cat's tail sways as he walks, the parrot flaps up a little and then freezes in mid-air, feathers ruffling.",
+    "S002": "The lanterns along the ropes light up one after another, warm glow spreading across the row of empty stalls; the two stand at the edge and look in.",
+    "S003": "The bronze gong trembles and swings slightly on its frame, vibrating faintly.",
+    "S004": "The cat steps cautiously onto the creaking planks and lifts one front paw; the boards flex slightly under him; the parrot leans forward watching.",
+    "S005": "Both jump in fright at the gong: the cat springs backwards with fur bristled, the parrot's crown feathers flare, and both hold still for a beat.",
+    "S006": "The cat lands back on the hidden springboard; it compresses and fires him upward; he flies up horizontal, belly-down with all four legs tucked and ears flattened.",
+    "S007": "The springboard bounces the cat three times in quick succession; he lands on each beat with paws flailing, ending in a frozen mid-dance pose.",
+    "S008": "The parrot flaps to take off; his wingbeats set the hanging pinwheels and bells into motion; the bells start ringing and the pinwheels begin to turn.",
+    "S009": "The pinwheels spin faster and chase after the parrot as he banks around the lantern pole in a loop, ribbons streaming from the top of the pole.",
+    "S010": "A ribbon winds around the parrot's wings and tightens as he flutters and struggles, his red tail flicking.",
+    "S011": "The parrot slides down the pole, lands lightly in the centre of the stage, sticks his chest out and straightens up, pretending nothing happened.",
+    "S012": "The stall's cloth cover billows upward in the wind, revealing the contraptions; they start up one by one and the line of lanterns begins to rotate.",
+    "S013": "The gong is struck in a rapid rhythm; confetti and soap bubbles burst out and fill the air; every lantern swivels to point at the stage centre.",
+    "S014": "Tangled in the ribbon, the cat slides in a fast circle around the stage, leaning into the spin with all four legs tucked and paws balancing.",
+    "S015": "Hooked by the ribbon, the parrot is lifted into the air, flapping and spinning in place while confetti settles on his feathers.",
+    "S016": "The lanterns go out one by one; the cat slides to a stop on the boards; the parrot drops down from above; only one lantern is still glowing.",
+    "S017": "Confetti drifts slowly down through the dark; the two lie sprawled on the boards, the cat with a small lantern balanced on his head; the parrot flutters weakly.",
+    "S018": "In the dark, the cat lifts a front paw and plucks confetti from the parrot's feathers; the parrot leans into the paw and closes his eyes.",
+    "S019": "A long new row of lanterns lights up one by one along the far ridge, stretching across the skyline.",
+    "S020": "The two walk side by side away from the camera down the moonlit path toward the distant lanterns, the cat carrying a small bundle of confetti in his mouth."
+  }
+}

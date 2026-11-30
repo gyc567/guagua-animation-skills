@@ -192,9 +192,10 @@ def stage_anim(root, args, meta):
         if not os.path.exists(kf):
             print(f"[anim] MISS {sid}：缺关键帧")
             continue
-        prompt = load_json(os.path.join(root, "video_prompts.json"), {}).get(sid)
-        if not prompt:
-            prompt = s.get("action", "")
+        vp = load_json(os.path.join(root, "video_prompts.json"), {}) or {}
+        prompt = vp.get("shots", {}).get(sid) or s.get("action", "")
+        if vp.get("constraint"):
+            prompt = f"{prompt} {vp['constraint']}"
         dur = max(4, int(round(float(s["duration_s"]))))
         t = xyq.generate_video(prompt, model=meta.get("video_model_key", ""),
                                image=[kf], duration=dur, ratio="9:16")

@@ -44,6 +44,10 @@ def render(episode_root, shot_id, refs=None, body=None, style=None, char_text=No
         t = char_text.get(r)
         if t:
             blocks.append(t)
+    # 支持 {CAT}/{PARROT}/{WOLF} 占位符，避免逐镜重复整段角色描述
+    for key, label in (("cat", "{CAT}"), ("parrot", "{PARROT}"), ("wolf", "{WOLF}")):
+        if char_text.get(key):
+            body = body.replace(label, char_text[key])
     parts = [style] + blocks + ([body] if body else [])
     return "\n\n".join(p for p in parts if p)
 

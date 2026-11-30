@@ -1,0 +1,430 @@
+{
+  "episode_id": "E002-forest-draft",
+  "duration_s": 70.0,
+  "mix_path": "episodes/E003-nightmarket/audio/mix-preview.mp3",
+  "plan_path": "episodes/E003-nightmarket/audio_cues.json",
+  "sfx_source": "Mixkit 免费音效库（真实录音，Mixkit Sound Effects Free License）",
+  "cue_count": 53,
+  "cues": [
+    {
+      "kind": "bed",
+      "name": "night-forest-with-insects",
+      "at_s": 0,
+      "gain_db": -21,
+      "duration_s": 70.0
+    },
+    {
+      "kind": "bed",
+      "name": "wind-in-the-forest",
+      "at_s": 0,
+      "gain_db": -22,
+      "duration_s": 30.0
+    },
+    {
+      "kind": "bed",
+      "name": "people-in-fair-ambience-and-laughter",
+      "at_s": 2,
+      "gain_db": -27,
+      "duration_s": 68.0
+    },
+    {
+      "kind": "bed",
+      "name": "relaxing-bell-chime",
+      "at_s": 0,
+      "gain_db": -24,
+      "duration_s": 26.0
+    },
+    {
+      "kind": "sfx",
+      "name": "wind-in-the-forest",
+      "shot": "S001",
+      "at_s": 0.0,
+      "gain_db": -9,
+      "note": "夜风"
+    },
+    {
+      "kind": "sfx",
+      "name": "night-forest-with-insects",
+      "shot": "S001",
+      "at_s": 0.0,
+      "gain_db": -12,
+      "note": "夜虫"
+    },
+    {
+      "kind": "sfx",
+      "name": "footsteps-in-woods-loop",
+      "shot": "S001",
+      "at_s": 0.4,
+      "gain_db": -12,
+      "note": "上坡的脚步"
+    },
+    {
+      "kind": "sfx",
+      "name": "relaxing-bell-chime",
+      "shot": "S001",
+      "at_s": 2.4,
+      "gain_db": -12,
+      "note": "远处的铃声"
+    },
+    {
+      "kind": "sfx",
+      "name": "forest-birds-singing",
+      "shot": "S001",
+      "at_s": 3.0,
+      "gain_db": -13,
+      "note": "归巢的鸟鸣"
+    },
+    {
+      "kind": "sfx",
+      "name": "relaxing-bell-chime",
+      "shot": "S002",
+      "at_s": 4.98,
+      "gain_db": -18,
+      "note": "灯笼亮起的风铃"
+    },
+    {
+      "kind": "sfx",
+      "name": "happy-bells-notification",
+      "shot": "S002",
+      "at_s": 6.18,
+      "gain_db": -19,
+      "note": "第二排灯笼"
+    },
+    {
+      "kind": "sfx",
+      "name": "cowbell-sharp-hit",
+      "shot": "S003",
+      "at_s": 9.08,
+      "gain_db": -11,
+      "note": "铜锣自己敲响"
+    },
+    {
+      "kind": "sfx",
+      "name": "drum-deep-impact",
+      "shot": "S003",
+      "at_s": 9.08,
+      "gain_db": -14,
+      "note": "锣声余韵"
+    },
+    {
+      "kind": "sfx",
+      "name": "paper-quick-movement",
+      "shot": "S004",
+      "at_s": 12.18,
+      "gain_db": -20,
+      "note": "布幔轻晃"
+    },
+    {
+      "kind": "sfx",
+      "name": "footsteps-in-woods-loop",
+      "shot": "S004",
+      "at_s": 12.58,
+      "gain_db": -18,
+      "note": "踩木板"
+    },
+    {
+      "kind": "sfx",
+      "name": "cowbell-sharp-hit",
+      "shot": "S005",
+      "at_s": 14.88,
+      "gain_db": -10,
+      "note": "锣声再响"
+    },
+    {
+      "kind": "sfx",
+      "name": "drum-joke-accent",
+      "shot": "S005",
+      "at_s": 14.98,
+      "gain_db": -14,
+      "note": "惊跳重音"
+    },
+    {
+      "kind": "sfx",
+      "name": "boing-hit-sound",
+      "shot": "S006",
+      "at_s": 17.98,
+      "gain_db": -8,
+      "note": "弹簧踏板"
+    },
+    {
+      "kind": "sfx",
+      "name": "metallic-boing-hit",
+      "shot": "S006",
+      "at_s": 18.68,
+      "gain_db": -13,
+      "note": "弹起"
+    },
+    {
+      "kind": "sfx",
+      "name": "cartoon-kitty-begging-meow",
+      "shot": "S006",
+      "at_s": 18.28,
+      "gain_db": -16,
+      "note": "胖橘惊叫"
+    },
+    {
+      "kind": "sfx",
+      "name": "boing-hit-sound",
+      "shot": "S007",
+      "at_s": 21.98,
+      "gain_db": -10,
+      "note": "第一次弹"
+    },
+    {
+      "kind": "sfx",
+      "name": "boing-hit-sound",
+      "shot": "S007",
+      "at_s": 22.58,
+      "gain_db": -11,
+      "note": "第二次弹"
+    },
+    {
+      "kind": "sfx",
+      "name": "boing-hit-sound",
+      "shot": "S007",
+      "at_s": 23.18,
+      "gain_db": -12,
+      "note": "第三次弹"
+    },
+    {
+      "kind": "sfx",
+      "name": "drum-joke-accent",
+      "shot": "S007",
+      "at_s": 22.28,
+      "gain_db": -15,
+      "note": "鼓点节奏"
+    },
+    {
+      "kind": "sfx",
+      "name": "kids-cartoon-close-bells",
+      "shot": "S008",
+      "at_s": 24.28,
+      "gain_db": -11,
+      "note": "铃铛齐响"
+    },
+    {
+      "kind": "sfx",
+      "name": "cartoon-door-melodic-bell",
+      "shot": "S008",
+      "at_s": 24.68,
+      "gain_db": -13,
+      "note": "风车铃"
+    },
+    {
+      "kind": "sfx",
+      "name": "cartoon-door-melodic-bell",
+      "shot": "S009",
+      "at_s": 27.98,
+      "gain_db": -12,
+      "note": "铃铛连响"
+    },
+    {
+      "kind": "sfx",
+      "name": "cinematic-whoosh-fast-transition",
+      "shot": "S009",
+      "at_s": 28.38,
+      "gain_db": -13,
+      "note": "风车破风"
+    },
+    {
+      "kind": "sfx",
+      "name": "forest-birds-singing",
+      "shot": "S009",
+      "at_s": 29.18,
+      "gain_db": -20,
+      "note": "夜空鸟鸣"
+    },
+    {
+      "kind": "sfx",
+      "name": "paper-crinkle",
+      "shot": "S010",
+      "at_s": 32.08,
+      "gain_db": -12,
+      "note": "彩带收紧"
+    },
+    {
+      "kind": "sfx",
+      "name": "cartoon-kitty-begging-meow",
+      "shot": "S010",
+      "at_s": 32.98,
+      "gain_db": -17,
+      "note": "翠翠抗议"
+    },
+    {
+      "kind": "sfx",
+      "name": "cinematic-whoosh-fast-transition",
+      "shot": "S011",
+      "at_s": 34.98,
+      "gain_db": -15,
+      "note": "滑落"
+    },
+    {
+      "kind": "sfx",
+      "name": "drum-joke-accent",
+      "shot": "S011",
+      "at_s": 35.58,
+      "gain_db": -14,
+      "note": "落地的俏皮音"
+    },
+    {
+      "kind": "sfx",
+      "name": "paper-quick-movement",
+      "shot": "S012",
+      "at_s": 37.98,
+      "gain_db": -12,
+      "note": "布幔掀开"
+    },
+    {
+      "kind": "sfx",
+      "name": "short-bass-hit",
+      "shot": "S012",
+      "at_s": 38.78,
+      "gain_db": -14,
+      "note": "机关启动"
+    },
+    {
+      "kind": "sfx",
+      "name": "cowbell-sharp-hit",
+      "shot": "S013",
+      "at_s": 41.88,
+      "gain_db": -9,
+      "note": "锣声连敲"
+    },
+    {
+      "kind": "sfx",
+      "name": "drum-and-percussion",
+      "shot": "S013",
+      "at_s": 42.28,
+      "gain_db": -12,
+      "note": "锣鼓点"
+    },
+    {
+      "kind": "sfx",
+      "name": "silly-pop-cluster",
+      "shot": "S013",
+      "at_s": 42.78,
+      "gain_db": -13,
+      "note": "泡泡喷出"
+    },
+    {
+      "kind": "sfx",
+      "name": "audience-light-applause",
+      "shot": "S013",
+      "at_s": 43.18,
+      "gain_db": -17,
+      "note": "像有观众的掌声"
+    },
+    {
+      "kind": "sfx",
+      "name": "paper-crinkle",
+      "shot": "S014",
+      "at_s": 45.98,
+      "gain_db": -12,
+      "note": "彩带拖地"
+    },
+    {
+      "kind": "sfx",
+      "name": "cinematic-whoosh-fast-transition",
+      "shot": "S014",
+      "at_s": 46.48,
+      "gain_db": -13,
+      "note": "滑行破风"
+    },
+    {
+      "kind": "sfx",
+      "name": "paper-quick-movement",
+      "shot": "S015",
+      "at_s": 50.08,
+      "gain_db": -13,
+      "note": "彩带上扬"
+    },
+    {
+      "kind": "sfx",
+      "name": "cartoon-kitty-begging-meow",
+      "shot": "S015",
+      "at_s": 50.58,
+      "gain_db": -16,
+      "note": "翠翠扑腾"
+    },
+    {
+      "kind": "sfx",
+      "name": "drum-deep-impact",
+      "shot": "S016",
+      "at_s": 53.88,
+      "gain_db": -13,
+      "note": "锣声戛然而止"
+    },
+    {
+      "kind": "sfx",
+      "name": "people-in-fair-ambience-and-laughter",
+      "shot": "S016",
+      "at_s": 54.98,
+      "gain_db": -26,
+      "note": "底噪收"
+    },
+    {
+      "kind": "sfx",
+      "name": "papers-blowing-in-the-windstorm",
+      "shot": "S017",
+      "at_s": 57.98,
+      "gain_db": -13,
+      "note": "纸屑飘落"
+    },
+    {
+      "kind": "sfx",
+      "name": "cartoon-kitty-begging-meow",
+      "shot": "S017",
+      "at_s": 58.98,
+      "gain_db": -17,
+      "note": "狼狈的喘息"
+    },
+    {
+      "kind": "sfx",
+      "name": "paper-crinkle",
+      "shot": "S018",
+      "at_s": 62.18,
+      "gain_db": -15,
+      "note": "摘纸屑"
+    },
+    {
+      "kind": "sfx",
+      "name": "sweet-kitty-meow",
+      "shot": "S018",
+      "at_s": 63.18,
+      "gain_db": -17,
+      "note": "胖橘轻哼"
+    },
+    {
+      "kind": "sfx",
+      "name": "relaxing-bell-chime",
+      "shot": "S019",
+      "at_s": 65.98,
+      "gain_db": -15,
+      "note": "新灯亮起"
+    },
+    {
+      "kind": "sfx",
+      "name": "happy-bells-notification",
+      "shot": "S019",
+      "at_s": 66.58,
+      "gain_db": -17,
+      "note": "灯排延伸"
+    },
+    {
+      "kind": "sfx",
+      "name": "cinematic-whoosh-fast-transition",
+      "shot": "S020",
+      "at_s": 67.98,
+      "gain_db": -16,
+      "note": "走向夜色"
+    },
+    {
+      "kind": "sfx",
+      "name": "night-forest-with-insects",
+      "shot": "S020",
+      "at_s": 68.38,
+      "gain_db": -22,
+      "note": "夜虫渐远"
+    }
+  ]
+}
