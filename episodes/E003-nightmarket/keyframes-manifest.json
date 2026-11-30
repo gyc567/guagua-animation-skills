@@ -207,6 +207,7 @@
     ],
     "submitted_at": "2026-11-30T10:04:47",
     "image_path": "keyframes/S020.png",
-    "status": "generated"
+    "status": "generated",
+    "backend": "comfyui-local"
   }
 }

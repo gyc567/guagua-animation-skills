@@ -82,9 +82,25 @@ python3 tools/pipeline.py <集ID> --stage plan          # 预算预估（0 成�
 python3 tools/pipeline.py <集ID> --stage keys --confirm # 关键帧（付费，需确认）
 python3 tools/pipeline.py <集ID> --stage anim --confirm # 镜头动画（付费，需确认）
 python3 tools/pipeline.py <集ID> --stage sound|cut|verify|pack   # 混音/剪辑/验收/记账（0 成本）
+python3 tools/pipeline.py <集ID> --stage doctor        # 各后端体检
 ```
 
 阶段可断点续跑，付费前查余额并要求 `--confirm`，验收用三张量化表（逐镜 RMS、切点帧差、爆点突出度）。各集只留数据文件，逻辑集中在 `tools/lib/`，改一处全集生效。架构见 [docs/PIPELINE.md](docs/PIPELINE.md)。
+
+### 本地模型：默认不启用，需显式指定
+
+本地能力（ComfyUI 生图/生视频、ollama 视觉预筛）与云端能力**完全隔离**，默认链路一次都不会碰：
+
+```bash
+python3 tools/pipeline.py <集ID> --stage keys --provider local   # 本地 ComfyUI 出图，0 积分
+python3 tools/pipeline.py <集ID> --stage anim --provider local   # 本地 Wan 2.2 出视频，0 积分
+python3 tools/pipeline.py <集ID> --stage review --provider local # 本地视觉模型预筛（本地阶段，需显式授权）
+```
+
+- `--provider` 默认 `cloud`（小云雀，按积分）；只有显式写 `--provider local` 才走本地
+- 本地后端不可用时**直接报错退出，不静默回退云端**
+- `review` 阶段用本地视觉模型，**不在默认阶段链里**，必须显式 `--stage review --provider local`
+- 目录分层：`tools/lib/` 共享核心（云端与本地都用）、`tools/local/` 本地专用（懒加载，本地依赖缺失不会影响云端路径）
 
 ## 依赖与实际交付
 

@@ -1,5 +1,8 @@
 {
-  "mode": "dynamic-comic（无镜头动画，全部关键帧 + Ken Burns + 叠化）",
+  "cast_consistency": {
+    "pass": true,
+    "issues": []
+  },
   "audio_coverage": {
     "pass": true,
     "weak": [],
@@ -144,6 +147,5 @@
     },
     "issues": [],
     "pass": true
-  },
-  "credit_spent": 0
+  }
 }

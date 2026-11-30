@@ -1,0 +1,78 @@
+{
+  "model": "lukey03/qwen3.5-9b-abliterated-vision:latest",
+  "shots": [
+    {
+      "shot_id": "S001",
+      "image": "keyframes/S001.png",
+      "ok": true,
+      "rows": [
+        {
+          "id": "cat_posture",
+          "answer": "四脚",
+          "ok": true,
+          "reason": "期望含'四脚'，回答'四脚'"
+        },
+        {
+          "id": "cat_count",
+          "answer": "1",
+          "ok": true,
+          "reason": "期望 1，实际 1"
+        },
+        {
+          "id": "cat_color",
+          "answer": "橘色",
+          "ok": true,
+          "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+        },
+        {
+          "id": "parrot_count",
+          "answer": "1",
+          "ok": true,
+          "reason": "期望 1，实际 1"
+        },
+        {
+          "id": "parrot_wings",
+          "answer": "羽毛",
+          "ok": true,
+          "reason": "期望含'羽毛'，回答'羽毛'"
+        },
+        {
+          "id": "parrot_color",
+          "answer": "灰色",
+          "ok": true,
+          "reason": "期望含任一['灰']，回答'灰色'"
+        }
+      ],
+      "seconds": 12.4
+    },
+    {
+      "shot_id": "S014",
+      "image": "keyframes/S014.png",
+      "ok": true,
+      "rows": [
+        {
+          "id": "cat_posture",
+          "answer": "四脚",
+          "ok": true,
+          "reason": "期望含'四脚'，回答'四脚'"
+        },
+        {
+          "id": "cat_count",
+          "answer": "1",
+          "ok": true,
+          "reason": "期望 1，实际 1"
+        },
+        {
+          "id": "cat_color",
+          "answer": "橘色",
+          "ok": true,
+          "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+        }
+      ],
+      "seconds": 4.9
+    }
+  ],
+  "suspect": [],
+  "pass": true,
+  "policy": "预筛：只标可疑，最终由人工裁决"
+}

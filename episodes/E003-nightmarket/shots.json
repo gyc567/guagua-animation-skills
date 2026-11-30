@@ -95,9 +95,7 @@
       "shot_id": "S003",
       "start_s": 9.0,
       "duration_s": 3,
-      "cast": [
-        "B"
-      ],
+      "cast": [],
       "scene": "夜市空摊位",
       "shot_type": "道具特写",
       "composition": "L3",
@@ -227,8 +225,7 @@
       "start_s": 18.0,
       "duration_s": 4,
       "cast": [
-        "A",
-        "B"
+        "A"
       ],
       "scene": "木台",
       "shot_type": "主角中景",
@@ -271,8 +268,7 @@
       "start_s": 22.0,
       "duration_s": 2,
       "cast": [
-        "A",
-        "B"
+        "A"
       ],
       "scene": "木台",
       "shot_type": "全身中景",
@@ -315,7 +311,6 @@
       "start_s": 24.0,
       "duration_s": 4,
       "cast": [
-        "A",
         "B"
       ],
       "scene": "风车灯架",
@@ -359,7 +354,6 @@
       "start_s": 28.0,
       "duration_s": 4,
       "cast": [
-        "A",
         "B"
       ],
       "scene": "风车灯架",
@@ -403,7 +397,6 @@
       "start_s": 32.0,
       "duration_s": 3,
       "cast": [
-        "A",
         "B"
       ],
       "scene": "立柱旁",
@@ -447,7 +440,6 @@
       "start_s": 35.0,
       "duration_s": 3,
       "cast": [
-        "A",
         "B"
       ],
       "scene": "木台中央",
@@ -579,8 +571,7 @@
       "start_s": 46.0,
       "duration_s": 4,
       "cast": [
-        "A",
-        "B"
+        "A"
       ],
       "scene": "木台",
       "shot_type": "跟拍中景",
@@ -623,7 +614,6 @@
       "start_s": 50.0,
       "duration_s": 4,
       "cast": [
-        "A",
         "B"
       ],
       "scene": "木台上空",
@@ -799,8 +789,7 @@
       "start_s": 66.0,
       "duration_s": 2,
       "cast": [
-        "A",
-        "B"
+        "A"
       ],
       "scene": "山脊另一侧",
       "shot_type": "远景",

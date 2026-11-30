@@ -10,84 +10,202 @@
   },
   "shots": {
     "S001": {
-      "refs": ["cat", "parrot"],
-      "body": "Animation keyframe, shot S001. The {CAT} and the {PARROT} walk up a forested ridge at dusk, a distant warm glow of lanterns growing ahead of them; the cat relaxes and looks up, the parrot suddenly stops in mid-air and stares forward. Wide shot, they are small against the dark forest silhouette, first lanterns glowing in the distance."
+      "refs": [
+        "cat",
+        "parrot"
+      ],
+      "body": "Animation keyframe, shot S001. The {CAT} and the {PARROT} walk up a forested ridge at dusk, a distant warm glow of lanterns growing ahead of them; the cat relaxes and looks up, the parrot suddenly stops in mid-air and stares forward. Wide shot, they are small against the dark forest silhouette, first lanterns glowing in the distance.",
+      "subjects": [
+        "cat",
+        "parrot"
+      ]
     },
     "S002": {
-      "refs": ["cat", "parrot"],
-      "body": "Animation keyframe, shot S002. Two rows of paper lanterns strung between poles light up one by one, revealing a row of empty market stalls draped with cloth, no vendors and no customers, just a wobbly empty wooden stage in the middle. The {CAT} and the {PARROT} stand small at the edge of frame looking in, wide establishing shot of the night market."
+      "refs": [
+        "cat",
+        "parrot"
+      ],
+      "body": "Animation keyframe, shot S002. Two rows of paper lanterns strung between poles light up one by one, revealing a row of empty market stalls draped with cloth, no vendors and no customers, just a wobbly empty wooden stage in the middle. The {CAT} and the {PARROT} stand small at the edge of frame looking in, wide establishing shot of the night market.",
+      "subjects": [
+        "cat",
+        "parrot"
+      ]
     },
     "S003": {
-      "refs": ["cat"],
-      "body": "Animation keyframe, shot S003. Close-up of an old bronze gong hanging from a wooden frame, ringing by itself with no one near it, the bronze surface faintly vibrating, dust motes floating in the lantern light. Object close-up, no characters in frame."
+      "refs": [
+        "cat"
+      ],
+      "body": "Animation keyframe, shot S003. Close-up of an old bronze gong hanging from a wooden frame, ringing by itself with no one near it, the bronze surface faintly vibrating, dust motes floating in the lantern light. Object close-up, no characters in frame.",
+      "subjects": []
     },
     "S004": {
-      "refs": ["cat", "parrot"],
-      "body": "Animation keyframe, shot S004. The {CAT} and the {PARROT} edge cautiously toward an empty cloth-draped stall, the cat tests the creaking wooden boards with one front paw, the parrot watches from behind his shoulder. Medium two-shot, lantern light from the left, long shadows on the planks."
+      "refs": [
+        "cat",
+        "parrot"
+      ],
+      "body": "Animation keyframe, shot S004. The {CAT} and the {PARROT} edge cautiously toward an empty cloth-draped stall, the cat tests the creaking wooden boards with one front paw, the parrot watches from behind his shoulder. Medium two-shot, lantern light from the left, long shadows on the planks.",
+      "subjects": [
+        "cat",
+        "parrot"
+      ]
     },
     "S005": {
-      "refs": ["cat", "parrot"],
-      "body": "Animation keyframe, shot S005. The gong sounds again and both characters jump in fright: the {CAT} springs backwards with ears flattened and fur bristled, the {PARROT} flares his crown feather tuft. Medium shot, empty stalls behind them, tense comedic pose."
+      "refs": [
+        "cat",
+        "parrot"
+      ],
+      "body": "Animation keyframe, shot S005. The gong sounds again and both characters jump in fright: the {CAT} springs backwards with ears flattened and fur bristled, the {PARROT} flares his crown feather tuft. Medium shot, empty stalls behind them, tense comedic pose.",
+      "subjects": [
+        "cat",
+        "parrot"
+      ]
     },
     "S006": {
-      "refs": ["cat"],
-      "body": "Animation keyframe, shot S006. The {CAT} lands back on a hidden old springboard in the planks and it fires him up into the air, body stretched horizontal belly-down with all four legs tucked, ears flattened, eyes wide with surprise, the springboard visibly compressed below him. Low medium shot on the wooden stage, lantern light from above."
+      "refs": [
+        "cat"
+      ],
+      "body": "Animation keyframe, shot S006. The {CAT} lands back on a hidden old springboard in the planks and it fires him up into the air, body stretched horizontal belly-down with all four legs tucked, ears flattened, eyes wide with surprise, the springboard visibly compressed below him. Low medium shot on the wooden stage, lantern light from above.",
+      "subjects": [
+        "cat"
+      ]
     },
     "S007": {
-      "refs": ["cat"],
-      "body": "Animation keyframe, shot S007. The {CAT} is bounced three times in the air by the springboard, landing on the beat, his front paws flailing for balance, comically frozen mid-dance pose with all four legs off the ground. Full body shot, paper confetti in the air, warm lantern glow, exaggerated cartoon dance moment."
+      "refs": [
+        "cat"
+      ],
+      "body": "Animation keyframe, shot S007. The {CAT} is bounced three times in the air by the springboard, landing on the beat, his front paws flailing for balance, comically frozen mid-dance pose with all four legs off the ground. Full body shot, paper confetti in the air, warm lantern glow, exaggerated cartoon dance moment.",
+      "subjects": [
+        "cat"
+      ]
     },
     "S008": {
-      "refs": ["parrot"],
-      "body": "Animation keyframe, shot S008. The {PARROT} takes off to escape but his wingbeats set a row of small spinning pinwheels with little bells hanging from a crossbeam into motion, the bells ringing and the pinwheels starting to turn, the parrot startled mid-flap. Side medium shot, lanterns strung above, bells and pinwheels in the foreground."
+      "refs": [
+        "parrot"
+      ],
+      "body": "Animation keyframe, shot S008. The {PARROT} takes off to escape but his wingbeats set a row of small spinning pinwheels with little bells hanging from a crossbeam into motion, the bells ringing and the pinwheels starting to turn, the parrot startled mid-flap. Side medium shot, lanterns strung above, bells and pinwheels in the foreground.",
+      "subjects": [
+        "parrot"
+      ]
     },
     "S009": {
-      "refs": ["parrot"],
-      "body": "Animation keyframe, shot S009. The spinning pinwheels now whirl fast and chase the {PARROT} as he loops around a lantern pole, a trail of colour ribbons hanging down from the top of the pole, motion blur on the pinwheels, the parrot banking around the pole. Dynamic tracking shot, warm lanterns streaking past."
+      "refs": [
+        "parrot"
+      ],
+      "body": "Animation keyframe, shot S009. The spinning pinwheels now whirl fast and chase the {PARROT} as he loops around a lantern pole, a trail of colour ribbons hanging down from the top of the pole, motion blur on the pinwheels, the parrot banking around the pole. Dynamic tracking shot, warm lanterns streaking past.",
+      "subjects": [
+        "parrot"
+      ]
     },
     "S010": {
-      "refs": ["parrot"],
-      "body": "Animation keyframe, shot S010. Close-up of glossy colour ribbon tangling around the {PARROT}'s wings, the ribbon winding tighter as he flutters, one red tail feather visible, dark feathers fluffed in alarm. Tight close-up on the wings."
+      "refs": [
+        "parrot"
+      ],
+      "body": "Animation keyframe, shot S010. Close-up of glossy colour ribbon tangling around the {PARROT}'s wings, the ribbon winding tighter as he flutters, one red tail feather visible, dark feathers fluffed in alarm. Tight close-up on the wings.",
+      "subjects": [
+        "parrot"
+      ]
     },
     "S011": {
-      "refs": ["parrot"],
-      "body": "Animation keyframe, shot S011. The {PARROT} slides down the pole and lands lightly in the centre of the wooden stage, colour ribbons stuck all over his feathers, immediately straightening up and puffing his chest as if nothing happened, very proud and very composed. Full body shot, stage floor with scattered confetti."
+      "refs": [
+        "parrot"
+      ],
+      "body": "Animation keyframe, shot S011. The {PARROT} slides down the pole and lands lightly in the centre of the wooden stage, colour ribbons stuck all over his feathers, immediately straightening up and puffing his chest as if nothing happened, very proud and very composed. Full body shot, stage floor with scattered confetti.",
+      "subjects": [
+        "parrot"
+      ]
     },
     "S012": {
-      "refs": ["cat", "parrot"],
-      "body": "Animation keyframe, shot S012. A stall's cloth cover is blown up by the wind, revealing a row of working contraptions: a hand-cranked confetti machine, a bubble machine and a line of rotating lanterns, all starting up by themselves. The {CAT} and the {PARROT} stand in front of the revealed machines, wide shot of the stall interior."
+      "refs": [
+        "cat",
+        "parrot"
+      ],
+      "body": "Animation keyframe, shot S012. A stall's cloth cover is blown up by the wind, revealing a row of working contraptions: a hand-cranked confetti machine, a bubble machine and a line of rotating lanterns, all starting up by themselves. The {CAT} and the {PARROT} stand in front of the revealed machines, wide shot of the stall interior.",
+      "subjects": [
+        "cat",
+        "parrot"
+      ]
     },
     "S013": {
-      "refs": ["cat", "parrot"],
-      "body": "Animation keyframe, shot S013. The contraptions declare a performance: the bronze gong is struck repeatedly, coloured paper confetti and soap bubbles burst into the air, every lantern swivels to point at the stage centre. The {CAT} and the {PARROT} stand in the middle of the stage looking around in alarm, wide two-shot full of flying confetti."
+      "refs": [
+        "cat",
+        "parrot"
+      ],
+      "body": "Animation keyframe, shot S013. The contraptions declare a performance: the bronze gong is struck repeatedly, coloured paper confetti and soap bubbles burst into the air, every lantern swivels to point at the stage centre. The {CAT} and the {PARROT} stand in the middle of the stage looking around in alarm, wide two-shot full of flying confetti.",
+      "subjects": [
+        "cat",
+        "parrot"
+      ]
     },
     "S014": {
-      "refs": ["cat"],
-      "body": "Animation keyframe, shot S014. A streamer of ribbon is tangled around the {CAT}'s hind legs and he slides in a fast circle around the wooden stage, body leaning into the spin, all four legs tucked and paws balancing, expression of total bewilderment. Medium shot, motion blur on the wooden boards, confetti swirling around him."
+      "refs": [
+        "cat"
+      ],
+      "body": "Animation keyframe, shot S014. A streamer of ribbon is tangled around the {CAT}'s hind legs and he slides in a fast circle around the wooden stage, body leaning into the spin, all four legs tucked and paws balancing, expression of total bewilderment. Medium shot, motion blur on the wooden boards, confetti swirling around him.",
+      "subjects": [
+        "cat"
+      ]
     },
     "S015": {
-      "refs": ["parrot"],
-      "body": "Animation keyframe, shot S015. The {PARROT} is hoisted into the air by a ribbon snagged on his wing, flapping and spinning in place above the stage, small bits of confetti landing on his feathers, low angle looking up at him against the night sky and lanterns. Low angle medium shot, warm lantern glow below."
+      "refs": [
+        "parrot"
+      ],
+      "body": "Animation keyframe, shot S015. The {PARROT} is hoisted into the air by a ribbon snagged on his wing, flapping and spinning in place above the stage, small bits of confetti landing on his feathers, low angle looking up at him against the night sky and lanterns. Low angle medium shot, warm lantern glow below.",
+      "subjects": [
+        "parrot"
+      ]
     },
     "S016": {
-      "refs": ["cat", "parrot"],
-      "body": "Animation keyframe, shot S016. The show stops: the gong falls silent and the lanterns go out one by one, the {CAT} slides to a stop on the boards while the {PARROT} drops down from above, both caught in the last glow of a single lantern. Medium two-shot, the stage going dark behind them."
+      "refs": [
+        "cat",
+        "parrot"
+      ],
+      "body": "Animation keyframe, shot S016. The show stops: the gong falls silent and the lanterns go out one by one, the {CAT} slides to a stop on the boards while the {PARROT} drops down from above, both caught in the last glow of a single lantern. Medium two-shot, the stage going dark behind them.",
+      "subjects": [
+        "cat",
+        "parrot"
+      ]
     },
     "S017": {
-      "refs": ["cat", "parrot"],
-      "body": "Animation keyframe, shot S017. Wide shot of the dark empty stage, coloured paper confetti still drifting slowly down through the air, the two of them sprawled comically on the boards, the {CAT} with a small paper lantern balanced on his head, the {PARROT} covered in ribbons. Quiet wide shot, mostly darkness with one warm lantern."
+      "refs": [
+        "cat",
+        "parrot"
+      ],
+      "body": "Animation keyframe, shot S017. Wide shot of the dark empty stage, coloured paper confetti still drifting slowly down through the air, the two of them sprawled comically on the boards, the {CAT} with a small paper lantern balanced on his head, the {PARROT} covered in ribbons. Quiet wide shot, mostly darkness with one warm lantern.",
+      "subjects": [
+        "cat",
+        "parrot"
+      ]
     },
     "S018": {
-      "refs": ["cat", "parrot"],
-      "body": "Animation keyframe, shot S018. In the dark, close two-shot: the {CAT} reaches up with one front paw and gently plucks a piece of confetti from the {PARROT}'s feathers, and the parrot leans into the paw with eyes half closed. Intimate close-up, only a faint warm glow, soft shadows."
+      "refs": [
+        "cat",
+        "parrot"
+      ],
+      "body": "Animation keyframe, shot S018. In the dark, close two-shot: the {CAT} reaches up with one front paw and gently plucks a piece of confetti from the {PARROT}'s feathers, and the parrot leans into the paw with eyes half closed. Intimate close-up, only a faint warm glow, soft shadows.",
+      "subjects": [
+        "cat",
+        "parrot"
+      ]
     },
     "S019": {
-      "refs": ["cat"],
-      "body": "Animation keyframe, shot S019. Far away on the opposite ridge, a new long row of lanterns lights up one by one, much longer than the first row, stretching across the whole skyline. Wide landscape shot, the tiny silhouette of the {CAT} at the bottom edge. Blue night, warm dots of lantern light."
+      "refs": [
+        "cat"
+      ],
+      "body": "Animation keyframe, shot S019. Far away on the opposite ridge, a new long row of lanterns lights up one by one, much longer than the first row, stretching across the whole skyline. Wide landscape shot, the tiny silhouette of the {CAT} at the bottom edge. Blue night, warm dots of lantern light.",
+      "subjects": [
+        "cat"
+      ]
     },
     "S020": {
-      "refs": ["cat", "parrot"],
-      "body": "Animation keyframe, shot S020. Seen from behind, the {CAT} and the {PARROT} walk side by side down a moonlit forest path toward the distant new lanterns, the cat carrying a small bundle of collected confetti in his mouth. Wide back shot, moonlit path, warm glow ahead, quiet hopeful mood."
+      "refs": [
+        "cat",
+        "parrot"
+      ],
+      "body": "Animation keyframe, shot S020. Seen from behind, the {CAT} and the {PARROT} walk side by side down a moonlit forest path toward the distant new lanterns, the cat carrying a small bundle of collected confetti in his mouth. Wide back shot, moonlit path, warm glow ahead, quiet hopeful mood.",
+      "subjects": [
+        "cat",
+        "parrot"
+      ]
     }
   }
 }

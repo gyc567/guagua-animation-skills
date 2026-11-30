@@ -167,6 +167,30 @@
       ],
       "total": 3.0,
       "unit": "积分"
+    },
+    {
+      "stage": "keyframes",
+      "at": "2026-11-30T21:21:20",
+      "items": [
+        {
+          "shot": "S020",
+          "cost": 0
+        }
+      ],
+      "total": 0.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "clips",
+      "at": "2026-11-30T21:28:04",
+      "items": [
+        {
+          "shot": "S020",
+          "cost": 0
+        }
+      ],
+      "total": 0.0,
+      "unit": "积分"
     }
   ],
   "grand_total": 42.0
