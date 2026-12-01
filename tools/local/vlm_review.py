@@ -26,6 +26,9 @@ CHECKS = {
         {"id": "cat_count", "q": "画面里有几只猫？只回答一个数字。", "expect": 1, "kind": "int"},
         {"id": "cat_color", "q": "图中的猫的毛色是什么？只回答颜色，例如'橘色'或'灰色'。",
          "expect_any": ["橘色", "橙"], "kind": "kw_any"},
+        # 实战抓到过：扩散模型给猫加橙色翅膀状结构，"no extra limbs" 不足以阻止
+        {"id": "cat_extra_limbs", "q": "图中的猫身上有多余的翅膀、羽翼或多余的四肢吗？只回答'没有'或'有多余'。",
+         "expect": "没有", "kind": "kw"},
     ],
     "parrot": [
         {"id": "parrot_count", "q": "画面里有几只鹦鹉？只回答一个数字。", "expect": 1, "kind": "int"},
@@ -40,8 +43,9 @@ CHECKS = {
 }
 
 
-def ask(image_path, question, model=MODEL, timeout=240):
+def ask(image_path, question, model=None, timeout=240):
     """问一句，返回模型原始回答。"""
+    model = model or MODEL   # 显式传 None 不能覆盖默认模型，否则 ollama 报 404
     with open(image_path, "rb") as f:
         b64 = base64.b64encode(f.read()).decode()
     payload = {"model": model, "prompt": question, "images": [b64], "stream": False,

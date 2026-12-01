@@ -1,0 +1,622 @@
+{
+  "clips": [
+    {
+      "shot_id": "S001",
+      "ok": false,
+      "frames": [
+        {
+          "frame": "f0.png",
+          "rows": [
+            {
+              "id": "cat_posture",
+              "answer": "四脚",
+              "ok": true,
+              "reason": "期望含'四脚'，回答'四脚'"
+            },
+            {
+              "id": "cat_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "cat_color",
+              "answer": "橘色",
+              "ok": true,
+              "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+            },
+            {
+              "id": "cat_extra_limbs",
+              "answer": "没有",
+              "ok": true,
+              "reason": "期望含'没有'，回答'没有'"
+            },
+            {
+              "id": "parrot_count",
+              "answer": "0",
+              "ok": false,
+              "reason": "期望 1，实际 0"
+            },
+            {
+              "id": "parrot_wings",
+              "answer": "羽毛",
+              "ok": true,
+              "reason": "期望含'羽毛'，回答'羽毛'"
+            },
+            {
+              "id": "parrot_color",
+              "answer": "黑色和红色",
+              "ok": false,
+              "reason": "期望含任一['灰']，回答'黑色和红色'"
+            }
+          ]
+        },
+        {
+          "frame": "f1.png",
+          "rows": [
+            {
+              "id": "cat_posture",
+              "answer": "四脚",
+              "ok": true,
+              "reason": "期望含'四脚'，回答'四脚'"
+            },
+            {
+              "id": "cat_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "cat_color",
+              "answer": "橘色",
+              "ok": true,
+              "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+            },
+            {
+              "id": "cat_extra_limbs",
+              "answer": "没有",
+              "ok": true,
+              "reason": "期望含'没有'，回答'没有'"
+            },
+            {
+              "id": "parrot_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "parrot_wings",
+              "answer": "羽毛",
+              "ok": true,
+              "reason": "期望含'羽毛'，回答'羽毛'"
+            },
+            {
+              "id": "parrot_color",
+              "answer": "灰、白、红",
+              "ok": true,
+              "reason": "期望含任一['灰']，回答'灰、白、红'"
+            }
+          ]
+        },
+        {
+          "frame": "f2.png",
+          "rows": [
+            {
+              "id": "cat_posture",
+              "answer": "四脚",
+              "ok": true,
+              "reason": "期望含'四脚'，回答'四脚'"
+            },
+            {
+              "id": "cat_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "cat_color",
+              "answer": "橘色",
+              "ok": true,
+              "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+            },
+            {
+              "id": "cat_extra_limbs",
+              "answer": "没有",
+              "ok": true,
+              "reason": "期望含'没有'，回答'没有'"
+            },
+            {
+              "id": "parrot_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "parrot_wings",
+              "answer": "羽毛",
+              "ok": true,
+              "reason": "期望含'羽毛'，回答'羽毛'"
+            },
+            {
+              "id": "parrot_color",
+              "answer": "灰色、白色和红色",
+              "ok": true,
+              "reason": "期望含任一['灰']，回答'灰色、白色和红色'"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        [
+          "f0.png",
+          "parrot_count",
+          "0"
+        ],
+        [
+          "f0.png",
+          "parrot_color",
+          "黑色和红色"
+        ]
+      ]
+    },
+    {
+      "shot_id": "S002",
+      "ok": false,
+      "frames": [
+        {
+          "frame": "f0.png",
+          "rows": [
+            {
+              "id": "cat_posture",
+              "answer": "四脚",
+              "ok": true,
+              "reason": "期望含'四脚'，回答'四脚'"
+            },
+            {
+              "id": "cat_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "cat_color",
+              "answer": "橘色",
+              "ok": true,
+              "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+            },
+            {
+              "id": "cat_extra_limbs",
+              "answer": "没有",
+              "ok": true,
+              "reason": "期望含'没有'，回答'没有'"
+            },
+            {
+              "id": "parrot_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "parrot_wings",
+              "answer": "羽毛",
+              "ok": true,
+              "reason": "期望含'羽毛'，回答'羽毛'"
+            },
+            {
+              "id": "parrot_color",
+              "answer": "白色、灰色、红色",
+              "ok": true,
+              "reason": "期望含任一['灰']，回答'白色、灰色、红色'"
+            }
+          ]
+        },
+        {
+          "frame": "f1.png",
+          "rows": [
+            {
+              "id": "cat_posture",
+              "answer": "四脚",
+              "ok": true,
+              "reason": "期望含'四脚'，回答'四脚'"
+            },
+            {
+              "id": "cat_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "cat_color",
+              "answer": "橘色",
+              "ok": true,
+              "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+            },
+            {
+              "id": "cat_extra_limbs",
+              "answer": "没有",
+              "ok": true,
+              "reason": "期望含'没有'，回答'没有'"
+            },
+            {
+              "id": "parrot_count",
+              "answer": "0",
+              "ok": false,
+              "reason": "期望 1，实际 0"
+            },
+            {
+              "id": "parrot_wings",
+              "answer": "羽毛",
+              "ok": true,
+              "reason": "期望含'羽毛'，回答'羽毛'"
+            },
+            {
+              "id": "parrot_color",
+              "answer": "灰色",
+              "ok": true,
+              "reason": "期望含任一['灰']，回答'灰色'"
+            }
+          ]
+        },
+        {
+          "frame": "f2.png",
+          "rows": [
+            {
+              "id": "cat_posture",
+              "answer": "四脚",
+              "ok": true,
+              "reason": "期望含'四脚'，回答'四脚'"
+            },
+            {
+              "id": "cat_count",
+              "answer": "2",
+              "ok": false,
+              "reason": "期望 1，实际 2"
+            },
+            {
+              "id": "cat_color",
+              "answer": "橘色",
+              "ok": true,
+              "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+            },
+            {
+              "id": "cat_extra_limbs",
+              "answer": "没有",
+              "ok": true,
+              "reason": "期望含'没有'，回答'没有'"
+            },
+            {
+              "id": "parrot_count",
+              "answer": "0",
+              "ok": false,
+              "reason": "期望 1，实际 0"
+            },
+            {
+              "id": "parrot_wings",
+              "answer": "羽毛",
+              "ok": true,
+              "reason": "期望含'羽毛'，回答'羽毛'"
+            },
+            {
+              "id": "parrot_color",
+              "answer": "灰色",
+              "ok": true,
+              "reason": "期望含任一['灰']，回答'灰色'"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        [
+          "f1.png",
+          "parrot_count",
+          "0"
+        ],
+        [
+          "f2.png",
+          "cat_count",
+          "2"
+        ],
+        [
+          "f2.png",
+          "parrot_count",
+          "0"
+        ]
+      ]
+    },
+    {
+      "shot_id": "S006",
+      "ok": true,
+      "frames": [
+        {
+          "frame": "f0.png",
+          "rows": [
+            {
+              "id": "cat_posture",
+              "answer": "四脚",
+              "ok": true,
+              "reason": "期望含'四脚'，回答'四脚'"
+            },
+            {
+              "id": "cat_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "cat_color",
+              "answer": "橘色",
+              "ok": true,
+              "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+            },
+            {
+              "id": "cat_extra_limbs",
+              "answer": "没有",
+              "ok": true,
+              "reason": "期望含'没有'，回答'没有'"
+            }
+          ]
+        },
+        {
+          "frame": "f1.png",
+          "rows": [
+            {
+              "id": "cat_posture",
+              "answer": "四脚",
+              "ok": true,
+              "reason": "期望含'四脚'，回答'四脚'"
+            },
+            {
+              "id": "cat_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "cat_color",
+              "answer": "橘色",
+              "ok": true,
+              "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+            },
+            {
+              "id": "cat_extra_limbs",
+              "answer": "没有",
+              "ok": true,
+              "reason": "期望含'没有'，回答'没有'"
+            }
+          ]
+        },
+        {
+          "frame": "f2.png",
+          "rows": [
+            {
+              "id": "cat_posture",
+              "answer": "四脚",
+              "ok": true,
+              "reason": "期望含'四脚'，回答'四脚'"
+            },
+            {
+              "id": "cat_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "cat_color",
+              "answer": "橘色",
+              "ok": true,
+              "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+            },
+            {
+              "id": "cat_extra_limbs",
+              "answer": "没有",
+              "ok": true,
+              "reason": "期望含'没有'，回答'没有'"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "shot_id": "S007",
+      "ok": true,
+      "frames": [
+        {
+          "frame": "f0.png",
+          "rows": [
+            {
+              "id": "cat_posture",
+              "answer": "四脚",
+              "ok": true,
+              "reason": "期望含'四脚'，回答'四脚'"
+            },
+            {
+              "id": "cat_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "cat_color",
+              "answer": "橘色",
+              "ok": true,
+              "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+            },
+            {
+              "id": "cat_extra_limbs",
+              "answer": "没有",
+              "ok": true,
+              "reason": "期望含'没有'，回答'没有'"
+            }
+          ]
+        },
+        {
+          "frame": "f1.png",
+          "rows": [
+            {
+              "id": "cat_posture",
+              "answer": "四脚",
+              "ok": true,
+              "reason": "期望含'四脚'，回答'四脚'"
+            },
+            {
+              "id": "cat_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "cat_color",
+              "answer": "橘色",
+              "ok": true,
+              "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+            },
+            {
+              "id": "cat_extra_limbs",
+              "answer": "没有",
+              "ok": true,
+              "reason": "期望含'没有'，回答'没有'"
+            }
+          ]
+        },
+        {
+          "frame": "f2.png",
+          "rows": [
+            {
+              "id": "cat_posture",
+              "answer": "四脚",
+              "ok": true,
+              "reason": "期望含'四脚'，回答'四脚'"
+            },
+            {
+              "id": "cat_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "cat_color",
+              "answer": "橘色",
+              "ok": true,
+              "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+            },
+            {
+              "id": "cat_extra_limbs",
+              "answer": "没有",
+              "ok": true,
+              "reason": "期望含'没有'，回答'没有'"
+            }
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "shot_id": "S014",
+      "ok": false,
+      "frames": [
+        {
+          "frame": "f0.png",
+          "rows": [
+            {
+              "id": "cat_posture",
+              "answer": "四脚",
+              "ok": true,
+              "reason": "期望含'四脚'，回答'四脚'"
+            },
+            {
+              "id": "cat_count",
+              "answer": "2",
+              "ok": false,
+              "reason": "期望 1，实际 2"
+            },
+            {
+              "id": "cat_color",
+              "answer": "橘色",
+              "ok": true,
+              "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+            },
+            {
+              "id": "cat_extra_limbs",
+              "answer": "没有",
+              "ok": true,
+              "reason": "期望含'没有'，回答'没有'"
+            }
+          ]
+        },
+        {
+          "frame": "f1.png",
+          "rows": [
+            {
+              "id": "cat_posture",
+              "answer": "四脚",
+              "ok": true,
+              "reason": "期望含'四脚'，回答'四脚'"
+            },
+            {
+              "id": "cat_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "cat_color",
+              "answer": "橘色",
+              "ok": true,
+              "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+            },
+            {
+              "id": "cat_extra_limbs",
+              "answer": "没有",
+              "ok": true,
+              "reason": "期望含'没有'，回答'没有'"
+            }
+          ]
+        },
+        {
+          "frame": "f2.png",
+          "rows": [
+            {
+              "id": "cat_posture",
+              "answer": "四脚",
+              "ok": true,
+              "reason": "期望含'四脚'，回答'四脚'"
+            },
+            {
+              "id": "cat_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "cat_color",
+              "answer": "橘色",
+              "ok": true,
+              "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+            },
+            {
+              "id": "cat_extra_limbs",
+              "answer": "没有",
+              "ok": true,
+              "reason": "期望含'没有'，回答'没有'"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        [
+          "f0.png",
+          "cat_count",
+          "2"
+        ]
+      ]
+    }
+  ],
+  "suspect": [
+    "S001",
+    "S002",
+    "S014"
+  ],
+  "pass": false,
+  "policy": "逐帧预筛：任一帧命中即标可疑，最终由人工裁决"
+}

@@ -68,16 +68,28 @@ def pick_start(diffs, n_frames, need_frames, src_fps):
     return best / src_fps
 
 
-def normalize_video(src, dest, dur_s, need_frames):
+def normalize_video(src, dest, dur_s, need_frames, min_motion=3.0):
+    """规范化片段：统一帧率与尺寸。
+
+    低动作镜（本地蒸馏模型常见：画面几乎不动）会自动补一层缓慢推镜，
+    避免"像静帧"；动作足够的镜头保持原样。
+    """
     src_fps = probe_fps(src)
     diffs, n = motion_curve(src)
     need_src = int(need_frames / FPS * src_fps) + 6
     start = pick_start(diffs, n, need_src, src_fps)
+    motion = float(diffs.mean()) if diffs is not None and len(diffs) else 99.0
     vf = []
     if src_fps < FPS - 0.5:
         vf.append("minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir")
-    vf += [f"scale={W}:{H}:force_original_aspect_ratio=increase", f"crop={W}:{H}",
-           f"fps={FPS}", "format=yuv420p"]
+    vf += [f"scale={W}:{H}:force_original_aspect_ratio=increase", f"crop={W}:{H}"]
+    if motion < min_motion:
+        # 低动作：加缓慢推镜（zoompan），让画面"在动"
+        z = 1.0 + 0.05 * min(1.0, dur_s / max(1.0, dur_s))
+        vf.append(f"scale={int(W*1.08)}:{int(H*1.08)},"
+                  f"zoompan=z='min(zoom+0.00028,1.06)':x='iw/2-(iw/zoom/2)':"
+                  f"y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS}")
+    vf += [f"fps={FPS}", "format=yuv420p"]
     run(["ffmpeg", "-v", "error", "-y", "-ss", f"{start:.3f}", "-i", src, "-t", f"{dur_s:.3f}",
          "-vf", ",".join(vf), "-an", "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", dest])
 

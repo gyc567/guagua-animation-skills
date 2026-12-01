@@ -215,6 +215,54 @@
       ],
       "total": 0.0,
       "unit": "积分"
+    },
+    {
+      "stage": "clips",
+      "at": "2026-12-01T16:23:01",
+      "items": [
+        {
+          "shot": "S001",
+          "cost": 0
+        }
+      ],
+      "total": 0.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "clips",
+      "at": "2026-12-01T16:32:38",
+      "items": [
+        {
+          "shot": "S002",
+          "cost": 0
+        }
+      ],
+      "total": 0.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "clips",
+      "at": "2026-12-01T16:42:26",
+      "items": [
+        {
+          "shot": "S006",
+          "cost": 0
+        }
+      ],
+      "total": 0.0,
+      "unit": "积分"
+    },
+    {
+      "stage": "clips",
+      "at": "2026-12-01T16:51:44",
+      "items": [
+        {
+          "shot": "S007",
+          "cost": 0
+        }
+      ],
+      "total": 0.0,
+      "unit": "积分"
     }
   ],
   "grand_total": 42.0

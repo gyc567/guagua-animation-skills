@@ -8,5 +8,25 @@
     "backend": "comfyui-local",
     "status": "generated",
     "video_path": "clips/S014.mp4"
+  },
+  "S001": {
+    "backend": "comfyui-local",
+    "status": "generated",
+    "video_path": "clips/S001.mp4"
+  },
+  "S002": {
+    "backend": "comfyui-local",
+    "status": "generated",
+    "video_path": "clips/S002.mp4"
+  },
+  "S006": {
+    "backend": "comfyui-local",
+    "status": "generated",
+    "video_path": "clips/S006.mp4"
+  },
+  "S007": {
+    "backend": "comfyui-local",
+    "status": "generated",
+    "video_path": "clips/S007.mp4"
   }
 }

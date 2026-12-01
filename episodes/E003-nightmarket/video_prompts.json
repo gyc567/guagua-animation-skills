@@ -1,5 +1,5 @@
 {
-  "constraint": "Fixed camera, no cut, no morphing, no flicker, no extra limbs, no text. Preserve the exact character designs from the first frame. The cat stays a real quadrupedal cat on four legs, never upright, no human arms, no hands. The parrot has ONLY two bird feet and a beak, wings are flat feathered wings, NO hands, NO fingers, never holding anything with its wings. Warm 3D cartoon style, subtle natural motion.",
+  "constraint": "Fixed camera, no cut, no morphing, no flicker, no extra limbs, no text. Preserve the exact character designs from the first frame. The cat stays a real quadrupedal cat on four legs, never upright, no human arms, no hands. The parrot has ONLY two bird feet and a beak, wings are flat feathered wings, NO hands, NO fingers, never holding anything with its wings. Warm 3D cartoon style, subtle natural motion. The cat has NO wings, NO feathers, no bird parts of any kind.",
   "shots": {
     "S001": "The two walk slowly up the ridge toward the distant glow; the cat's tail sways as he walks, the parrot flaps up a little and then freezes in mid-air, feathers ruffling.",
     "S002": "The lanterns along the ropes light up one after another, warm glow spreading across the row of empty stalls; the two stand at the edge and look in.",
