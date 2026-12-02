@@ -18,6 +18,9 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from lib import board  # noqa: E402
 from local import vlm_review  # noqa: E402
 
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from evolve import ledger  # noqa: E402
+
 
 def extract_frames(clip, out_dir, count=3):
     os.makedirs(out_dir, exist_ok=True)
@@ -62,6 +65,20 @@ def screen_episode(episode_root, cast_map, clips_dir="clips", frames=3, model=No
         rows_all.append({"shot_id": sid, "ok": ok, "frames": frame_rows, "issues": bad})
         log(f"[clipqc] {sid} {'✅' if ok else '⚠️ ' + str(bad)}")
     suspect = [r["shot_id"] for r in rows_all if not r["ok"]]
+    # 闭环：质检失败自动写回经验账本（去重），下次机检能提前拦
+    for r in rows_all:
+        if r["ok"]:
+            continue
+        detail = "; ".join(f"{i[1]}={i[2]!r}" for i in r["issues"][:4])
+        # 9B 预筛不是人眼。写成 candidate，不能进 active，否则误报会变成铁律（L014–L016）。
+        ledger.add(scope="qc",
+                   title=f"{r['shot_id']} 片段质检可疑：{r['issues'][0][1] if r['issues'] else ''}",
+                   evidence=f"clip_qc {r['shot_id']}: {detail}"[:300],
+                   cause="本地视觉预筛命中，尚未人眼确认",
+                   avoid="不要按这条直接重抽",
+                   do="人眼看帧。确认是真问题再改提示词或重做；确认是误报就忽略",
+                   rule="Q03",
+                   status="candidate")
     report = {"clips": rows_all, "suspect": suspect, "pass": not suspect,
               "policy": "逐帧预筛：任一帧命中即标可疑，最终由人工裁决"}
     out = os.path.join(episode_root, "clip-review-report.json")

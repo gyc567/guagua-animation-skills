@@ -1,0 +1,30 @@
+{
+  "S002": {
+    "count": 1,
+    "failed": 1,
+    "history": [
+      {
+        "stage": "anim",
+        "result": "failed",
+        "cause": "motion",
+        "seen": "首帧灯已全亮。cfg4/lora0.5 后动作均值仍只有 1.82。",
+        "cost": 0,
+        "at": "2026-12-02T09:40:06"
+      }
+    ]
+  },
+  "S014": {
+    "count": 1,
+    "failed": 0,
+    "history": [
+      {
+        "stage": "anim",
+        "result": "passed",
+        "cause": "",
+        "seen": "一只橘猫，无翅膀，无第三只角色，动作均值 11.10，彩带缠腿在转。",
+        "cost": 0,
+        "at": "2026-12-02T09:40:06"
+      }
+    ]
+  }
+}

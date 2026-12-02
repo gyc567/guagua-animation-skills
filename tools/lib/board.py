@@ -42,3 +42,27 @@ def check_cast_consistency(episode_root, shots, prompts_file="prompts.json"):
         if want != got:
             issues.append({"shot_id": sid, "shot_cast": got, "prompt_subjects": want})
     return {"pass": not issues, "issues": issues}
+
+COUNT_CLAUSE = {
+    "cat": "Exactly one orange tabby cat in the frame, no other animals.",
+    "parrot": "Exactly one grey African grey parrot in the frame, no other animals.",
+    "both": "Exactly one orange tabby cat and exactly one grey parrot in the frame, "
+            "no other animals and no duplicates of either.",
+    "none": "No characters in the frame, only the object.",
+}
+
+
+def count_clause(subjects):
+    """按本镜实际出场角色生成数量约束。
+
+    教训：把"一只猫一只鹦鹉"写进全局约束，会逼模型把本镜不该出现的角色也画出来
+    （E003 实测 S014 帧内多出一只灰角色）。数量必须逐镜给。
+    """
+    subs = list(subjects or [])
+    if "cat" in subs and "parrot" in subs:
+        return COUNT_CLAUSE["both"]
+    if "cat" in subs:
+        return COUNT_CLAUSE["cat"]
+    if "parrot" in subs:
+        return COUNT_CLAUSE["parrot"]
+    return COUNT_CLAUSE["none"]

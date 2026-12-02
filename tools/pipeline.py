@@ -23,9 +23,10 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(REPO, "tools"))
 
 from lib import board, budget, qc, render, xyq  # noqa: E402
+from evolve import ledger, lint as evolve_lint, rules as evolve_rules  # noqa: E402
 
 # 默认阶段链：纯云端链路，不含任何本地能力
-STAGES = ["plan", "keys", "anim", "sound", "cut", "verify", "pack"]
+STAGES = ["plan", "lint", "keys", "anim", "sound", "cut", "verify", "pack"]
 # 需要显式本地授权的阶段
 LOCAL_STAGES = {"review"}
 
@@ -151,6 +152,12 @@ def stage_keys(root, args, meta):
     static = [s["shot_id"] for s in shots if s.get("static_ok")]
     print(f"[keys] 待生成 {len(pending)} 张（已完成 {len(shots)-len(pending)} 张）")
 
+    # 付费前机检：有 FAIL 就别提交，白烧积分
+    gate = stage_lint(root, args, meta)
+    if not gate:
+        print("[gate] 机检有 FAIL，已阻止提交（避免烧积分）")
+        return False
+
     if provider_is_local(args):
         comfy = local_module("comfy_client")
         if not comfy.health().get("ok"):
@@ -254,6 +261,12 @@ def stage_anim(root, args, meta):
                if not os.path.exists(os.path.join(root, "clips", f"{s['shot_id']}.mp4"))]
     print(f"[anim] 待生成 {len(pending)} 镜（已完成 {len(shots)-len(pending)} 镜）")
 
+    # 付费前机检：有 FAIL 就别提交，白烧积分
+    gate = stage_lint(root, args, meta)
+    if not gate:
+        print("[gate] 机检有 FAIL，已阻止提交（避免烧积分）")
+        return False
+
     if provider_is_local(args):
         comfy = local_module("comfy_client")
         if not comfy.health().get("ok"):
@@ -296,23 +309,37 @@ def stage_anim(root, args, meta):
         if not os.path.exists(kf):
             print(f"[anim] MISS {sid}：缺关键帧")
             continue
-        prompt = vp.get("shots", {}).get(sid) or s.get("action", "")
-        if vp.get("constraint"):
-            prompt = f"{prompt} {vp['constraint']}"
+        prompt = assemble_video_prompt(root, sid, s, vp)
         dur = max(4, int(round(float(s["duration_s"]))))
 
         if provider_is_local(args):
             # 本地视频：LTX-2.3 (10Eros GGUF) 图生视频，实测 MPS 上可用
+            from evolve import reflect
             ltx = local_module("ltx_video")
-            ltx.generate(prompt, kf, dest, width=args.local_vw, height=args.local_vh,
-                         length=args.local_frames, steps=args.local_steps, cfg=args.local_cfg,
-                         fps=args.local_fps, seed=int(time.time()) % 100000,
-                         lora_name=args.local_lora or None, lora_strength=args.local_lora_strength)
-            manifest.setdefault(sid, {}).update({"backend": "comfyui-local", "status": "generated",
-                                                  "video_path": f"clips/{sid}.mp4"})
+            try:
+                ltx.generate(prompt, kf, dest, width=args.local_vw, height=args.local_vh,
+                             length=args.local_frames, steps=args.local_steps, cfg=args.local_cfg,
+                             fps=args.local_fps, seed=int(time.time()) % 100000,
+                             lora_name=args.local_lora or None, lora_strength=args.local_lora_strength)
+            except Exception as exc:
+                known = reflect.capture_error(root, sid, "anim", exc, prompt=prompt)
+                print(f"[anim] FAIL {sid}：{known['seen'][:200]}")
+                if known.get("known"):
+                    print(f"[anim] 这个坑账本里有 {known['known']}：{known.get('do')}")
+                manifest.setdefault(sid, {}).update({"backend": "comfyui-local", "status": "failed",
+                                                      "error": known["seen"][:300]})
+                _save_manifest(root, "clips", manifest)
+                continue
+            body = (vp.get("shots") or {}).get(sid) or s.get("action", "")
+            observed = reflect.observe_clip(root, sid, dest, body, stage="anim", cost=0)
+            status = "generated" if observed["result"] == "passed" else "low_motion"
+            manifest.setdefault(sid, {}).update({"backend": "comfyui-local", "status": status,
+                                                  "video_path": f"clips/{sid}.mp4",
+                                                  "motion": round(observed["motion"], 2)})
             _save_manifest(root, "clips", manifest)
             items.append({"shot": sid, "cost": 0})
-            print(f"[anim] ok {sid}（本地 ComfyUI，0 积分）")
+            flag = "" if observed["result"] == "passed" else f" ⚠️ 动作均值 {observed['motion']:.2f}，已记失败，这段提示词下次会被挡住"
+            print(f"[anim] ok {sid}（本地 ComfyUI，0 积分）{flag}")
             continue
 
         model_key = xyq.resolve_video_key(meta.get("video_model_name", "Seedance 2.0 Mini 体验版"))
@@ -364,6 +391,35 @@ def stage_cut(root, args, meta):
         print(r.stderr[-1500:])
         return False
     return True
+
+
+def assemble_video_prompt(root, sid, shot, vp=None):
+    """最终送给模型的提示词。数量约束逐镜给，不能写进全局。"""
+    vp = vp if vp is not None else (load_json(os.path.join(root, "video_prompts.json"), {}) or {})
+    prompt = (vp.get("shots") or {}).get(sid) or (shot or {}).get("action", "")
+    if vp.get("constraint"):
+        prompt = f"{prompt} {vp['constraint']}"
+    subjects = board.cast_from_prompts(root).get(sid, [])
+    return f"{prompt} {board.count_clause(subjects)}"
+
+
+def stage_lint(root, args, meta):
+    """机检：把经验变成拦截。有 FAIL 时阻断后续付费阶段。"""
+    params = {
+        "local_vw": args.local_vw, "local_vh": args.local_vh, "local_size": args.local_size,
+        "local_frames": args.local_frames, "local_steps": args.local_steps,
+        "local_cfg": args.local_cfg, "local_fps": args.local_fps,
+        "local_lora_strength": args.local_lora_strength,
+        "text_encoder": meta.get("text_encoder", "gemma-3-12b-it-ablit-norms-biproj-fp8mixed"),
+        "vae": meta.get("vae", "LTX23_video_vae_bf16"),
+    }
+    findings = evolve_lint.check(root, params)
+    evolve_lint.report(findings)
+    has_fail = any(
+        next((r["level"] for r in evolve_rules.RULES if r["id"] == f.get("rule")), "INFO") == "FAIL"
+        for f in findings)
+    print(f"[lint] 规则 {len(evolve_rules.RULES)} 条｜账本 {ledger.stats()['active']} 条经验")
+    return not has_fail
 
 
 def stage_review(root, args, meta):
@@ -424,6 +480,12 @@ def stage_pack(root, args, meta):
     meta["verify"] = {k: v.get("pass") for k, v in verify.items()}
     meta["output"] = meta.get("output", "final.mp4")
     meta["last_provider"] = args.provider
+    attempts = evolve_lint.load_attempts(root)
+    if attempts:
+        total = sum(a.get("count", 0) for a in attempts.values())
+        meta["reroll_stats"] = {"shots_attempted": len(attempts), "total_attempts": total,
+                                "avg_per_shot": round(total / max(1, len(attempts)), 2),
+                                "worst": max((a.get("count", 0) for a in attempts.values()), default=0)}
     save_json(os.path.join(root, "episode.json"), meta)
     append_log(root, f"- 流水线执行（{time.strftime('%H:%M:%S')}）：provider={args.provider}；"
                      f"阶段 {', '.join(args.stages)}；累计消耗 {meta['credit_spent']} 积分；"
@@ -455,7 +517,8 @@ def stage_doctor(root, args, meta):
     return True
 
 
-RUNNERS = {"plan": stage_plan, "keys": stage_keys, "anim": stage_anim, "sound": stage_sound,
+RUNNERS = {"plan": stage_plan, "lint": stage_lint, "keys": stage_keys, "anim": stage_anim,
+           "sound": stage_sound,
            "cut": stage_cut, "review": stage_review, "verify": stage_verify, "pack": stage_pack,
            "doctor": stage_doctor}
 
@@ -478,12 +541,12 @@ def main():
     ap.add_argument("--local-vw", type=int, default=512, help="本地生视频宽（须为 16 的倍数）")
     ap.add_argument("--local-vh", type=int, default=896, help="本地生视频高（9:16 用 512x896）")
     ap.add_argument("--local-frames", type=int, default=61, help="本地生视频帧数")
-    ap.add_argument("--local-steps", type=int, default=20, help="本地生视频步数")
-    ap.add_argument("--local-fps", type=int, default=16, help="本地生视频帧率")
-    ap.add_argument("--local-cfg", type=float, default=3.0, help="本地生视频 CFG")
+    ap.add_argument("--local-steps", type=int, default=24, help="本地生视频步数（调高增加细节与动作）")
+    ap.add_argument("--local-fps", type=int, default=24, help="本地生视频帧率（16→24 动作更顺）")
+    ap.add_argument("--local-cfg", type=float, default=4.0, help="本地生视频 CFG（3→4 提高动作服从度）")
     ap.add_argument("--local-lora", default="ltx-2.3-22b-distilled-lora-1.1_fro90_ceil72_condsafe.safetensors",
                     help="本地生视频用的蒸馏 LoRA")
-    ap.add_argument("--local-lora-strength", type=float, default=0.8, help="本地 LoRA 强度")
+    ap.add_argument("--local-lora-strength", type=float, default=0.5, help="本地 LoRA 强度（0.8→0.5 减弱压制，恢复动作量）")
     a = ap.parse_args()
 
     root = ep_root(a.episode)
