@@ -180,9 +180,9 @@
             },
             {
               "id": "cat_color",
-              "answer": "橘色",
-              "ok": true,
-              "reason": "期望含任一['橘色', '橙']，回答'橘色'"
+              "answer": "灰色",
+              "ok": false,
+              "reason": "期望含任一['橘色', '橙']，回答'灰色'"
             },
             {
               "id": "cat_extra_limbs",
@@ -192,9 +192,9 @@
             },
             {
               "id": "parrot_count",
-              "answer": "1",
-              "ok": true,
-              "reason": "期望 1，实际 1"
+              "answer": "2",
+              "ok": false,
+              "reason": "期望 1，实际 2"
             },
             {
               "id": "parrot_wings",
@@ -204,9 +204,9 @@
             },
             {
               "id": "parrot_color",
-              "answer": "白色、灰色、红色",
+              "answer": "灰色、黄色、蓝色、红色",
               "ok": true,
-              "reason": "期望含任一['灰']，回答'白色、灰色、红色'"
+              "reason": "期望含任一['灰']，回答'灰色、黄色、蓝色、红色'"
             }
           ]
         },
@@ -239,9 +239,9 @@
             },
             {
               "id": "parrot_count",
-              "answer": "0",
-              "ok": false,
-              "reason": "期望 1，实际 0"
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
             },
             {
               "id": "parrot_wings",
@@ -268,9 +268,9 @@
             },
             {
               "id": "cat_count",
-              "answer": "2",
-              "ok": false,
-              "reason": "期望 1，实际 2"
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
             },
             {
               "id": "cat_color",
@@ -286,9 +286,9 @@
             },
             {
               "id": "parrot_count",
-              "answer": "0",
-              "ok": false,
-              "reason": "期望 1，实际 0"
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
             },
             {
               "id": "parrot_wings",
@@ -307,19 +307,14 @@
       ],
       "issues": [
         [
-          "f1.png",
-          "parrot_count",
-          "0"
+          "f0.png",
+          "cat_color",
+          "灰色"
         ],
         [
-          "f2.png",
-          "cat_count",
+          "f0.png",
+          "parrot_count",
           "2"
-        ],
-        [
-          "f2.png",
-          "parrot_count",
-          "0"
         ]
       ]
     },
@@ -512,8 +507,95 @@
       "issues": []
     },
     {
-      "shot_id": "S014",
+      "shot_id": "S008",
       "ok": false,
+      "frames": [
+        {
+          "frame": "f0.png",
+          "rows": [
+            {
+              "id": "parrot_count",
+              "answer": "0",
+              "ok": false,
+              "reason": "期望 1，实际 0"
+            },
+            {
+              "id": "parrot_wings",
+              "answer": "羽毛",
+              "ok": true,
+              "reason": "期望含'羽毛'，回答'羽毛'"
+            },
+            {
+              "id": "parrot_color",
+              "answer": "橙色和白色",
+              "ok": false,
+              "reason": "期望含任一['灰']，回答'橙色和白色'"
+            }
+          ]
+        },
+        {
+          "frame": "f1.png",
+          "rows": [
+            {
+              "id": "parrot_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "parrot_wings",
+              "answer": "羽毛",
+              "ok": true,
+              "reason": "期望含'羽毛'，回答'羽毛'"
+            },
+            {
+              "id": "parrot_color",
+              "answer": "灰色、白色、红色",
+              "ok": true,
+              "reason": "期望含任一['灰']，回答'灰色、白色、红色'"
+            }
+          ]
+        },
+        {
+          "frame": "f2.png",
+          "rows": [
+            {
+              "id": "parrot_count",
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
+            },
+            {
+              "id": "parrot_wings",
+              "answer": "羽毛",
+              "ok": true,
+              "reason": "期望含'羽毛'，回答'羽毛'"
+            },
+            {
+              "id": "parrot_color",
+              "answer": "灰色、白色和红色",
+              "ok": true,
+              "reason": "期望含任一['灰']，回答'灰色、白色和红色'"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        [
+          "f0.png",
+          "parrot_count",
+          "0"
+        ],
+        [
+          "f0.png",
+          "parrot_color",
+          "橙色和白色"
+        ]
+      ]
+    },
+    {
+      "shot_id": "S014",
+      "ok": true,
       "frames": [
         {
           "frame": "f0.png",
@@ -526,9 +608,9 @@
             },
             {
               "id": "cat_count",
-              "answer": "2",
-              "ok": false,
-              "reason": "期望 1，实际 2"
+              "answer": "1",
+              "ok": true,
+              "reason": "期望 1，实际 1"
             },
             {
               "id": "cat_color",
@@ -603,19 +685,13 @@
           ]
         }
       ],
-      "issues": [
-        [
-          "f0.png",
-          "cat_count",
-          "2"
-        ]
-      ]
+      "issues": []
     }
   ],
   "suspect": [
     "S001",
     "S002",
-    "S014"
+    "S008"
   ],
   "pass": false,
   "policy": "逐帧预筛：任一帧命中即标可疑，最终由人工裁决"

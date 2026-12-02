@@ -28,5 +28,10 @@
     "backend": "comfyui-local",
     "status": "generated",
     "video_path": "clips/S007.mp4"
+  },
+  "S008": {
+    "backend": "comfyui-local",
+    "status": "generated",
+    "video_path": "clips/S008.mp4"
   }
 }

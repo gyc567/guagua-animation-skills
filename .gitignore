@@ -6,3 +6,5 @@ __pycache__/
 *.pyc
 outputs/
 .alma-snapshots
+
+experiments/
